@@ -164,6 +164,11 @@ a { color: var(--mint-ink); }
   background: var(--tint-2); border-radius: var(--r);
 }
 .sushi-row img { width: auto; height: 36px; max-width: none; }
+.notice {
+  margin: 0 0 var(--s4); padding: var(--s4);
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--r);
+  font-size: .9375rem; line-height: 1.6; color: var(--ink);
+}
 .controls { margin-top: 0; display: grid; gap: var(--s3); }
 .no-js .controls, .no-js .result-bar .sort, .no-js .share, .no-js .rate { display: none; }
 
@@ -277,6 +282,9 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .app-card p { margin-top: var(--s1); font-size: .9375rem; color: var(--muted); }
 .app-card .play { margin-top: var(--s3); }
 .app-card .play img { width: 160px; }
+.wavebead-note { margin-top: var(--s4); font-size: .9375rem; line-height: 1.6; color: var(--muted); }
+.wavebead-note a { color: var(--mint-ink); text-underline-offset: 0.15em; }
+.r-yen.is-none { font-weight: 700; font-size: .9375rem; color: var(--muted); }
 
 @media (min-width: 1000px) {
   .finder { padding-top: var(--s7); }

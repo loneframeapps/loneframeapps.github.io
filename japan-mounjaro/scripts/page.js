@@ -61,16 +61,17 @@
     let shown = 0;
     for (const it of items) {
       const prices = it.p[s.dose];
+      const noPrice = it.li.dataset.noprice === '1';
       it.total = prices ? prices[s.m - 1] + (it.fee || 0) : null;
-      const ok = prices && s.f.every((k) => it.flags[k]) && (!s.q || it.name.includes(s.q));
+      const ok = (prices || noPrice) && s.f.every((k) => it.flags[k]) && (!s.q || it.name.includes(s.q));
       if (ok) matched.push(it);
       const visible = ok && inArea(it, s.city);
       it.li.hidden = !visible;
+      if (visible) shown++;
       if (!prices) continue;
       it.yenEl.textContent = yen(it.total);
       if (it.wonEl) it.wonEl.textContent = T.money2(it.total, s.rate);
       it.calcEl.hidden = !(it.c[s.dose] && it.c[s.dose][s.m - 1]);
-      if (visible) shown++;
     }
     const sorted = [...items].sort((a, b) =>
       s.sort === 'name' ? nameCollator.compare(a.label, b.label)
