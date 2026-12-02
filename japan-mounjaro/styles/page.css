@@ -244,7 +244,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .r-won { font-size: .8125rem; color: var(--muted); white-space: nowrap; }
 .r-meta { font-size: .875rem; color: var(--muted); grid-column: 1; grid-row: 3; }
 .r-fee.is-unknown { color: var(--warn); font-weight: 600; }
-.r-tags { grid-column: 1 / -1; grid-row: 4; list-style: none; margin: var(--s1) 0 0; padding: 0; display: flex; gap: 6px; }
+.r-tags { grid-column: 1 / -1; grid-row: 4; list-style: none; margin: var(--s1) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .r-tags li { font-size: .8125rem; font-weight: 600; padding: 1px 10px; border-radius: 999px; background: var(--good-bg); color: var(--good); }
 .r-src { font-size: .8125rem; color: var(--muted); padding-bottom: var(--s4); margin-top: var(--s1); }
 .r-src a { color: var(--muted); text-underline-offset: 3px; }
@@ -252,6 +252,7 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .r-more { margin-top: var(--s3); padding: var(--s4); background: var(--tint); border-radius: var(--r); }
 .r-more dl { margin: 0; display: grid; gap: var(--s2); }
 .r-more dl div { display: grid; grid-template-columns: 8.5em 1fr; gap: var(--s3); font-size: .9375rem; }
+.r-more dl .walkin-line { display: block; }
 .r-more dt { color: var(--muted); }
 .r-more dd { margin: 0; }
 .r-app { display: inline-flex; align-items: center; min-height: var(--tap); margin-top: var(--s2); font-weight: 700; font-size: .9375rem; text-underline-offset: 4px; }
@@ -407,7 +408,6 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   .finder { padding-top: var(--s5); }
   .chips { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--s2); }
   .chips label { grid-column: span 2; justify-content: center; padding: 0 var(--s3); font-size: .875rem; white-space: nowrap; }
-  .chips label:nth-of-type(n + 4) { grid-column: span 3; }
   .map-box { margin-top: var(--s4); }
 }
 /* Batch 5c — three control types read differently (desktop and mobile):
@@ -442,3 +442,30 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   :lang(ko) .chips label { --pad: var(--s4); font-size: 1rem; }
   :lang(en) .chips label { font-size: .875rem; }
 }
+
+/* 0.7.5 — walk-in badges, detail line, and dated notices. Existing tokens and layout kept. */
+:root {
+  --walkin-amber: #8A5A00;
+  --walkin-amber-bg: #F8EBC8;
+  --walkin-no: #4E5C58;
+  --walkin-no-bg: #E8EDF2;
+}
+.notices { display: grid; gap: var(--s3); margin: 0 0 var(--s4); }
+.notices .notice { margin: 0; }
+.notice-kicker { font-size: .8125rem; font-weight: 700; color: var(--muted); margin: 0 0 var(--s1); }
+.notices .notice h2 { font-size: 1rem; font-weight: 800; margin: 0 0 var(--s2); }
+.whats-new { margin-top: var(--s3); font-size: .9375rem; line-height: 1.6; color: var(--muted); }
+.walkin-badge.is-yes { background: var(--good-bg); color: var(--good); }
+.walkin-badge.is-book { background: var(--walkin-amber-bg); color: var(--walkin-amber); }
+.walkin-badge.is-no { background: var(--walkin-no-bg); color: var(--walkin-no); }
+.walkin-line { margin: 0 0 var(--s3); padding: var(--s3) var(--s4); border: 1px solid var(--line); border-left-width: 4px; border-radius: var(--r-s); background: var(--paper); }
+.walkin-line.is-yes { border-left-color: var(--good); }
+.walkin-line.is-yes-reserve-recommended { border-left-color: var(--walkin-amber); }
+.walkin-line.is-reservation-required { border-left-color: var(--walkin-no); }
+.walkin-line dt { font-size: .8125rem; font-weight: 700; color: var(--muted); margin: 0 0 var(--s1); }
+.walkin-title { font-weight: 800; }
+.walkin-line.is-yes .walkin-title { color: var(--good); }
+.walkin-line.is-yes-reserve-recommended .walkin-title { color: var(--walkin-amber); }
+.walkin-quote, .walkin-today, .walkin-src { margin-top: var(--s2); font-size: .9375rem; }
+.walkin-quote q { quotes: "“" "”" "「" "」"; }
+.walkin-en { display: block; margin-top: var(--s2); }

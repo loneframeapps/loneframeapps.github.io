@@ -36,7 +36,7 @@
     const arr = (s) => (s ? s.split(',').map(Number) : null);
     return {
       li, city: d.city, region: d.region, name: d.name, fee: d.fee === '' ? null : Number(d.fee),
-      flags: { ko: d.ko === '1', tour: d.tour === '1', hotel: d.hotel === '1', online: d.online === '1', tsu: d.tsu === '1' },
+      flags: { walkin: d.walkin === '1', ko: d.ko === '1', tour: d.tour === '1', hotel: d.hotel === '1', online: d.online === '1', tsu: d.tsu === '1' },
       p: { '2.5': arr(d.p25), '5': arr(d.p5) }, c: { '2.5': arr(d.c25), '5': arr(d.c5) },
       label: li.querySelector('.r-name strong').textContent,
       yenEl: li.querySelector('.r-yen'), wonEl: li.querySelector('.r-won'), calcEl: li.querySelector('.r-calc'),

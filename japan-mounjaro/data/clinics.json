@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-01",
+  "generatedOn": "2026-12-02",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -151,7 +151,10 @@
       "lat": 33.591557,
       "lng": 130.395767,
       "pinAccuracy": "approximate",
-      "pinSource": "GSI address search for official address"
+      "pinSource": "GSI address search for official address",
+      "walkIn": "unknown",
+      "walkInSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "fukuoka-eastcl",
@@ -205,7 +208,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -233,7 +236,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/hakata/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/hakata/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "fontana-tenjin",
@@ -333,7 +343,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -382,7 +392,13 @@
         "gloss": {
           "en": "After the doctor’s consult, if a prescription is suitable, the clinic can deliver to lodging anywhere in Japan, including Tsushima."
         }
-      }
+      },
+      "walkIn": "reservation-required",
+      "walkInSource": "https://fontana-clinic.jp/kr-mounjaro-wegovy-faq100/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "원칙적으로 완전 예약제입니다",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "Can I visit without a reservation?"
     },
     {
       "id": "ta-clinic-fukuoka",
@@ -478,7 +494,10 @@
       "importantInfoSource": "https://fukuoka.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price: 5 mg '1ヵ月' 19,600 yen (9,800 yen per box). Pen count per month not printed."
+      "priceNote": "Official TA Clinic group price: 5 mg '1ヵ月' 19,600 yen (9,800 yen per box). Pen count per month not printed.",
+      "walkIn": "unknown",
+      "walkInSource": "https://fukuoka.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "lapis-tenjin",
@@ -600,7 +619,13 @@
       },
       "importantInfoSource": "https://tenjin.lapis-clinic.com/news/3665/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://tenjin.lapis-clinic.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしでも受診できます",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "You can be seen without a reservation (you may wait depending on how busy the clinic is)."
     },
     {
       "id": "light-fukuoka",
@@ -754,7 +779,10 @@
       },
       "importantInfoSource": "https://light-clinic.co.jp/medical-prescription/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://light-clinic.co.jp/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "mirai-medical-fukuoka",
@@ -791,7 +819,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "source": "https://miraimedical.com/treatment/online/diet/kr/",
         "lines": [
           {
@@ -823,7 +851,7 @@
         "tax": true,
         "consult": 1650
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -855,8 +883,15 @@
         "visitorsKorean": "https://miraimedical.com/treatment/online/diet/kr/"
       },
       "importantInfoSource": "https://miraimedical.com/treatment/online/diet/",
-      "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "lastChecked": "2026-12-02",
+      "onlineOnly": false,
+      "priceNote": "Reservation only (the clinic runs fully by appointment). First consultation ¥1,650, later ones ¥990. A certificate, if you want one, costs ¥3,300 (tax included).",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://miraimedical.com/treatment/online/diet/kr/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "완전 예약제로 운영하고 있습니다",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We operate on a completely reservation-only basis."
     },
     {
       "id": "modena-tenjin",
@@ -960,7 +995,13 @@
       "importantInfoSource": "https://modena-clinic.com/mounjaro-kr/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese."
+      "priceNote": "No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://modena-clinic.com/price/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "無料カウンセリングは予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Free counseling is by reservation."
     },
     {
       "id": "fukuoka-m-fukuoka",
@@ -1036,7 +1077,13 @@
       },
       "importantInfoSource": "https://m-fukuoka.com/treatment/detail/20241213114429/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://m-fukuoka.com/for-first-time-users/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当クリニックは完全予約制でございます",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "atoll-hakata",
@@ -1108,7 +1155,10 @@
       },
       "importantInfoSource": "https://atoll.co.jp/hakata/medical/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://atoll.co.jp/hakata/medical/diet/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "fukuoka-gracia-clinic",
@@ -1179,7 +1229,13 @@
       },
       "importantInfoSource": "https://gracia-clinic.com/price-fukuoka/3084/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://gracia-clinic.com/price-ginza",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "※完全予約制",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "*Completely by reservation."
     },
     {
       "id": "fukuoka-saishin-sp",
@@ -1261,7 +1317,13 @@
       },
       "importantInfoSource": "https://www.saishin-sp.com/menu-all/glp-1/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.saishin-sp.com/about/access/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制のため",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "fukuoka-villa-clinic",
@@ -1336,7 +1398,10 @@
       },
       "importantInfoSource": "https://villa-clinic.com/menu_post/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://villa-clinic.com/menu_post/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "fukuoka-fukuoka-fujino",
@@ -1418,7 +1483,13 @@
       },
       "importantInfoSource": "https://fukuoka-fujino.com/medicine/diet",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://fukuoka-fujino.com/medicine/diet",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "【完全予約制】",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "[Completely by reservation]"
     },
     {
       "id": "fukuoka-mbcf",
@@ -1501,7 +1572,10 @@
       },
       "importantInfoSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "fukuoka-cl-hse",
@@ -1563,7 +1637,13 @@
       },
       "importantInfoSource": "https://cl-hse.net/own-expense/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://cl-hse.net/own-expense/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "原則予約制になります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "In principle, reservations are required."
     },
     {
       "id": "fukuoka-fuku01",
@@ -1644,7 +1724,13 @@
       },
       "importantInfoSource": "https://fuku01.com/menu/7145/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://fuku01.com/menu/7145/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "（完全予約制）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "(Completely by reservation)"
     },
     {
       "id": "fukuoka-fukuoka-chuoh-biyo",
@@ -1721,7 +1807,13 @@
       },
       "importantInfoSource": "https://www.fukuoka-chuoh-biyo.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.fukuoka-chuoh-biyo.com/contact/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "「完全予約制」をとっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We operate completely by reservation."
     },
     {
       "id": "fukuoka-clinique-fukuoka-tenjin",
@@ -1797,7 +1889,10 @@
       },
       "importantInfoSource": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "arcrish-hiroshima",
@@ -1894,7 +1989,7 @@
         "tax": null,
         "consult": 3300
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -1917,7 +2012,13 @@
       },
       "importantInfoSource": "https://arcrish.com/treatment/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://arcrish.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "hiroshima-eastcl",
@@ -1971,7 +2072,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -1999,7 +2100,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/hiroshima/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/hiroshima/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "hiroshima-kypros",
@@ -2074,7 +2182,13 @@
       },
       "importantInfoSource": "https://kypros.jp/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kypros.jp/first/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制です。当日のご予約も受け付けております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation. Same-day reservations are also accepted."
     },
     {
       "id": "hiroshima-hiroshima-wellness",
@@ -2127,7 +2241,7 @@
         ],
         "tax": true
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -2155,7 +2269,13 @@
       },
       "importantInfoSource": "https://hiroshima-wellness.com/information/manjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://hiroshima-wellness.com/contact/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "直接ご来院も可能ですが、待ち時間が長くなることがありますのでご了承ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation recommended; direct visits are also possible but waits may be long."
     },
     {
       "id": "chiaro-aurelia",
@@ -2276,7 +2396,10 @@
           "es": "Desde el 1 de diciembre de 2026, la clínica indica que ha dejado de aceptar a pacientes nuevos para algunos servicios. Consulte su sitio oficial antes de decidir. Aviso oficial: https://aurelia-online.jp/chiaro-clinic.html",
           "de": "Ab dem 1. Dezember 2026 teilt die Klinik mit, dass sie für einige Leistungen keine neuen Patientinnen und Patienten mehr aufnimmt. Bitte prüfen Sie vor einer Entscheidung die offizielle Website. Offizielle Mitteilung: https://aurelia-online.jp/chiaro-clinic.html"
         }
-      }
+      },
+      "walkIn": "unknown",
+      "walkInSource": "https://aurelia-online.jp/faq-mounjaro-japan.html",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "fukumoto-kagoshima",
@@ -2402,7 +2525,13 @@
       },
       "importantInfoSource": "https://fukumoto-clinic.jp/self",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://fukumoto-clinic.jp/contact",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は予約制ではありません",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Clinic-wide: this clinic is not reservation-based (seen in order of arrival)."
     },
     {
       "id": "atoll-kagoshima",
@@ -2474,7 +2603,13 @@
       },
       "importantInfoSource": "https://atoll.co.jp/kagoshima/medical/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://atoll.co.jp/kagoshima/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制を採用しております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We use a completely reservation-based system."
     },
     {
       "id": "baba-kasuga",
@@ -2614,7 +2749,10 @@
       "importantInfoSource": "https://baba-totalcareclinic.com/private-practice/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Per 2-pen box, tax included. In-person only. Up to 7.5 mg can be taken home the same day. Notice of 2026-11-12: foreign patients limited to 16 per day, up to 3 months each; stock may run out."
+      "priceNote": "Per 2-pen box, tax included. In-person only. Up to 7.5 mg can be taken home the same day. Notice of 2026-11-12: foreign patients limited to 16 per day, up to 3 months each; stock may run out.",
+      "walkIn": "unknown",
+      "walkInSource": "https://baba-totalcareclinic.com/private-practice/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kitakyushu-eastcl",
@@ -2668,7 +2806,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -2696,7 +2834,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/kokura/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/kokura/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "atoll-kokura",
@@ -2768,7 +2913,10 @@
       },
       "importantInfoSource": "https://atoll.co.jp/kokura/fee/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://atoll.co.jp/kokura/fee/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kitakyushu-kokura",
@@ -2870,7 +3018,13 @@
           "en": "Chilled shipping is ¥1,200 (Hokkaido ¥1,750; Okinawa, remote islands and some areas cost extra).",
           "ko": "오키나와·낙도 등은 배송비 별도"
         }
-      }
+      },
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kokura.saishin-sp.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "kitakyushu-villa-clinic",
@@ -2945,7 +3099,10 @@
       },
       "importantInfoSource": "https://villa-clinic.com/menu_post/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://villa-clinic.com/menu_post/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "daibikai-kobe",
@@ -3022,7 +3179,13 @@
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://osaka-bc.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約優先制となっておりますが、当日の診察も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation-priority, but same-day consultation is also possible (call for open times)."
     },
     {
       "id": "kobe-eastcl",
@@ -3076,7 +3239,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -3104,7 +3267,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/sannomiya/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "kobe-loopclinic",
@@ -3186,7 +3356,10 @@
       },
       "importantInfoSource": "https://loopclinic.jp/glp1",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://loopclinic.jp/glp1",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kobe-joy-clinic",
@@ -3261,7 +3434,10 @@
       },
       "importantInfoSource": "https://joy-clinic.jp/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://joy-clinic.jp/diet/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kobe-kobe-beauty",
@@ -3353,7 +3529,10 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": true,
       "areaInferred": true,
-      "priceNote": "One-month prices are a campaign on the official page."
+      "priceNote": "One-month prices are a campaign on the official page.",
+      "walkIn": "unknown",
+      "walkInSource": "https://www.kobe-beauty.jp/subject/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kobe-kobe-academia",
@@ -3429,7 +3608,13 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.kobe-academia.com/flow/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制で診療を行っております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We practice completely by reservation."
     },
     {
       "id": "atoll-kumamoto",
@@ -3500,7 +3685,10 @@
       },
       "importantInfoSource": "https://atoll.co.jp/kumamoto/medical/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://atoll.co.jp/kumamoto/medical/diet/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "eastcl-kumamoto",
@@ -3554,7 +3742,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -3582,7 +3770,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/kumamoto/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/kumamoto/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "daibikai-kyoto-karasuma",
@@ -3659,7 +3854,13 @@
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://osaka-bc.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約優先制となっておりますが、当日の診察も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation-priority, but same-day consultation is also possible (call for open times)."
     },
     {
       "id": "kyoto-eastcl",
@@ -3713,7 +3914,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -3741,7 +3942,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/kyoto/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "kirei-kyoto",
@@ -3853,7 +4061,13 @@
       },
       "importantInfoSource": "https://www.kirei-clinic.com/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.kirei-clinic.com/time-access",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "きれいクリニックは完全予約制となっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Kirei Clinic is completely by reservation."
     },
     {
       "id": "kyoto-clinique-kyoto",
@@ -3940,7 +4154,10 @@
       "importantInfoSource": "https://clinique-kyoto.com/guide/saxenda.html",
       "lastChecked": "2026-12-01",
       "onlineOnly": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://clinique-kyoto.com/guide/saxenda.html",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kyoto-nebula-clinic",
@@ -3993,7 +4210,7 @@
         ],
         "tax": true
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -4017,7 +4234,13 @@
       "importantInfoSource": "https://nebula-clinic.jp/menu/diet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://nebula-clinic.jp/flow/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制となっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "kyoto-kawai-biyou",
@@ -4057,7 +4280,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -4080,7 +4303,13 @@
       "importantInfoSource": "https://kawai-biyou.net/diet",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "addressToConfirm": true
+      "addressToConfirm": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kawai-biyou.net/qa",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "基本的には完全予約制となっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Basically completely by reservation."
     },
     {
       "id": "kyushu-hondanaika",
@@ -4157,7 +4386,13 @@
       "importantInfoSource": "https://www.hondanaika.jp/medical_diet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.hondanaika.jp/medical_diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は事前予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is by advance reservation."
     },
     {
       "id": "nagoya-eastcl",
@@ -4211,7 +4446,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -4239,7 +4474,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/nagoya/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/nagoya/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "maru-nagoya",
@@ -4285,7 +4527,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -4308,7 +4550,13 @@
       },
       "importantInfoSource": "https://nagoya-maruclinic.com/ownexpense/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://nagoya-maruclinic.com/ownexpense/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご来院・オンライン診療ともに、事前のご予約をお願いいたします",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Is a reservation necessary?"
     },
     {
       "id": "joy-nagoya",
@@ -4425,7 +4673,13 @@
       "importantInfoSource": "https://nagoya-joy-clinic.com/news/mounjaro-korea-travelers/",
       "lastChecked": "2026-12-01",
       "onlineOnly": true,
-      "priceNote": "All-in price: consultation, prescription, refrigerated delivery and tax included; English prescription certificate free. Online consultation only after arriving in Japan (passport ID check; no residence card or Japan address needed). Delivery to your hotel or a Yamato office."
+      "priceNote": "All-in price: consultation, prescription, refrigerated delivery and tax included; English prescription certificate free. Online consultation only after arriving in Japan (passport ID check; no residence card or Japan address needed). Delivery to your hotel or a Yamato office.",
+      "walkIn": "online-only",
+      "walkInSource": "https://nagoya-joy-clinic.com/ko/faq-ko/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "名古屋ジョイクリニックはLINEで完結するオンライン診療専門のクリニックです",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Nagoya Joy Clinic is an online-consultation clinic completed via LINE."
     },
     {
       "id": "osaka-wclinic-osaka",
@@ -4554,7 +4808,10 @@
         "walk": null,
         "source": "https://wclinic-osaka.jp/"
       },
-      "priceNote": "Official page also lists a first-visit 2.5 mg price of 5,720 yen."
+      "priceNote": "Official page also lists a first-visit 2.5 mg price of 5,720 yen.",
+      "walkIn": "unknown",
+      "walkInSource": "https://wclinic-osaka.jp/medicine/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "osaka-wclinic-osaka-2",
@@ -4683,7 +4940,10 @@
         "walk": null,
         "source": "https://wclinic-osaka.jp/"
       },
-      "priceNote": "Official page also lists a first-visit 2.5 mg price of 5,720 yen."
+      "priceNote": "Official page also lists a first-visit 2.5 mg price of 5,720 yen.",
+      "walkIn": "unknown",
+      "walkInSource": "https://wclinic-osaka.jp/medicine/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "nagoya-nagoya",
@@ -4771,7 +5031,13 @@
       "importantInfoSource": "https://nagoya.ace-clinic.com/shinryo/mounjaro/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Sold in 4-week units."
+      "priceNote": "Sold in 4-week units.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://nagoya.ace-clinic.com/first-visit/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制のクリニックです",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "nagoya-grand-clinic",
@@ -4868,7 +5134,13 @@
       },
       "importantInfoSource": "https://grand-clinic.com/price02",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://grand-clinic.com/about",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "【完全予約制】",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "[Completely by reservation]"
     },
     {
       "id": "nagoya-tnf-clinic",
@@ -4945,7 +5217,10 @@
       },
       "importantInfoSource": "https://tnf-clinic.com/diet-glp/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://tnf-clinic.com/diet-glp/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "nagoya-velvaere-clinic",
@@ -5048,7 +5323,10 @@
       "importantInfoSource": "https://velvaere-clinic.com/menu/2281-2/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://velvaere-clinic.com/menu/2281-2/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "nagoya-nagoyabeautyclinic",
@@ -5142,7 +5420,10 @@
       "importantInfoSource": "https://www.nagoyabeautyclinic.com/menu-price/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Campaign price on the official page; may end without notice."
+      "priceNote": "Campaign price on the official page; may end without notice.",
+      "walkIn": "unknown",
+      "walkInSource": "https://www.nagoyabeautyclinic.com/menu-price/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "okinawa-blaze-clinic",
@@ -5187,7 +5468,7 @@
         ],
         "tax": true
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -5210,7 +5491,13 @@
       },
       "importantInfoSource": "https://blaze-clinic.com/service/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://blaze-clinic.com/clinic/flow/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制のクリニックですので",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Because we are completely by reservation..."
     },
     {
       "id": "clara-naha",
@@ -5327,7 +5614,10 @@
       "lat": 26.21258,
       "lng": 127.699387,
       "pinAccuracy": "approximate",
-      "pinSource": "GSI address search for official address"
+      "pinSource": "GSI address search for official address",
+      "walkIn": "unknown",
+      "walkInSource": "https://clarabeautyclinic.jp/nahain/price",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "okinawa-hiro-osp",
@@ -5415,7 +5705,10 @@
       },
       "importantInfoSource": "https://hiro-osp.com/cosme/glp/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://hiro-osp.com/cosme/glp/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "okinawa-okinawa-skincare",
@@ -5505,7 +5798,13 @@
       },
       "importantInfoSource": "https://okinawa-skincare.com/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://okinawa-skincare.com/about/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation."
     },
     {
       "id": "clinicfor-online",
@@ -5552,7 +5851,13 @@
       },
       "importantInfoSource": "https://www.clinicfor.life/diet/",
       "lastChecked": "2026-11-24",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "walkInSource": "https://www.clinicfor.life/diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "オンライン診療",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Online consultation (mail-order of medicine)."
     },
     {
       "id": "dmm-online",
@@ -5618,7 +5923,14 @@
       },
       "importantInfoSource": "https://clinic.dmm.com/products/300004/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "walkInSource": "https://clinic.dmm.com/products/300004/",
+      "walkInChecked": "2026-12-02",
+      "priceNote": "The clinic posted a notice dated 2 Dec 2026: some medical-diet prices are changing (details are in the patient My Page). The prices shown here were checked on 1 Dec 2026, so please check with the clinic for the current price.",
+      "walkInQuote": "DMMオンラインクリニック",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "DMM Online Clinic (online-only clinic)."
     },
     {
       "id": "online-hani-clinic",
@@ -5664,7 +5976,10 @@
       },
       "importantInfoSource": "https://hani-clinic.com/",
       "lastChecked": "2026-11-15",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://hani-clinic.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ub-clinic-online",
@@ -5806,7 +6121,13 @@
           "en": "Delivered by chilled courier to your home or the place you are staying in Japan.",
           "ko": "일본 국내 자택·숙소 주소로 냉장 택배 배송"
         }
-      }
+      },
+      "walkIn": "online-only",
+      "walkInSource": "https://ubclinic-online.netlify.app/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "オンライン診療のご予約を再開",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Online-consultation reservations resumed."
     },
     {
       "id": "daibikai-shinsaibashi",
@@ -5883,7 +6204,13 @@
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://osaka-bc.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約優先制となっておりますが、当日の診察も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation-priority, but same-day consultation is also possible (call for open times)."
     },
     {
       "id": "daibikai-tennoji",
@@ -5960,7 +6287,13 @@
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://osaka-bc.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約優先制となっておりますが、当日の診察も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation-priority, but same-day consultation is also possible (call for open times)."
     },
     {
       "id": "daibikai-umeda",
@@ -6037,7 +6370,13 @@
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://osaka-bc.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約優先制となっておりますが、当日の診察も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation-priority, but same-day consultation is also possible (call for open times)."
     },
     {
       "id": "mil-clinic-osaka",
@@ -6196,7 +6535,13 @@
       },
       "importantInfoSource": "https://mil-clinic.com/clinic/access",
       "lastChecked": "2026-12-01",
-      "priceNote": "Inbound price: 1 box = 2 pens (5 mg 11,000 per box, so 22,000 for 4 pens; 6 boxes/12 pens 64,000). The cheaper subscription plan is for Japan residents only. Shipping from 2,200."
+      "priceNote": "Inbound price: 1 box = 2 pens (5 mg 11,000 per box, so 22,000 for 4 pens; 6 boxes/12 pens 64,000). The cheaper subscription plan is for Japan residents only. Shipping from 2,200. The clinic says Sunday and Japanese-holiday afternoons are especially likely to be out of stock (clinic page, checked 2 Dec 2026).",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://mil-clinic.com/clinic/access",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "（完全予約制）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "(Completely by reservation)"
     },
     {
       "id": "osaka-saclinic",
@@ -6288,7 +6633,13 @@
       },
       "importantInfoSource": "https://saclinic.net/glp-1/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://saclinic.net/contact/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "osaka-metro-c",
@@ -6366,7 +6717,13 @@
       "importantInfoSource": "https://www.metro-c.or.jp/meddiet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "yes",
+      "walkInSource": "https://www.metro-c.or.jp/meddiet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしで当日受診または電話にて受診を予約",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Diet first-visit outpatient: consult same day without a reservation, or reserve by phone."
     },
     {
       "id": "osaka-uesugiclinic",
@@ -6418,7 +6775,7 @@
           }
         ]
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -6442,7 +6799,13 @@
       "importantInfoSource": "https://www.uesugiclinic.com/price.html",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://uesugiclinic.com/beauty.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約が必要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation is required."
     },
     {
       "id": "osaka-osaka",
@@ -6535,7 +6898,13 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "areaInferred": true,
-      "priceNote": "Sold in 4-week units."
+      "priceNote": "Sold in 4-week units.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://osaka.ace-clinic.com/first-visit/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制のクリニックです",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "osaka-komuro-biyou",
@@ -6587,7 +6956,7 @@
           }
         ]
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -6610,7 +6979,13 @@
       },
       "importantInfoSource": "https://www.komuro-biyou.com/medical/reduction/glp1/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.komuro-biyou.com/first/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制とさせて頂いております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We operate completely by reservation."
     },
     {
       "id": "osaka-goto-iin",
@@ -6771,7 +7146,10 @@
       "importantInfoSource": "https://goto-iin.com/news/2056/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://goto-iin.com/first-time/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "osaka-omotesando-skin",
@@ -6854,7 +7232,10 @@
       "importantInfoSource": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "clara-sapporo",
@@ -7006,7 +7387,10 @@
       "lng": 141.349167,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address",
-      "area": "Kita-ku (Sapporo Sta.)"
+      "area": "Kita-ku (Sapporo Sta.)",
+      "walkIn": "unknown",
+      "walkInSource": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "sapporo-eastcl",
@@ -7060,7 +7444,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -7088,7 +7472,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/sapporo/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/sapporo/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "kisui-sapporo",
@@ -7171,7 +7562,10 @@
       "importantInfoSource": "https://kisui-clinic.co.jp/",
       "lastChecked": "2026-12-01",
       "onlineOnly": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://kisui-clinic.co.jp/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "sapporo-revoclinic",
@@ -7246,7 +7640,13 @@
       },
       "importantInfoSource": "https://revoclinic.jp/plus/menu/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://revoclinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしでも受診いただくことは可能です。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "You can be seen without a reservation."
     },
     {
       "id": "sapporo-satsubi",
@@ -7342,7 +7742,13 @@
       },
       "importantInfoSource": "https://satsubi.jp/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://satsubi.jp/about/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制でございます",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "sapporo-asteria-clinic",
@@ -7417,7 +7823,13 @@
       },
       "importantInfoSource": "https://asteria-clinic.jp/price",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://asteria-clinic.jp/faq",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制とさせていただいております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We operate completely by reservation."
     },
     {
       "id": "sendai-eastcl",
@@ -7471,7 +7883,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -7499,7 +7911,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/sendai/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/sendai/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "sendai-snow-clinic",
@@ -7560,7 +7979,7 @@
           }
         ]
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -7583,7 +8002,13 @@
       },
       "importantInfoSource": "https://snow-clinic.jp/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://snow-clinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制となっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation."
     },
     {
       "id": "sendai-woodland-farm",
@@ -7660,7 +8085,13 @@
       },
       "importantInfoSource": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制の自由診療クリニック",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "A completely reservation-based self-pay clinic."
     },
     {
       "id": "sendai-lula-beauty",
@@ -7715,7 +8146,7 @@
         ],
         "tax": true
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -7742,7 +8173,13 @@
       },
       "importantInfoSource": "https://www.lula-beauty.jp/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.lula-beauty.jp/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "カウンセリングなどは完全予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Counseling etc. is completely by reservation."
     },
     {
       "id": "fukuoka-moritaka-clinic",
@@ -7799,7 +8236,7 @@
         "tax": null,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -7822,7 +8259,14 @@
       },
       "importantInfoSource": "https://moritaka-clinic.com/archives/news/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%e4%be%a1%e6%a0%bc%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://moritaka-clinic.com/archives/medicalcare/diet",
+      "walkInChecked": "2026-12-02",
+      "priceNote": "The clinic's site has a Mounjaro price-change notice (date not captured). The prices shown here were checked on 1 Dec 2026, so please check with the clinic for the current price.",
+      "walkInQuote": "原則予約制（内科診療時間内であれば受付可）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "In principle by reservation (accepted during internal-medicine hours)."
     },
     {
       "id": "tokyo-abclinic",
@@ -7903,7 +8347,10 @@
       "importantInfoSource": "https://abclinic.jp/program/mounjaro/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price table is listed again. Blood test ¥5,500 tax included is extra."
+      "priceNote": "Official price table is listed again. Blood test ¥5,500 tax included is extra.",
+      "walkIn": "unknown",
+      "walkInSource": "https://abclinic.jp/program/mounjaro/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "almond-ichigaya",
@@ -7959,7 +8406,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -8007,7 +8454,13 @@
         "gloss": {
           "ko": "일본 어디든 호텔로 배송 (온라인 상담 후)"
         }
-      }
+      },
+      "walkIn": "reservation-required",
+      "walkInSource": "https://almond.clinic/flow/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制となっております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation."
     },
     {
       "id": "tokyo-biancaclinic-2",
@@ -8054,7 +8507,7 @@
         ],
         "consult": 12100
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -8083,7 +8536,13 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://biancaclinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "初診の方は、問診等のご案内がございますので、事前予約の上ご来院ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "First-time patients: please make a reservation in advance before visiting."
     },
     {
       "id": "tokyo-biancaclinic",
@@ -8130,7 +8589,7 @@
         ],
         "consult": 12100
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -8159,7 +8618,13 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://biancaclinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "初診の方は、問診等のご案内がございますので、事前予約の上ご来院ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "First-time patients: please make a reservation in advance before visiting."
     },
     {
       "id": "beauty-on-ginza",
@@ -8287,7 +8752,13 @@
         "howItWorks": "https://japannetclinic.com/ja/mounjaro/"
       },
       "importantInfoSource": "https://japannetclinic.com/ja/mounjaro/",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://japannetclinic.com/ja/mounjaro/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約なしのご来院も可能です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Visits without a reservation are also possible."
     },
     {
       "id": "eastcl-akihabara",
@@ -8341,7 +8812,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8371,7 +8842,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/akihabara/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "秋葉原院 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Akihabara clinic, Wed Dec 2: consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-gotanda",
@@ -8425,7 +8903,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8455,7 +8933,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/gotanda/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "五反田院 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Gotanda clinic, Wed Dec 2: consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-ikebukuro",
@@ -8509,7 +8994,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8539,7 +9024,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/ikebukuro/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/ikebukuro/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-shibuya",
@@ -8593,7 +9085,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8623,7 +9115,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/shibuya/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "渋谷院 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Shibuya clinic, Wed Dec 2: consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-shinbashi",
@@ -8677,7 +9176,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8707,7 +9206,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/shinbashi/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/shinbashi/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-shinjuku-east",
@@ -8761,7 +9267,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8791,7 +9297,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/shinjuku-east/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/shinjuku-east/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-shinjuku-west",
@@ -8845,7 +9358,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8875,7 +9388,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/shinjuku/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/shinjuku/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "eastcl-ueno",
@@ -8929,7 +9449,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -8959,7 +9479,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/ueno/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/ueno/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "goyokiki-online",
@@ -9047,7 +9574,13 @@
       },
       "importantInfoSource": "https://goyokikidoctor.com/prescription/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "walkInSource": "https://goyokikidoctor.com/prescription/mounjaro/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "自宅にいながら診察からお薬の受け取りまで完結できる",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation to receiving the medicine, all from home."
     },
     {
       "id": "hirose-sakurajosui",
@@ -9106,7 +9639,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -9135,133 +9668,13 @@
       "importantInfoSource": "https://hirosenaika-cl.com/menu/medical-diet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official: 5 mg 1ヶ月分（4本）21,000 yen tax included, swabs included."
-    },
-    {
-      "id": "korea-minyon-ginza",
-      "name": "Korea Minyon Clinic Ginza",
-      "nameJa": "韓国みにょんクリニック銀座",
-      "nameKo": "한국 민영 클리닉 긴자",
-      "city": "Tokyo",
-      "area": "Ginza",
-      "address": "中央区銀座4-3-9 天賞堂ビル8、9階, Tokyo, 104-0061",
-      "addressJa": "〒104-0061 東京都中央区銀座4-3-9 天賞堂ビル8、9階",
-      "nearestStation": {
-        "name": "Ginza Station",
-        "nameJa": "銀座駅",
-        "exit": "Exit B4",
-        "walk": "1-minute walk",
-        "source": "https://korea-m.clinic/"
-      },
-      "phone": "03-5579-5993",
-      "website": "https://korea-m.clinic/ko-mounjaro/",
-      "lat": 35.671978,
-      "lng": 139.764328,
-      "pinAccuracy": "approximate",
-      "pinSource": "GSI address search for official address (東京都中央区銀座四丁目３番９号)",
-      "hours": {
-        "mon": "closed",
-        "tue": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "wed": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "thu": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "fri": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "sat": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "sun": [
-          [
-            "10:00",
-            "18:00"
-          ]
-        ],
-        "holiday": "closed",
-        "source": "https://korea-m.clinic/"
-      },
-      "price": {
-        "listed": true,
-        "currency": "JPY",
-        "checked": "2026-12-01",
-        "source": "https://korea-m.clinic/ko-mounjaro/",
-        "lines": [
-          {
-            "doseMg": "2.5",
-            "pens": 4,
-            "jpy": 8000
-          },
-          {
-            "doseMg": "5",
-            "pens": 4,
-            "jpy": 14000
-          },
-          {
-            "doseMg": "7.5",
-            "pens": 4,
-            "jpy": 22000
-          }
-        ],
-        "tax": true,
-        "consult": 0
-      },
-      "reservationOnly": true,
-      "visitModes": [
-        "in-person"
-      ],
-      "tags": [
-        {
-          "id": "korean",
-          "label": "Korean"
-        },
-        {
-          "id": "japanese",
-          "label": "Japanese"
-        },
-        {
-          "id": "visitors",
-          "label": "Accepts visitors"
-        },
-        {
-          "id": "inperson",
-          "label": "In-person"
-        }
-      ],
-      "status": {
-        "prescriptionRequired": "yes",
-        "hotelDelivery": "not_stated",
-        "refrigerationGuidance": "yes",
-        "visitorsAccepted": "yes",
-        "onlineConsult": "not_stated"
-      },
-      "sources": {
-        "mounjaro": "https://korea-m.clinic/ko-mounjaro/",
-        "access": "https://korea-m.clinic/ko-mounjaro/"
-      },
-      "importantInfoSource": "https://korea-m.clinic/ko-mounjaro/",
-      "lastChecked": "2026-12-01",
-      "onlineOnly": false,
-      "priceNote": "Official Korean page (price date 2026-11-14): medication price incl. tax, consultation free. Travelers from Korea add 5,500 for the English prescription document. Longer prescriptions cost less per pen."
+      "priceNote": "Official: 5 mg 1ヶ月分（4本）21,000 yen tax included, swabs included.",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://hirosenaika-cl.com/menu/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約制ですが、予約無しでも受診できます（予約優先）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "It is by reservation, but you can also be seen without one (reservations get priority)."
     },
     {
       "id": "light-omotesando",
@@ -9355,7 +9768,10 @@
       },
       "importantInfoSource": "https://light-clinic.co.jp/faq/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://light-clinic.co.jp/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "light-shinjuku",
@@ -9458,7 +9874,10 @@
       },
       "importantInfoSource": "https://light-clinic.co.jp/faq/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://light-clinic.co.jp/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "nihonbashi-clinic",
@@ -9581,7 +10000,13 @@
         "howItWorks": "https://www.nihonbashiclinic.jp/en/"
       },
       "importantInfoSource": "https://www.nihonbashiclinic.jp/",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "walkIn": "online-only",
+      "walkInSource": "https://www.nihonbashiclinic.jp/medicine-online/mounjaro/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "全国配送・オンライン完結",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Nationwide delivery, completed online."
     },
     {
       "id": "tokyo-origami-clinic",
@@ -9602,7 +10027,7 @@
       },
       "price": {
         "listed": true,
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "checkedPage": "https://origami-clinic.com/",
         "currency": "JPY",
         "source": "https://origami-clinic.com/",
@@ -9636,21 +10061,6 @@
             "doseMg": "15",
             "pens": 4,
             "jpy": 70000
-          },
-          {
-            "doseMg": "2.5",
-            "pens": 12,
-            "jpy": 35970
-          },
-          {
-            "doseMg": "5",
-            "pens": 12,
-            "jpy": 69000
-          },
-          {
-            "doseMg": "7.5",
-            "pens": 12,
-            "jpy": 102000
           }
         ],
         "consult": 0
@@ -9681,10 +10091,13 @@
         "mounjaro": "https://origami-clinic.com/"
       },
       "importantInfoSource": "https://origami-clinic.com/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "priceNote": "Official homepage plans: items without a period appear to be 1-month plans because the 3-month (3ヶ月分) price is 3× the unlabeled price (e.g. 2.5 mg ¥11,990 and 3 months ¥35,970). Consult fee ¥0. Ships to the patient’s home after an online consult. Tax included is not stated."
+      "priceNote": "Official homepage (checked 2 Dec 2026): the 3-month Mounjaro plans are marked as prescribing suspended, so only the 1-month plans are listed here. The shop page also shows most Mounjaro and Zepbound items out of stock. Consult fee ¥0. Ships to your home after an online consult. Tax included is not stated.",
+      "walkIn": "unknown",
+      "walkInSource": "https://origami-clinic.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "oshima-shibuya",
@@ -9765,8 +10178,15 @@
         "mounjaroAndVisitors": "https://shibuya-hifuka.jp/wppage/?p=6017"
       },
       "importantInfoSource": "https://shibuya-hifuka.jp/",
-      "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "lastChecked": "2026-12-02",
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://shibuya-hifuka.jp/faq.html",
+      "walkInChecked": "2026-12-02",
+      "priceNote": "Stock limit (official Mounjaro page, checked 2 Dec 2026): all doses are limited to 1 month's supply per person. The clinic says it will switch from Mounjaro to Zepbound step by step (same active ingredient, tirzepatide, same maker). If Zepbound is delayed, the clinic may offer Mounjaro instead.",
+      "walkInQuote": "初診の診察はご予約不要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "First-visit consultations do not require a reservation."
     },
     {
       "id": "swift-shimbashi",
@@ -9833,7 +10253,10 @@
       },
       "importantInfoSource": "https://www.swift-clinic.com/medical-diet",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.swift-clinic.com/medical-diet",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "shinjuku-ekimae",
@@ -9975,7 +10398,13 @@
         "howItWorks": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html"
       },
       "importantInfoSource": "https://www.shinjyuku-ekimae-clinic.info/access.html",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "walkIn": "yes",
+      "walkInSource": "https://www.shinjyuku-ekimae-clinic.info/first.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は予約制ではありません",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is not reservation-based (\"No reservation needed\")."
     },
     {
       "id": "skinlab-gotanda",
@@ -10185,7 +10614,12 @@
       "importantInfoSource": "https://skinlabtokyo.com/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official English page: one price covers the consultation, prescription and medication (consult ¥0). 4 pens / 1 month, 8 pens / 2 months, 12 pens / 3 months. 6- and 12-month supplies are mentioned as available in the booking form, without a listed price."
+      "priceNote": "Official English page: one price covers the consultation, prescription and medication (consult ¥0). 4 pens / 1 month, 8 pens / 2 months, 12 pens / 3 months. 6- and 12-month supplies are mentioned as available in the booking form, without a listed price.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://skinlabtokyo.com/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "By appointment only",
+      "walkInQuoteLang": "en"
     },
     {
       "id": "wellnest-shibuya",
@@ -10295,7 +10729,10 @@
       },
       "importantInfoSource": "https://diet.wellnest-clinic.jp/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://diet.wellnest-clinic.jp/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-zenclinic",
@@ -10369,7 +10806,10 @@
       "importantInfoSource": "https://www.zenclinic.jp/glp1-medical/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.zenclinic.jp/glp1-medical/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ehealth-shinjuku",
@@ -10536,7 +10976,13 @@
         "howItWorks": "https://diet.ehealthclinic.jp/en"
       },
       "importantInfoSource": "https://ehealthclinic.jp/access/",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-01",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://ehealthclinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "原則、予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "In principle, by reservation."
     },
     {
       "id": "tokyo-hiro-clinic",
@@ -10624,7 +11070,10 @@
       "importantInfoSource": "https://www.hiro-clinic.or.jp/beauty/troubles/diet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Shipping 1,650 yen (Hokkaido/Okinawa 2,200 yen) when delivered."
+      "priceNote": "Shipping 1,650 yen (Hokkaido/Okinawa 2,200 yen) when delivered.",
+      "walkIn": "unknown",
+      "walkInSource": "https://www.hiro-clinic.or.jp/beauty/troubles/diet/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-kameido-sincere",
@@ -10698,7 +11147,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -10721,7 +11170,13 @@
       },
       "importantInfoSource": "https://kameido-sincere.com/im/antiobesity/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kameido-sincere.com/reservation/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は時間帯予約制です（予約患者さまのみの診療となります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic uses timed-slot reservations (only reserved patients are seen)."
     },
     {
       "id": "tokyo-e-clinic",
@@ -10795,7 +11250,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -10828,7 +11283,13 @@
       "importantInfoSource": "https://e-clinic.gr.jp/medical_diet/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://e-clinic.gr.jp/guide",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約制とさせていただいております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We operate by reservation."
     },
     {
       "id": "tokyo-pcr",
@@ -10895,7 +11356,10 @@
       },
       "importantInfoSource": "https://pcr.luna-dr.com/ueno/column/lp/medical-diet-ueno/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://pcr.luna-dr.com/ueno/column/lp/medical-diet-ueno/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-shinjuku",
@@ -10979,7 +11443,13 @@
       },
       "importantInfoSource": "https://shinjuku.clinic/private.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://shinjuku.clinic/first.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は予約制ではありません",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is not reservation-based; you may wait depending on crowding."
     },
     {
       "id": "tokyo-hinyouki-shokaki",
@@ -11063,7 +11533,13 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "areaInferred": true
+      "areaInferred": true,
+      "walkIn": "yes",
+      "walkInSource": "https://hinyouki-shokaki.jp/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%ef%bc%88%e6%9d%a5%e9%99%a2%e3%81%a7%e3%82%82%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%81%a7%e3%82%82",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約は不要ですので",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "No reservation is needed; please come directly to the clinic at a convenient time."
     },
     {
       "id": "tokyo-shibuya-msc",
@@ -11159,7 +11635,13 @@
       },
       "importantInfoSource": "https://www.shibuya-msc.jp/price-list/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://www.shibuya-msc.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約なしでもできる限り対応いたしますが、診療状況によってはお待ち時間が長くなる場合がございます",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We will accommodate you as far as possible without a reservation, but waiting may be long depending on how busy we are."
     },
     {
       "id": "tokyo-akihabara-sincere",
@@ -11233,7 +11715,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -11256,7 +11738,13 @@
       },
       "importantInfoSource": "https://akihabara-sincere.com/im/antiobesity/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://akihabara-sincere.com/reservation/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は時間帯予約制です（予約患者さまのみの診療となります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic uses timed-slot reservations (only reserved patients are seen)."
     },
     {
       "id": "tokyo-roppongi-skin",
@@ -11330,7 +11818,13 @@
       },
       "importantInfoSource": "https://roppongi-skin.com/method/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://roppongi-skin.com/aboutus/flow/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "原則として完全予約診療とさせていただいております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "As a rule, completely by-reservation practice."
     },
     {
       "id": "ikegawa-toon",
@@ -11464,7 +11958,10 @@
       },
       "importantInfoSource": "https://ikegawa-clinic.com/en/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "unknown",
+      "walkInSource": "https://ikegawa-clinic.com/en/flow/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "yokohama-eastcl",
@@ -11518,7 +12015,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": true,
+      "reservationOnly": false,
       "visitModes": [
         "in-person",
         "online"
@@ -11546,7 +12043,14 @@
       },
       "importantInfoSource": "https://www.eastcl.com/yokohama/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.eastcl.com/yokohama/medical-diet/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
+      "walkInNote": "today"
     },
     {
       "id": "tifa-yokohama",
@@ -11636,7 +12140,13 @@
       },
       "importantInfoSource": "https://yokohama.tifaclinic.jp/menu/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://yokohama.tifaclinic.jp/menu/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は予約制であり、ご予約ごとに医師や看護師の時間と施術室を確保しております。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "The clinic is by reservation: each booking reserves doctor and nurse time and a treatment room."
     },
     {
       "id": "unmed-motomachi",
@@ -11683,7 +12193,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -11719,7 +12229,13 @@
       },
       "importantInfoSource": "https://www.unmed-clinic.jp/mounjaro",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.unmed-clinic.jp/mounjaro",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ホームページから内科枠（外来予約⇒初診⇒その他）でご予約してください。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Please reserve from the website (internal-medicine slot)."
     },
     {
       "id": "yokohama-front",
@@ -11773,7 +12289,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -11796,7 +12312,13 @@
       },
       "importantInfoSource": "https://yokohamafront-clinic.jp/diet.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://yokohamafront-clinic.jp/first.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院の初診は完全予約制になります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "First visits are completely by reservation."
     },
     {
       "id": "yokohama-hongodai-hc",
@@ -11860,7 +12382,7 @@
         "tax": true,
         "consult": 2000
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -11888,7 +12410,13 @@
       },
       "importantInfoSource": "https://hongodai-hc.com/%e8%82%a5%e6%ba%80%e7%97%87%e5%a4%96%e6%9d%a5%ef%bc%88%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e5%a4%96%e6%9d%a5%ef%bc%89",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://hongodai-hc.com/?p=1442",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "直接来院はせず下記予約システムから予約をお願いいたします",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Please do not come directly; please book via the reservation system below."
     },
     {
       "id": "dr-body-ginza",
@@ -12020,7 +12548,10 @@
       },
       "importantInfoSource": "https://dr-iryoubody-clinic.com/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://dr-iryoubody-clinic.com/price/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "hclinic-shinjuku",
@@ -12117,7 +12648,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -12149,7 +12680,13 @@
       },
       "importantInfoSource": "https://www.hclinic-shinjuku.com/jihi.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.hclinic-shinjuku.com/jihi.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation."
     },
     {
       "id": "hmc-nishi-shinjuku",
@@ -12237,7 +12774,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -12260,7 +12797,13 @@
       },
       "importantInfoSource": "https://www.healthmanagementclinic.com/obesity/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.healthmanagementclinic.com/obesity/mounjaro_noweightloss/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "完全予約制でプライバシーにも配慮",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation, with privacy in mind."
     },
     {
       "id": "beans-ikebukuro",
@@ -12420,7 +12963,13 @@
       },
       "importantInfoSource": "https://beans-mc.jp/treatment/mounjaro/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://beans-mc.jp/access/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "はい、予約なしでも受診いただけます。ただし、Web予約をご利用いただくと待ち時間を短縮できますので、事前のご予約をおすすめしております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Yes, you can be seen without a reservation, but web booking shortens waiting, so advance booking is recommended."
     },
     {
       "id": "metropolitan-ikebukuro",
@@ -12517,7 +13066,13 @@
       },
       "importantInfoSource": "https://diet.metropolitan-clinic.com/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://diet.metropolitan-clinic.com",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約は不要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation is not necessary. Consultation is mainly in person, in order of arrival."
     },
     {
       "id": "kanda-ekimae-naika",
@@ -12633,7 +13188,10 @@
       },
       "importantInfoSource": "https://www.kandacli.com/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.kandacli.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "renex-roppongi",
@@ -12717,7 +13275,7 @@
         "tax": true,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -12740,7 +13298,13 @@
       },
       "importantInfoSource": "https://renex.roppongi.clinic/menu/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://renex.roppongi.clinic/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約がない場合、受付することができないため、ご予約の上ご来院ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We cannot accept you without a reservation, so please book before visiting."
     },
     {
       "id": "shimbashi-day",
@@ -12868,7 +13432,13 @@
       },
       "importantInfoSource": "https://1dc.jp/me/sinryonaiyo/dietgairai/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://1dc.jp/me/service_booking/online_sinryo_yoyaku/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "＜完全予約制＞",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "<Completely by reservation>"
     },
     {
       "id": "shinjuku-naika-dm",
@@ -12986,7 +13556,13 @@
       },
       "importantInfoSource": "https://shinjuku-naika.clinic/service/obesity",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://shinjuku-naika.clinic/access/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "「完全予約制」となります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is \"completely by reservation\"."
     },
     {
       "id": "shimada-shinjuku",
@@ -13069,8 +13645,8 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
-        "source": "https://naika.clinic/medical/mounjaro.html",
+        "checked": "2026-12-02",
+        "source": "https://naika.clinic/blog/mounjaro-continuation-price/",
         "lines": [
           {
             "doseMg": "2.5",
@@ -13101,6 +13677,36 @@
             "doseMg": "15",
             "pens": 1,
             "jpy": 14000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 30000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 54000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 72000
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 96000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 120000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 144000
           }
         ],
         "tax": true,
@@ -13128,8 +13734,12 @@
         "access": "https://naika.clinic/"
       },
       "importantInfoSource": "https://naika.clinic/medical/mounjaro.html",
-      "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "lastChecked": "2026-12-02",
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://naika.clinic/medical/mounjaro.html",
+      "walkInChecked": "2026-12-02",
+      "priceNote": "The 12-pen (3-month) set prices are for continuing prescriptions, when the doctor agrees. Price change announced: the 7.5 mg 12-pen set rises from ¥72,000 to ¥75,000 (tax included) for purchases from 5 Jan 2027 (clinic blog, checked 2 Dec 2026). The price shown is today's. Please confirm with the clinic."
     },
     {
       "id": "shinagawa-front",
@@ -13246,7 +13856,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -13269,7 +13879,13 @@
       },
       "importantInfoSource": "https://tokyo-shinagawafront-clinic.nanshukai.jp/diet.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://tokyo-shinagawafront-clinic.nanshukai.jp/first.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院の初診は完全予約制になります",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "First visits are completely by reservation."
     },
     {
       "id": "ueno-okachimachi-naika",
@@ -13397,7 +14013,13 @@
       },
       "importantInfoSource": "https://uonc.jp/medical/private_medicalcare/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://uonc.jp/first/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約なしでも受診いただけますが、ご予約していただくとよりスムーズに診療が受けられます。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "You can be seen without a reservation, but booking makes the visit smoother."
     },
     {
       "id": "willbe-ginza",
@@ -13524,7 +14146,10 @@
       },
       "importantInfoSource": "https://willbe-clinic.com/slimming/menu/glp1/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://willbe-clinic.com/slimming/menu/glp1/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "willbe-shinjuku",
@@ -13642,7 +14267,10 @@
       },
       "importantInfoSource": "https://willbe-clinic.com/slimming/menu/glp1/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://willbe-clinic.com/slimming/menu/glp1/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-silk-shinjuku",
@@ -13736,12 +14364,12 @@
             "20:00"
           ]
         ],
-        "source": "https://tokyosilkclinic.com/"
+        "source": "https://tokyosilkclinic.com/mounjaro/"
       },
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -13808,7 +14436,7 @@
         "tax": null,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -13847,7 +14475,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -13858,7 +14486,14 @@
           "en": "Okinawa and remote islands: extra shipping fee.",
           "ko": "오키나와·낙도는 배송비 별도"
         }
-      }
+      },
+      "priceNote": "Reported 1-month limit (low stock): a notice seen at the clinic says Mounjaro is limited to one month's supply per person. This is not on the clinic's website, so please confirm with the clinic. The clinic's site says stock changes by day and it cannot hold items.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしで行けますかご予約が必要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Can I go without a reservation?"
     },
     {
       "id": "tokyo-silk-kanda",
@@ -13952,12 +14587,12 @@
             "20:00"
           ]
         ],
-        "source": "https://tokyosilkclinic.com/access/"
+        "source": "https://tokyosilkclinic.com/mounjaro/"
       },
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -14024,7 +14659,7 @@
         "tax": null,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -14064,7 +14699,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-02",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -14075,7 +14710,14 @@
           "en": "Okinawa and remote islands: extra shipping fee.",
           "ko": "오키나와·낙도는 배송비 별도"
         }
-      }
+      },
+      "priceNote": "Reported 1-month limit (low stock): a notice seen at the clinic says Mounjaro is limited to one month's supply per person. This is not on the clinic's website, so please confirm with the clinic. The clinic's site says stock changes by day and it cannot hold items.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしで行けますかご予約が必要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Can I go without a reservation?"
     },
     {
       "id": "light-osaka",
@@ -14227,7 +14869,10 @@
       },
       "importantInfoSource": "https://light-clinic.co.jp/clinic/osaka/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://light-clinic.co.jp/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "private-skin-umeda",
@@ -14372,7 +15017,14 @@
       },
       "importantInfoSource": "https://private-skin.clinic/price/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://private-skin.clinic/faq/",
+      "walkInChecked": "2026-12-02",
+      "priceNote": "The clinic's site has a Mounjaro price-change notice (date not captured). The prices shown here were checked on 1 Dec 2026, so please check with the clinic for the current price.",
+      "walkInQuote": "完全予約制",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Completely by reservation."
     },
     {
       "id": "light-nagoya",
@@ -14522,7 +15174,10 @@
       },
       "importantInfoSource": "https://light-clinic.co.jp/price-nagoya/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://light-clinic.co.jp/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "clinicup-omori",
@@ -14688,7 +15343,13 @@
       "importantInfoSource": "https://machinoma-naika.com/medical/mounjaro.html",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official: consult fee 0; in-clinic pickup no shipping; online adds 2,000 yen cool delivery."
+      "priceNote": "Official: consult fee 0; in-clinic pickup no shipping; online adds 2,000 yen cool delivery.",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://machinoma-naika.com/first.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約なしでも受診可能ですが、混雑時はお待ちいただく場合があります。事前予約をおすすめしています",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Possible without a reservation, but you may wait when crowded; advance booking is recommended."
     },
     {
       "id": "lightmental-shibuya",
@@ -14822,7 +15483,7 @@
         "tax": true,
         "consult": 1100
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -14851,7 +15512,13 @@
       "importantInfoSource": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Hours shown are the clinic's general hours."
+      "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Hours shown are the clinic's general hours.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://light-clinic.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "原則予約制となっておりますが、当日空きのあることもありますので、ご相談ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "In principle by reservation, but same-day openings sometimes exist - please ask."
     },
     {
       "id": "lightmental-takadanobaba",
@@ -15003,7 +15670,7 @@
         "tax": true,
         "consult": 1100
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -15032,7 +15699,13 @@
       "importantInfoSource": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Weekend evening slots marked ※ on the official table are not shown."
+      "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Weekend evening slots marked ※ on the official table are not shown.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://light-clinic.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "原則予約制となっておりますが、当日空きのあることもありますので、ご相談ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "In principle by reservation, but same-day openings sometimes exist - please ask."
     },
     {
       "id": "face-skin-higashishinjuku",
@@ -15192,7 +15865,10 @@
       "importantInfoSource": "https://face-skin-clinic.com/11-12/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official Nov–Dec 2026 price list (tax included). Extra 1,000 yen off with Instagram follow + mention."
+      "priceNote": "Official Nov–Dec 2026 price list (tax included). Extra 1,000 yen off with Instagram follow + mention.",
+      "walkIn": "unknown",
+      "walkInSource": "https://face-skin-clinic.com/11-12/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "apollo-harajuku",
@@ -15279,7 +15955,13 @@
       "importantInfoSource": "https://apolloclinic.jp/price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price list shows 'マンジャロ（5mg）1ヶ月分 16,500' (tax included); pen count per month not printed. Counseling 3,300 yen unless a treatment is done the same day (official FAQ). Irregular holidays."
+      "priceNote": "Official price list shows 'マンジャロ（5mg）1ヶ月分 16,500' (tax included); pen count per month not printed. Counseling 3,300 yen unless a treatment is done the same day (official FAQ). Irregular holidays.",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://apolloclinic.jp/reserve",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "事前予約をおすすめしています",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Advance reservation is recommended; if you come without one you may wait a long time."
     },
     {
       "id": "nozomi-kitashinagawa",
@@ -15442,7 +16124,10 @@
       "importantInfoSource": "https://www.nozomiclinic.jp/blog/post-1082/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official new prices from 2026-08-10 (tax included, price table image on the official blog). First visit counseling 2,200 yen. Up to 3 months (12 pens) per visit; 12-pen price not listed."
+      "priceNote": "Official new prices from 2026-08-10 (tax included, price table image on the official blog). First visit counseling 2,200 yen. Up to 3 months (12 pens) per visit; 12-pen price not listed.",
+      "walkIn": "unknown",
+      "walkInSource": "https://www.nozomiclinic.jp/blog/post-1082/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "wakamatsukawada",
@@ -15580,7 +16265,13 @@
       "importantInfoSource": "https://wakamatsukawada-clinic.jp/%e8%87%aa%e7%94%b1%e8%a8%ba%e7%99%82/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers."
+      "priceNote": "Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers.",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://wakamatsukawada-clinic.jp/%e4%ba%88%e7%b4%84%e6%96%b9%e6%b3%95/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約なしでの受診も可能ですが、予約優先",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Visits without a reservation are possible, but reservations take priority."
     },
     {
       "id": "shibuya-kimura",
@@ -15727,7 +16418,7 @@
         "tax": null,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -15765,7 +16456,13 @@
       "importantInfoSource": "https://shibuyakimuraclinic.com/price/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price from 2026-08-03. Official site says English and Chinese support available."
+      "priceNote": "Official price from 2026-08-03. Official site says English and Chinese support available.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://shibuyakimuraclinic.com/price/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "ご予約必須",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Reservation required (visits without a reservation cannot be accepted)."
     },
     {
       "id": "landg-shinjuku",
@@ -15933,7 +16630,10 @@
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
       "priceNote": "Official (tax included). Bulk discount: 4 boxes minus 1,000 yen, 6 boxes (12 pens) minus 2,000 yen, 8 boxes minus 3,000 yen. Optional blood test 5,500 yen.",
-      "price12Note": "Official bulk rule: 6 boxes (12 pens) total minus 2,000 yen"
+      "price12Note": "Official bulk rule: 6 boxes (12 pens) total minus 2,000 yen",
+      "walkIn": "unknown",
+      "walkInSource": "https://landg.or.jp/price/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ubclinic-omotesando",
@@ -15992,7 +16692,7 @@
         "tax": null,
         "consult": null
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -16016,7 +16716,13 @@
       "importantInfoSource": "https://ubomote.net/price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price list; tax treatment and consult fee not stated."
+      "priceNote": "Official price list; tax treatment and consult fee not stated.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://ubomote.net/faq",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当クリニックは、完全予約制とさせていただいております。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation."
     },
     {
       "id": "ta-ginza",
@@ -16138,7 +16844,10 @@
       "importantInfoSource": "https://ginza.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://ginza.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-shinjuku",
@@ -16260,7 +16969,10 @@
       "importantInfoSource": "https://shinjuku.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://shinjuku.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-yokohama",
@@ -16351,7 +17063,10 @@
       "importantInfoSource": "https://yokohama.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://yokohama.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-osaka",
@@ -16472,7 +17187,10 @@
       "importantInfoSource": "https://osaka.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://osaka.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-sapporo",
@@ -16563,7 +17281,10 @@
       "importantInfoSource": "https://sapporo.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://sapporo.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-sendai",
@@ -16654,7 +17375,10 @@
       "importantInfoSource": "https://sendai.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens)."
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "walkIn": "unknown",
+      "walkInSource": "https://sendai.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "nagoya-hosokawa-geka",
@@ -16814,7 +17538,13 @@
       "importantInfoSource": "https://www.hosoge.com/news_detail?actual_object_id=1533",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price from 2026-06-01. In-clinic: drug price only. Online adds 1,000 yen shipping. No appointment needed."
+      "priceNote": "Official price from 2026-06-01. In-clinic: drug price only. Online adds 1,000 yen shipping. No appointment needed. The clinic's site has a Mounjaro price-change notice (date not captured). The prices shown here were checked on 1 Dec 2026, so please check with the clinic for the current price.",
+      "walkIn": "yes",
+      "walkInSource": "https://www.hosoge.com/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約は不要です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "A reservation is not needed. We basically see patients in order of arrival."
     },
     {
       "pinAccuracy": "building",
@@ -16962,7 +17692,10 @@
         "clinic": "https://yamamotoclinic.or.jp/clinic/"
       },
       "importantInfoSource": "https://yamamotoclinic.or.jp/beauty/m-diet/",
-      "priceNote": "Official medical diet price list: 1 month = 4 kits, tax included. 10 mg and above are ordered on request (ask about stock). In-person or online consult. Beauty/diet doctor days vary by weekday (see the clinic page)."
+      "priceNote": "Official medical diet price list: 1 month = 4 kits, tax included. 10 mg and above are ordered on request (ask about stock). In-person or online consult. Beauty/diet doctor days vary by weekday (see the clinic page).",
+      "walkIn": "unknown",
+      "walkInSource": "https://yamamotoclinic.or.jp/beauty/m-diet/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "pinAccuracy": "building",
@@ -17072,7 +17805,10 @@
         "chinese": "https://ggclinic.jp/medical-diet/zh/"
       },
       "importantInfoSource": "https://ggclinic.jp/",
-      "priceNote": "Official price: 4-pen set, tax included; consultation 0 yen (medicine only). Mainly online consults (nationwide); for an in-person visit, contact the clinic in advance. Reception until 18:00."
+      "priceNote": "Official price: 4-pen set, tax included; consultation 0 yen (medicine only). Mainly online consults (nationwide); for an in-person visit, contact the clinic in advance. Reception until 18:00.",
+      "walkIn": "unknown",
+      "walkInSource": "https://ggclinic.jp/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-kawagoe",
@@ -17166,7 +17902,10 @@
       "importantInfoSource": "https://kawagoe.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (Kawagoe TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page."
+      "priceNote": "Official TA Clinic group price (Kawagoe TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
+      "walkIn": "unknown",
+      "walkInSource": "https://kawagoe.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "ta-takasaki",
@@ -17260,7 +17999,10 @@
       "importantInfoSource": "https://takasaki.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (Takasaki TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page."
+      "priceNote": "Official TA Clinic group price (Takasaki TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
+      "walkIn": "unknown",
+      "walkInSource": "https://takasaki.taclinic.jp/price/surgery_other/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "pinAccuracy": "building",
@@ -17396,7 +18138,13 @@
         "access": "https://www.funairi-otona-kodomo.com/access/"
       },
       "importantInfoSource": "https://www.funairi-otona-kodomo.com/treatment/private-medical-care.html",
-      "priceNote": "Official self-pay price list (tax included): 5 mg 4 doses (1 month) 19,500 yen. Last reception 18:45. Closed Wed, Sun, holidays, Obon and New Year. Repeat prescriptions without a doctor visit need no repeat-visit fee."
+      "priceNote": "Official self-pay price list (tax included): 5 mg 4 doses (1 month) 19,500 yen. Last reception 18:45. Closed Wed, Sun, holidays, Obon and New Year. Repeat prescriptions without a doctor visit need no repeat-visit fee.",
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://www.funairi-otona-kodomo.com/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "直接ご来院いただいた場合、予約の方が優先となるため、長時間お待たせしたり、後日の予約をご案内せざるを得ない場合がございます",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Direct walk-ins are possible but reservations have priority, so you may wait long or be asked to come back another day."
     },
     {
       "pinAccuracy": "building",
@@ -17557,7 +18305,10 @@
         "clinic": "https://kume-clinic.com/"
       },
       "importantInfoSource": "https://kume-clinic-cosme.com/product/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad5-0%ef%bd%8d%ef%bd%87-4%e6%9c%ac/",
-      "priceNote": "Official clinic price (tax included, medicine only): 5 mg 4 pens (4 weeks) 20,900 yen. Consultation and test fees are extra. Hours shown are dermatology reception times. The clinic's online shop is for repeat purchases by existing patients."
+      "priceNote": "Official clinic price (tax included, medicine only): 5 mg 4 pens (4 weeks) 20,900 yen. Consultation and test fees are extra. Hours shown are dermatology reception times. The clinic's online shop is for repeat purchases by existing patients.",
+      "walkIn": "unknown",
+      "walkInSource": "https://kume-clinic.com/faq/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "kyoto-kajiyama",
@@ -17699,7 +18450,12 @@
       },
       "importantInfoSource": "https://www.kajiyama-clinic.com/news/1434",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://www.kajiyama-clinic.com/?page_id=3301",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "Walk-in visits during reception hours are accepted",
+      "walkInQuoteLang": "en"
     },
     {
       "id": "pococli-online",
@@ -17816,7 +18572,13 @@
       },
       "importantInfoSource": "https://mounjaro-japan.com/",
       "lastChecked": "2026-11-24",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "walkInSource": "https://pococli.com/?page_id=257",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "マンジャロ専門オンラインクリニック",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Mounjaro-specialist online clinic."
     },
     {
       "id": "sapporo-yuushin",
@@ -17901,7 +18663,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-02",
         "source": "https://www.ys-med.com/diet/ja/mounjaro/",
         "lines": [
           {
@@ -17948,7 +18710,7 @@
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Medicine price; shipping is extra for online orders (flat 2,500, Kyushu and Okinawa +800); no shipping for in-clinic pickup. Consultation 0 if your medicine and dose are already decided, 3,300 if you want advice. Customs certificate 3,300.",
+      "priceNote": "Online orders add shipping (flat ¥2,500; Kyushu and Okinawa +¥800); none for in-clinic pickup. Consultation ¥0 if your medicine and dose are already decided, ¥5,500 if you want advice on medicine, dose or plan (clinic page, checked 2 Dec 2026).",
       "reservationOnly": false,
       "visitModes": [
         "in-person",
@@ -17989,8 +18751,14 @@
         "access": "https://www.ys-med.com/"
       },
       "importantInfoSource": "https://www.ys-med.com/diet/ja/mounjaro/",
-      "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "lastChecked": "2026-12-02",
+      "onlineOnly": false,
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://www.ys-med.com/zepbound-jp/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "平日：予約優先（予約なしでも受診できますが、ご予約が埋まっている日は数時間お待ちいただくことがあります）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Weekdays: reservation priority (you can be seen without one, but on fully booked days you may wait several hours)."
     },
     {
       "id": "shime-nakagawa",
@@ -18052,7 +18820,13 @@
       },
       "importantInfoSource": "https://n-naika.net/examination/examination06/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://n-naika.net/reservation/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "受付順（予約不要）での診療を基本としております",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "We basically see patients in order of reception (no reservation needed)."
     },
     {
       "id": "umi-koyama",
@@ -18133,7 +18907,10 @@
       },
       "importantInfoSource": "https://koyama-naika.com/medical/medical13.html",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://koyama-naika.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "yonago-tominaga-otani",
@@ -18189,7 +18966,10 @@
       },
       "importantInfoSource": "https://www.tomy1014.com/beauty/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.tomy1014.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-shinjuku-southern",
@@ -18246,7 +19026,10 @@
       },
       "importantInfoSource": "https://shinjyuku-clinic.jp/self-pay",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://shinjyuku-clinic.jp/feveroutpatient",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-okachi",
@@ -18338,7 +19121,7 @@
         "consult": 0
       },
       "priceNote": "¥25,900 for 5 mg × 4 pens, tax included. First-visit and return consult fees are ¥0 and are included in the displayed prices. English medical documents ¥3,300 extra.",
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person"
       ],
@@ -18375,7 +19158,13 @@
       },
       "importantInfoSource": "https://okachi-clinic.jp/en/medical-diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://okachi-clinic.jp/faq/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "当院は完全予約制です",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "This clinic is completely by reservation (same-day slots may be available)."
     },
     {
       "id": "tokyo-fast-clinic",
@@ -18449,7 +19238,10 @@
       },
       "importantInfoSource": "https://thefastclinic.com/diet/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://thefastclinic.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "japan-web-clinic",
@@ -18526,7 +19318,12 @@
       },
       "importantInfoSource": "https://care.bw-med.clinic/products/mounjaro",
       "lastChecked": "2026-12-01",
-      "onlineOnly": true
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "walkInSource": "https://care.bw-med.clinic/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "Video consultation, about 10 min No appointment needed",
+      "walkInQuoteLang": "en"
     },
     {
       "id": "hiroshima-yamamoto-naika",
@@ -18668,7 +19465,13 @@
       "importantInfoSource": "https://yamamoto-naika-clinic.com/menu/diet.html",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official prices are per pen, tax included. A monthly estimate on the same page for the introductory 2.5 mg dose is first-visit fee + ¥12,000 and up (4 weekly injections); the first-visit fee amount is not stated. The previous 4-pen totals matched 4 × these per-pen prices."
+      "priceNote": "Official prices are per pen, tax included. A monthly estimate on the same page for the introductory 2.5 mg dose is first-visit fee + ¥12,000 and up (4 weekly injections); the first-visit fee amount is not stated. The previous 4-pen totals matched 4 × these per-pen prices.",
+      "walkIn": "yes",
+      "walkInSource": "https://yamamoto-naika-clinic.com/menu/diet.html",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "予約制ではありませんので、診療時間内に、直接ご来院ください",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "It is not by reservation, so please come directly during consultation hours."
     },
     {
       "id": "shime-mirai-stc",
@@ -18802,7 +19605,10 @@
       },
       "importantInfoSource": "https://miraistcclinic.com/treatment-menu/",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://miraistcclinic.com/",
+      "walkInChecked": "2026-12-02"
     },
     {
       "id": "tokyo-aiwa-sengawa",
@@ -18941,7 +19747,13 @@
       },
       "importantInfoSource": "https://aiwa-clinic.jp/self",
       "lastChecked": "2026-12-01",
-      "onlineOnly": false
+      "onlineOnly": false,
+      "walkIn": "yes",
+      "walkInSource": "https://aiwa-clinic.jp/self",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "自由診療(予約不要)",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Self-pay treatment (no reservation needed)."
     },
     {
       "id": "slim-clinic-shinsaibashi",
@@ -19043,7 +19855,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-higashi-shinsaibashi",
@@ -19145,7 +19963,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-umeda",
@@ -19247,7 +20071,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-tennoji",
@@ -19349,7 +20179,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kyoto",
@@ -19451,7 +20287,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kobe-sannomiya",
@@ -19553,7 +20395,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-tenjin",
@@ -19656,7 +20504,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kokura",
@@ -19758,7 +20612,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-shibuya",
@@ -19860,7 +20720,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-ikebukuro",
@@ -19962,7 +20828,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-ikebukuro-west",
@@ -20064,7 +20936,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-ueno",
@@ -20166,7 +21044,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-ginza",
@@ -20268,7 +21152,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kawasaki",
@@ -20370,7 +21260,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-yokohama",
@@ -20472,7 +21368,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-chiba",
@@ -20574,7 +21476,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-nagoya",
@@ -20676,7 +21584,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-sapporo",
@@ -20778,7 +21692,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-naha",
@@ -20880,7 +21800,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-sendai",
@@ -20982,7 +21908,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-aomori",
@@ -21084,7 +22016,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-takasaki",
@@ -21186,7 +22124,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kanazawa",
@@ -21288,7 +22232,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-shizuoka",
@@ -21390,7 +22340,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-hiroshima",
@@ -21492,7 +22448,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kumamoto",
@@ -21594,7 +22556,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-kagoshima",
@@ -21696,7 +22664,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-takamatsu",
@@ -21798,7 +22772,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-matsuyama",
@@ -21900,7 +22880,13 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": null
+      "phone": null,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
     },
     {
       "id": "slim-clinic-nagasaki",
@@ -22041,7 +23027,167 @@
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "phone": "050-2030-6782"
+      "phone": "050-2030-6782",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://kr.slim-clinic.beauty/guide/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+    },
+    {
+      "id": "ekimae-fujita-ama",
+      "name": "Ekimae Fujita Clinic",
+      "nameJa": "駅前ふじたクリニック",
+      "nameKo": "에키마에 후지타 클리닉",
+      "city": "Ama",
+      "area": "Jimokuji",
+      "address": "KAFO Bldg 1F, 103 Goida, Jimokuji, Ama, Aichi 490-1111",
+      "addressJa": "〒490-1111 愛知県あま市甚目寺五位田103番地 KAFOビル1F",
+      "phone": "052-462-0222",
+      "website": "https://www.ekimae-fujita.com/",
+      "nearestStation": {
+        "name": "Jimokuji Station (Meitetsu Tsushima Line)",
+        "nameJa": "名鉄甚目寺駅",
+        "exit": null,
+        "walk": "About a 3-minute walk",
+        "source": "https://www.ekimae-fujita.com/clinic.html"
+      },
+      "lat": 35.197418,
+      "lng": 136.824692,
+      "pinAccuracy": "building",
+      "pinSource": "GSI 愛知県あま市甚目寺五位田103番地",
+      "hours": {
+        "mon": [
+          [
+            "9:00",
+            "12:15"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "9:00",
+            "12:15"
+          ]
+        ],
+        "wed": [
+          [
+            "9:00",
+            "12:15"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "9:00",
+            "12:15"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "9:00",
+            "12:15"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "9:00",
+            "12:15"
+          ]
+        ],
+        "sun": "closed",
+        "holiday": "closed",
+        "notes": [],
+        "source": "https://www.ekimae-fujita.com/clinic.html"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-02",
+        "source": "https://www.ekimae-fujita.com/doc/manjaro_20261106.pdf",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 9000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 19000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 27000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 35000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 42000
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 50000
+          }
+        ],
+        "tax": null,
+        "consult": null
+      },
+      "priceNote": "1 month = 4 pens; every price includes the ¥1,000 consultation fee. The clinic's pages do not say whether tax is included. Mail orders cost ¥2,000 more (handling and shipping), up to 10 people a day, shipped after payment is confirmed. Please confirm tax and whether visitors from abroad are accepted with the clinic.",
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "not_stated",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "mounjaro": "https://www.ekimae-fujita.com/",
+        "price": "https://www.ekimae-fujita.com/doc/manjaro_20261106.pdf",
+        "access": "https://www.ekimae-fujita.com/clinic.html",
+        "booking": "https://www.ekimae-fujita.com/mounjaro/pc.php"
+      },
+      "importantInfoSource": "https://www.ekimae-fujita.com/",
+      "lastChecked": "2026-12-02",
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://www.ekimae-fujita.com/",
+      "walkInChecked": "2026-12-02",
+      "walkInQuote": "購入希望の患者さんは、ホームページからの購入予約をお願い致します",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Patients wishing to buy: please make a purchase reservation on the website."
     }
   ],
   "pricesCheckedOn": "2026-12-01",
