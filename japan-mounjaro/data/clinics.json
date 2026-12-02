@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-02",
+  "generatedOn": "2026-12-03",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -166,27 +166,100 @@
       "address": "福岡市博多区博多駅東2-2-2 博多東ハニービル208, Fukuoka, 812-0013",
       "addressJa": "〒812-0013 福岡県福岡市博多区博多駅東2-2-2 博多東ハニービル208",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Hakata Station",
+        "nameJa": "JR博多駅",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/hakata/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/hakata/"
       },
-      "phone": "055-524-0678",
+      "phone": "092-413-0181",
       "website": "https://www.eastcl.com/hakata/medical-diet/",
       "lat": 33.589874,
       "lng": 130.423386,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (福岡県福岡市博多区博多駅東二丁目２番２号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/hakata/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/hakata/"
       },
       "price": {
         "listed": true,
@@ -235,15 +308,11 @@
         "access": "https://www.eastcl.com/hakata/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/hakata/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/hakata/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "fontana-tenjin",
@@ -2030,27 +2099,100 @@
       "address": "広島市南区猿猴橋町2-11 広島駅前クリニックビル6F, Hiroshima, 732-0823",
       "addressJa": "〒732-0823 広島県広島市南区猿猴橋町2-11 広島駅前クリニックビル6F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "Hiroshima Station",
+        "nameJa": "広島駅",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/hiroshima/medical-diet/"
+        "source": "https://www.eastcl.com/hiroshima/"
       },
-      "phone": "055-524-0678",
+      "phone": "082-568-6800",
       "website": "https://www.eastcl.com/hiroshima/medical-diet/",
       "lat": 34.395363,
       "lng": 132.475998,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (広島県広島市南区猿猴橋町２番１１号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/hiroshima/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/hiroshima/"
       },
       "price": {
         "listed": true,
@@ -2099,15 +2241,11 @@
         "access": "https://www.eastcl.com/hiroshima/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/hiroshima/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/hiroshima/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "hiroshima-kypros",
@@ -2764,27 +2902,73 @@
       "address": "北九州市小倉北区京町2-7-7 ONOビル5F, Fukuoka, 802-0002",
       "addressJa": "〒802-0002 福岡県北九州市小倉北区京町2-7-7 ONOビル5F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Kokura Station",
+        "nameJa": "JR小倉駅",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/kokura/medical-diet/"
+        "walk": "4-minute walk",
+        "source": "https://www.eastcl.com/kokura/"
       },
-      "phone": "055-524-0678",
+      "phone": "093-521-1131",
       "website": "https://www.eastcl.com/kokura/medical-diet/",
       "lat": 33.88586,
       "lng": 130.881363,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (福岡県北九州市小倉北区京町二丁目７番７号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/kokura/medical-diet/"
+        "mon": "closed",
+        "tue": "closed",
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": "closed",
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/kokura/"
       },
       "price": {
         "listed": true,
@@ -2833,15 +3017,11 @@
         "access": "https://www.eastcl.com/kokura/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/kokura/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/kokura/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "atoll-kokura",
@@ -3197,27 +3377,100 @@
       "address": "神戸市中央区加納町4-3-2 近藤ビル5階, Hyogo, 650-0001",
       "addressJa": "〒650-0001 兵庫県神戸市中央区加納町4-3-2 近藤ビル5階",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Sannomiya (West exit) / Hankyu Sannomiya (East exit)",
+        "nameJa": "JR三宮西口・阪急三宮東口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/sannomiya/"
       },
-      "phone": "055-524-0678",
+      "phone": "078-391-1181",
       "website": "https://www.eastcl.com/sannomiya/medical-diet/",
       "lat": 34.694584,
       "lng": 135.193497,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (兵庫県神戸市中央区加納町四丁目３番２号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/sannomiya/"
       },
       "price": {
         "listed": true,
@@ -3266,15 +3519,11 @@
         "access": "https://www.eastcl.com/sannomiya/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/sannomiya/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "kobe-loopclinic",
@@ -3700,27 +3949,73 @@
       "address": "熊本市中央区手取本町4-6 M’s2 2F, Kumamoto, 860-0808",
       "addressJa": "〒860-0808 熊本県熊本市中央区手取本町4-6 M’s2 2F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "Torichosuji (Kumamoto City tram stop)",
+        "nameJa": "通町筋駅",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/kumamoto/medical-diet/"
+        "source": "https://www.eastcl.com/kumamoto/"
       },
-      "phone": "055-524-0678",
+      "phone": "096-325-1811",
       "website": "https://www.eastcl.com/kumamoto/medical-diet/",
       "lat": 32.803024,
       "lng": 130.709793,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (熊本県熊本市中央区手取本町４番６号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/kumamoto/medical-diet/"
+        "mon": "closed",
+        "tue": "closed",
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": "closed",
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/kumamoto/"
       },
       "price": {
         "listed": true,
@@ -3769,15 +4064,11 @@
         "access": "https://www.eastcl.com/kumamoto/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/kumamoto/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/kumamoto/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "daibikai-kyoto-karasuma",
@@ -3872,27 +4163,100 @@
       "address": "京都市下京区東塩小路町721-1 京都タワー2F, Kyoto, 600-8216",
       "addressJa": "〒600-8216 京都府京都市下京区東塩小路町721-1 京都タワー2F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "Kyoto Station (Central exit)",
+        "nameJa": "京都駅中央口",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/medical-diet/"
+        "source": "https://www.eastcl.com/kyoto/"
       },
-      "phone": "055-524-0678",
+      "phone": "075-343-1181",
       "website": "https://www.eastcl.com/kyoto/medical-diet/",
       "lat": 34.987518,
       "lng": 135.759384,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (京都府京都市下京区東塩小路町７２１番地)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/kyoto/"
       },
       "price": {
         "listed": true,
@@ -3941,15 +4305,11 @@
         "access": "https://www.eastcl.com/kyoto/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/kyoto/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "kirei-kyoto",
@@ -4404,27 +4764,100 @@
       "address": "名古屋市中村区椿町6-2 三共ビルB1F, Aichi, 453-0015",
       "addressJa": "〒453-0015 愛知県名古屋市中村区椿町6-2 三共ビルB1F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "Nagoya Station",
+        "nameJa": "名古屋駅",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/nagoya/medical-diet/"
+        "walk": "Directly connected underground",
+        "source": "https://www.eastcl.com/nagoya/"
       },
-      "phone": "055-524-0678",
+      "phone": "052-454-0181",
       "website": "https://www.eastcl.com/nagoya/medical-diet/",
       "lat": 35.170887,
       "lng": 136.879517,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (愛知県名古屋市中村区椿町６番２号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/nagoya/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/nagoya/"
       },
       "price": {
         "listed": true,
@@ -4473,15 +4906,11 @@
         "access": "https://www.eastcl.com/nagoya/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/nagoya/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/nagoya/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "maru-nagoya",
@@ -7402,27 +7831,100 @@
       "address": "札幌市中央区北4条西5-chome アスティ45 6F, Hokkaido, 060-0004",
       "addressJa": "〒060-0004 北海道札幌市中央区北4条西5丁目 アスティ45 6F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Sapporo Station",
+        "nameJa": "JR札幌駅",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/sapporo/medical-diet/"
+        "walk": "Directly connected underground",
+        "source": "https://www.eastcl.com/sapporo/"
       },
-      "phone": "055-524-0678",
+      "phone": "011-213-0181",
       "website": "https://www.eastcl.com/sapporo/medical-diet/",
       "lat": 43.065849,
       "lng": 141.348312,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (北海道札幌市中央区北四条西五丁目)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/sapporo/medical-diet/"
+        "mon": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "holiday": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "source": "https://www.eastcl.com/sapporo/"
       },
       "price": {
         "listed": true,
@@ -7471,15 +7973,11 @@
         "access": "https://www.eastcl.com/sapporo/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/sapporo/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/sapporo/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "kisui-sapporo",
@@ -7841,27 +8339,100 @@
       "address": "仙台市青葉区中央一-chome 7番18号 日吉第一ビル4F, Miyagi, 980-0021",
       "addressJa": "〒980-0021 宮城県仙台市青葉区中央一丁目7番18号 日吉第一ビル4F",
       "nearestStation": {
-        "name": null,
+        "name": "JR Sendai Station",
         "nameJa": "JR仙台駅",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/sendai/medical-diet/"
+        "source": "https://www.eastcl.com/sendai/"
       },
-      "phone": "055-524-0678",
+      "phone": "022-216-1080",
       "website": "https://www.eastcl.com/sendai/medical-diet/",
       "lat": 38.262047,
       "lng": 140.87886,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (宮城県仙台市青葉区中央一丁目７番１８号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/sendai/medical-diet/"
+        "mon": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "holiday": [
+          [
+            "09:30",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "18:30"
+          ]
+        ],
+        "source": "https://www.eastcl.com/sendai/"
       },
       "price": {
         "listed": true,
@@ -7910,15 +8481,11 @@
         "access": "https://www.eastcl.com/sendai/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/sendai/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/sendai/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "sendai-snow-clinic",
@@ -8770,27 +9337,100 @@
       "address": "千代田区外神田1-14-7 秋葉原野村ビル7階, Tokyo, 101-0021",
       "addressJa": "〒101-0021 東京都千代田区外神田1-14-7 秋葉原野村ビル7階",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Akihabara Station (Electric Town South exit)",
+        "nameJa": "JR秋葉原駅 電気街南口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/akihabara/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/akihabara/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-5295-1851",
       "website": "https://www.eastcl.com/akihabara/medical-diet/",
       "lat": 35.698284,
       "lng": 139.771698,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都千代田区外神田一丁目１４番７号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/akihabara/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/akihabara/"
       },
       "price": {
         "listed": true,
@@ -8841,15 +9481,11 @@
         "access": "https://www.eastcl.com/akihabara/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/akihabara/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
-      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "秋葉原院 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Akihabara clinic, Wed Dec 2: consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkIn": "unknown",
+      "walkInSource": "https://www.eastcl.com/akihabara/medical-diet/",
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-gotanda",
@@ -8861,27 +9497,73 @@
       "address": "品川区東五反田1-chome 14-14 北原ビル5階, Tokyo, 141-0022",
       "addressJa": "〒141-0022 東京都品川区東五反田1丁目14-14 北原ビル5階",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Gotanda Station (East exit)",
+        "nameJa": "JR五反田駅 東口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/gotanda/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/gotanda/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-3280-1181",
       "website": "https://www.eastcl.com/gotanda/medical-diet/",
       "lat": 35.626114,
       "lng": 139.72467,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都品川区東五反田一丁目１４番１４号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/gotanda/medical-diet/"
+        "mon": "closed",
+        "tue": "closed",
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": "closed",
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/gotanda/"
       },
       "price": {
         "listed": true,
@@ -8932,15 +9614,11 @@
         "access": "https://www.eastcl.com/gotanda/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/gotanda/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
-      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "五反田院 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Gotanda clinic, Wed Dec 2: consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkIn": "unknown",
+      "walkInSource": "https://www.eastcl.com/gotanda/medical-diet/",
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-ikebukuro",
@@ -8952,27 +9630,100 @@
       "address": "豊島区西池袋1-15-8 三仲ビル4F, Tokyo, 171-0021",
       "addressJa": "〒171-0021 東京都豊島区西池袋1-15-8 三仲ビル4F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Ikebukuro Station",
+        "nameJa": "JR池袋駅",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/ikebukuro/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/ikebukuro/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-5992-0318",
       "website": "https://www.eastcl.com/ikebukuro/medical-diet/",
       "lat": 35.73064,
       "lng": 139.709625,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都豊島区西池袋一丁目１５番８号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/ikebukuro/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/ikebukuro/"
       },
       "price": {
         "listed": true,
@@ -9023,15 +9774,11 @@
         "access": "https://www.eastcl.com/ikebukuro/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/ikebukuro/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/ikebukuro/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-shibuya",
@@ -9043,27 +9790,82 @@
       "address": "渋谷区神南1-23-7 第一榮來ビル4階, Tokyo, 150-0041",
       "addressJa": "〒150-0041 東京都渋谷区神南1-23-7 第一榮來ビル4階",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Shibuya Station (Hachiko exit)",
+        "nameJa": "JR渋谷駅 ハチ公口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/shibuya/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/shibuya/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-3461-1811",
       "website": "https://www.eastcl.com/shibuya/medical-diet/",
       "lat": 35.659569,
       "lng": 139.700989,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都渋谷区神南一丁目２３番７号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/shibuya/medical-diet/"
+        "mon": "closed",
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": "closed",
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/shibuya/"
       },
       "price": {
         "listed": true,
@@ -9114,15 +9916,11 @@
         "access": "https://www.eastcl.com/shibuya/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/shibuya/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
-      "walkInSource": "https://www.eastcl.com/medical-diet/clinic/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "渋谷院 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Shibuya clinic, Wed Dec 2: consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkIn": "unknown",
+      "walkInSource": "https://www.eastcl.com/shibuya/medical-diet/",
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-shinbashi",
@@ -9134,27 +9932,100 @@
       "address": "港区新橋1-15-7 新橋NFビル B1F, Tokyo, 105-0004",
       "addressJa": "〒105-0004 東京都港区新橋1-15-7 新橋NFビル B1F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Shimbashi Station (Hibiya exit)",
+        "nameJa": "JR新橋駅日比谷口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/shinbashi/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/shinbashi/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-6206-1811",
       "website": "https://www.eastcl.com/shinbashi/medical-diet/",
       "lat": 35.668022,
       "lng": 139.757233,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都港区新橋一丁目１５番)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/shinbashi/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/shinbashi/"
       },
       "price": {
         "listed": true,
@@ -9205,15 +10076,11 @@
         "access": "https://www.eastcl.com/shinbashi/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/shinbashi/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/shinbashi/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-shinjuku-east",
@@ -9225,27 +10092,100 @@
       "address": "新宿区新宿3-chome 25-1 ヒューリック新宿8F, Tokyo, 160-0022",
       "addressJa": "〒160-0022 東京都新宿区新宿3丁目25-1 ヒューリック新宿8F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Shinjuku Station (East exit)",
+        "nameJa": "JR新宿駅 東口",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/shinjuku-east/medical-diet/"
+        "source": "https://www.eastcl.com/shinjuku-east/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-5363-1181",
       "website": "https://www.eastcl.com/shinjuku-east/medical-diet/",
       "lat": 35.692337,
       "lng": 139.701843,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都新宿区新宿三丁目２５番１号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/shinjuku-east/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/shinjuku-east/"
       },
       "price": {
         "listed": true,
@@ -9296,15 +10236,11 @@
         "access": "https://www.eastcl.com/shinjuku-east/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/shinjuku-east/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/shinjuku-east/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-shinjuku-west",
@@ -9316,27 +10252,100 @@
       "address": "新宿区西新宿1-12-1 高倉第一ビル4F, Tokyo, 160-0023",
       "addressJa": "〒160-0023 東京都新宿区西新宿1-12-1 高倉第一ビル4F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Shinjuku Station (West exit)",
+        "nameJa": "JR新宿駅 西口",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/shinjuku/medical-diet/"
+        "source": "https://www.eastcl.com/shinjuku/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-6258-1818",
       "website": "https://www.eastcl.com/shinjuku/medical-diet/",
       "lat": 35.689949,
       "lng": 139.697449,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都新宿区西新宿一丁目１２番１号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/shinjuku/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "14:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/shinjuku/"
       },
       "price": {
         "listed": true,
@@ -9387,15 +10396,11 @@
         "access": "https://www.eastcl.com/shinjuku/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/shinjuku/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/shinjuku/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "eastcl-ueno",
@@ -9407,27 +10412,100 @@
       "address": "台東区上野6-14-6 山田ビル7階, Tokyo, 110-0005",
       "addressJa": "〒110-0005 東京都台東区上野6-14-6 山田ビル7階",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "JR Ueno Station (Hirokoji exit)",
+        "nameJa": "JR上野駅 広小路口",
         "exit": null,
-        "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/ueno/medical-diet/"
+        "walk": "1-minute walk",
+        "source": "https://www.eastcl.com/ueno/"
       },
-      "phone": "055-524-0678",
+      "phone": "03-3837-1880",
       "website": "https://www.eastcl.com/ueno/medical-diet/",
       "lat": 35.711407,
       "lng": 139.77536,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (東京都台東区上野六丁目１４番６号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/ueno/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/ueno/"
       },
       "price": {
         "listed": true,
@@ -9478,15 +10556,11 @@
         "access": "https://www.eastcl.com/ueno/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/ueno/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/ueno/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "goyokiki-online",
@@ -11973,27 +13047,100 @@
       "address": "横浜市西区南幸1-chome 13-10 相鉄南幸第15ビル3F, Kanagawa, 220-0005",
       "addressJa": "〒220-0005 神奈川県横浜市西区南幸1丁目13-10 相鉄南幸第15ビル3F",
       "nearestStation": {
-        "name": null,
-        "nameJa": "JR仙台駅",
+        "name": "Yokohama Station",
+        "nameJa": "横浜駅",
         "exit": null,
         "walk": "2-minute walk",
-        "source": "https://www.eastcl.com/yokohama/medical-diet/"
+        "source": "https://www.eastcl.com/yokohama/"
       },
-      "phone": "055-524-0678",
+      "phone": "045-320-1181",
       "website": "https://www.eastcl.com/yokohama/medical-diet/",
       "lat": 35.46524,
       "lng": 139.619125,
       "pinAccuracy": "approximate",
       "pinSource": "GSI address search for official address (神奈川県横浜市西区南幸一丁目１３番１０号)",
       "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null,
-        "source": "https://www.eastcl.com/yokohama/medical-diet/"
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.eastcl.com/yokohama/"
       },
       "price": {
         "listed": true,
@@ -12042,15 +13189,11 @@
         "access": "https://www.eastcl.com/yokohama/medical-diet/"
       },
       "importantInfoSource": "https://www.eastcl.com/yokohama/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
-      "walkIn": "yes",
+      "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/yokohama/medical-diet/",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "診察可能！ 12月2日（水）本日予約なしで診察可能",
-      "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation available! Wed Dec 2 – consultation available today without a reservation",
-      "walkInNote": "today"
+      "walkInChecked": "2026-12-03"
     },
     {
       "id": "tifa-yokohama",
@@ -14369,71 +15512,71 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-02",
+        "checked": "2026-12-03",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 8000
+            "jpy": 10700
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 14000
+            "jpy": 21400
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 22000
+            "jpy": 31800
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 28000
+            "jpy": 44800
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 34000
+            "jpy": 57500
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 42000
+            "jpy": 73000
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 22500
+            "jpy": 30900
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 40500
+            "jpy": 63000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 64500
+            "jpy": 94200
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 81000
+            "jpy": 129600
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 99000
+            "jpy": 166200
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 123000
+            "jpy": 210600
           }
         ],
-        "tax": null,
+        "tax": true,
         "consult": null
       },
       "reservationOnly": true,
@@ -14475,7 +15618,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -14487,7 +15630,7 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Reported 1-month limit (low stock): a notice seen at the clinic says Mounjaro is limited to one month's supply per person. This is not on the clinic's website, so please confirm with the clinic. The clinic's site says stock changes by day and it cannot hold items.",
+      "priceNote": "Checked 3 Dec 2026 on the clinic's menu page. Price per month of 4 pens, tax included. The monthly price is lower on 3–5 month and 6+ month plans. A cold-delivery fee and a per-person limit are not listed on the clinic's site, so check with the clinic.",
       "walkIn": "reservation-required",
       "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -14592,71 +15735,71 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-02",
+        "checked": "2026-12-03",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 8000
+            "jpy": 10700
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 14000
+            "jpy": 21400
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 22000
+            "jpy": 31800
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 28000
+            "jpy": 44800
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 34000
+            "jpy": 57500
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 42000
+            "jpy": 73000
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 22500
+            "jpy": 30900
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 40500
+            "jpy": 63000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 64500
+            "jpy": 94200
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 81000
+            "jpy": 129600
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 99000
+            "jpy": 166200
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 123000
+            "jpy": 210600
           }
         ],
-        "tax": null,
+        "tax": true,
         "consult": null
       },
       "reservationOnly": true,
@@ -14699,7 +15842,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -14711,7 +15854,7 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Reported 1-month limit (low stock): a notice seen at the clinic says Mounjaro is limited to one month's supply per person. This is not on the clinic's website, so please confirm with the clinic. The clinic's site says stock changes by day and it cannot hold items.",
+      "priceNote": "Checked 3 Dec 2026 on the clinic's menu page. Price per month of 4 pens, tax included. The monthly price is lower on 3–5 month and 6+ month plans. A cold-delivery fee and a per-person limit are not listed on the clinic's site, so check with the clinic.",
       "walkIn": "reservation-required",
       "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -18930,19 +20073,29 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-03",
         "source": "https://www.tomy1014.com/beauty/diet/",
         "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 9000
+          },
           {
             "doseMg": "5",
             "pens": 4,
             "jpy": 17000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 25000
           }
         ],
         "tax": true,
         "consult": 3000
       },
-      "priceNote": "¥17,000 for 5 mg × 4 pens, tax included. First-visit fee ¥3,000 is extra (return visit ¥1,500), so a first month is ¥20,000.",
+      "priceNote": "Per 4 pens, tax included: 2.5 mg ¥9,000, 5 mg ¥17,000, 7.5 mg ¥25,000. First-visit fee ¥3,000 is extra (return visit ¥1,500), so a first month of 5 mg is ¥20,000.",
       "reservationOnly": false,
       "visitModes": [
         "in-person"
@@ -18965,11 +20118,67 @@
         "access": "https://www.tomy1014.com/"
       },
       "importantInfoSource": "https://www.tomy1014.com/beauty/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-03",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.tomy1014.com/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "hours": {
+        "mon": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "14:30",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "14:30",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "14:30",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "14:30",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "12:30"
+          ],
+          [
+            "14:30",
+            "18:00"
+          ]
+        ],
+        "thu": "closed",
+        "sun": "closed",
+        "holiday": "closed",
+        "source": "https://www.tomy1014.com/"
+      }
     },
     {
       "id": "tokyo-shinjuku-southern",
@@ -23190,6 +24399,6 @@
       "walkInQuoteEn": "Patients wishing to buy: please make a purchase reservation on the website."
     }
   ],
-  "pricesCheckedOn": "2026-12-01",
+  "pricesCheckedOn": "2026-12-03",
   "schemaVersion": 2
 }
