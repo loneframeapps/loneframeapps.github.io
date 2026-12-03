@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-04",
+  "generatedOn": "2026-12-05",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -18429,10 +18429,10 @@
         "checked": "2026-12-03",
         "lang": "en",
         "gloss": {
-          "en": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting.",
-          "ko": "사용자가 마운자로가 품절이라고 제보했습니다(2026년 12월). 방문 전에 LINE으로 확인해 주세요.",
-          "es": "Un usuario informó que Mounjaro estaba agotado (dic. de 2026). Consulte por LINE antes de visitar.",
-          "de": "Ein Nutzer berichtete, dass Mounjaro nicht vorrätig war (Dez. 2026). Bitte vor dem Besuch per LINE nachfragen."
+          "en": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+          "ko": "사용자가 마운자로가 품절이라고 제보했습니다(2026년 12월). 방문 전에 LINE으로 확인해 주세요. TA 클리닉 그룹 공식 가격(전 지점 공통): 5 mg '1ヵ月' 19,600엔, 1박스당 9,800엔으로 표기. 2.5 mg 9,800엔, 7.5 mg 29,400엔(1개월). 10 mg은 후쿠오카 지점만 취급합니다. 1개월당 펜 수는 표기되어 있지 않습니다(마운자로 1박스는 펜 2개).",
+          "es": "Un usuario informó que Mounjaro estaba agotado (dic. de 2026). Consulte por LINE antes de visitar. Precio oficial del grupo TA Clinic (todas las sedes): 5 mg '1ヵ月' 19.600 yenes, indicado como 9.800 yenes por caja; 2,5 mg 9.800 y 7,5 mg 29.400 al mes. 10 mg solo en Fukuoka. No se indica cuántas plumas incluye cada mes (las cajas de Mounjaro contienen 2 plumas).",
+          "de": "Ein Nutzer berichtete, dass Mounjaro nicht vorrätig war (Dez. 2026). Bitte vor dem Besuch per LINE nachfragen. Offizieller Preis der TA-Clinic-Gruppe (alle Standorte): 5 mg '1ヵ月' 19.600 Yen, angegeben als 9.800 Yen pro Packung; 2,5 mg 9.800 und 7,5 mg 29.400 pro Monat. 10 mg nur in Fukuoka. Die Anzahl der Pens pro Monat ist nicht angegeben (eine Mounjaro-Packung enthält 2 Pens)."
         }
       },
       "walkIn": "unknown",
@@ -24407,8 +24407,192 @@
       "walkInQuote": "購入希望の患者さんは、ホームページからの購入予約をお願い致します",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "Patients wishing to buy: please make a purchase reservation on the website."
+    },
+    {
+      "id": "tokyo-pique-shibuya",
+      "name": "PIQUÉ CLINIC",
+      "nameJa": "ピケクリニック",
+      "nameKo": "피케 클리닉",
+      "city": "Tokyo",
+      "area": "Shibuya",
+      "address": "ICI Bldg 3F, 1-6-7 Shibuya, Shibuya-ku, Tokyo 150-0002",
+      "addressJa": "〒150-0002 東京都渋谷区渋谷1-6-7 ICIビル3F",
+      "website": "https://pique-clinic.com/",
+      "lat": 35.660782,
+      "lng": 139.705307,
+      "pinAccuracy": "building",
+      "pinSource": "GSI 東京都渋谷区渋谷一丁目6番7号",
+      "nearestStation": {
+        "name": "Shibuya Station",
+        "nameJa": "渋谷駅",
+        "exit": null,
+        "walk": "6-minute walk",
+        "source": "https://pique-clinic.com/"
+      },
+      "hours": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": null,
+        "fri": null,
+        "sat": null,
+        "sun": null,
+        "listedHours": [
+          [
+            "10:30",
+            "19:30"
+          ]
+        ],
+        "listedHoursNote": "unspecifiedDays",
+        "notes": [
+          "irregularHolidays"
+        ],
+        "source": "https://pique-clinic.com/"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-03",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 8980
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 18800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 26800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 36800
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 46000
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 55200
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 26600
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 55800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 78900
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 110100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 137700
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 165200
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 52000
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 108900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 155300
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 48,
+            "jpy": 102800
+          },
+          {
+            "doseMg": "5",
+            "pens": 48,
+            "jpy": 213900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 48,
+            "jpy": 308000
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "not_stated",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "mounjaro": "https://pique-clinic.com/",
+        "access": "https://pique-clinic.com/",
+        "booking": "https://pique.b4a.clinic/clinics/1719/bookings/new/select/menu/",
+        "firstVisit": "https://pique-clinic.com/first-visit/"
+      },
+      "importantInfoSource": "https://pique-clinic.com/",
+      "lastChecked": "2026-12-03",
+      "onlineOnly": false,
+      "priceNote": "A user reported new Mounjaro prices, tax included, from Friday 4 Dec 2026. These figures were not on the official website (checked 3 Dec 2026), so please confirm with the clinic. 1 month = 4 pens: 2.5 mg ¥8,980; 5 mg ¥18,800; 7.5 mg ¥26,800; 10 mg ¥36,800; 12.5 mg ¥46,000; 15 mg ¥55,200. 3 months (12 pens): 2.5 mg ¥26,600; 5 mg ¥55,800; 7.5 mg ¥78,900; 10 mg ¥110,100; 12.5 mg ¥137,700; 15 mg ¥165,200. 6 months (24 pens): 2.5 mg ¥52,000; 5 mg ¥108,900; 7.5 mg ¥155,300. 12 months (48 pens): 2.5 mg ¥102,800; 5 mg ¥213,900; 7.5 mg ¥308,000. 10 mg and above can only be bought for up to 3 months. Non-residents of Japan also need an English prescription certificate (+¥5,500 incl. tax). Residents bring ID (for example a residence card). Book by LINE; the clinic does not take phone bookings.",
+      "notes": {
+        "checked": "2026-12-03",
+        "lang": "en",
+        "gloss": {
+          "en": "A user reported new Mounjaro prices, tax included, from Friday 4 Dec 2026. These figures were not on the official website (checked 3 Dec 2026), so please confirm with the clinic. 1 month = 4 pens: 2.5 mg ¥8,980; 5 mg ¥18,800; 7.5 mg ¥26,800; 10 mg ¥36,800; 12.5 mg ¥46,000; 15 mg ¥55,200. 3 months (12 pens): 2.5 mg ¥26,600; 5 mg ¥55,800; 7.5 mg ¥78,900; 10 mg ¥110,100; 12.5 mg ¥137,700; 15 mg ¥165,200. 6 months (24 pens): 2.5 mg ¥52,000; 5 mg ¥108,900; 7.5 mg ¥155,300. 12 months (48 pens): 2.5 mg ¥102,800; 5 mg ¥213,900; 7.5 mg ¥308,000. 10 mg and above can only be bought for up to 3 months. Non-residents of Japan also need an English prescription certificate (+¥5,500 incl. tax). Residents bring ID (for example a residence card). Book by LINE; the clinic does not take phone bookings.",
+          "ko": "사용자 제보에 따르면, 세금 포함 새 마운자로 가격이 2026년 12월 4일(금)부터 적용됩니다. 2026년 12월 3일 확인 시점의 공식 사이트에는 이 가격이 나와 있지 않았으니, 클리닉에서 확인해 주세요. 1개월=4펜: 2.5mg 8,980엔, 5mg 18,800엔, 7.5mg 26,800엔, 10mg 36,800엔, 12.5mg 46,000엔, 15mg 55,200엔. 3개월(12펜): 2.5mg 26,600엔, 5mg 55,800엔, 7.5mg 78,900엔, 10mg 110,100엔, 12.5mg 137,700엔, 15mg 165,200엔. 6개월(24펜): 2.5mg 52,000엔, 5mg 108,900엔, 7.5mg 155,300엔. 12개월(48펜): 2.5mg 102,800엔, 5mg 213,900엔, 7.5mg 308,000엔. 10mg 이상은 최대 3개월분까지만 구매할 수 있습니다. 일본 비거주자는 영문 처방 증명서(+5,500엔, 세금 포함)가 필요합니다. 거주자는 재류카드 등 신분증을 지참하세요. 예약은 LINE으로 하며, 전화 예약은 받지 않습니다.",
+          "es": "Un usuario informó de nuevos precios de Mounjaro, con impuestos incluidos, a partir del viernes 4 de diciembre de 2026. Estas cifras no estaban en el sitio oficial (consultado el 3 de diciembre de 2026), así que confírmelas con la clínica. 1 mes = 4 plumas: 2,5 mg ¥8.980; 5 mg ¥18.800; 7,5 mg ¥26.800; 10 mg ¥36.800; 12,5 mg ¥46.000; 15 mg ¥55.200. 3 meses (12 plumas): 2,5 mg ¥26.600; 5 mg ¥55.800; 7,5 mg ¥78.900; 10 mg ¥110.100; 12,5 mg ¥137.700; 15 mg ¥165.200. 6 meses (24 plumas): 2,5 mg ¥52.000; 5 mg ¥108.900; 7,5 mg ¥155.300. 12 meses (48 plumas): 2,5 mg ¥102.800; 5 mg ¥213.900; 7,5 mg ¥308.000. A partir de 10 mg solo se puede comprar hasta 3 meses. Quienes no residan en Japón también necesitan un certificado de receta en inglés (+¥5.500, impuestos incluidos). Los residentes deben llevar un documento de identidad (por ejemplo, la tarjeta de residencia). Reserve por LINE; la clínica no acepta reservas por teléfono.",
+          "de": "Ein Nutzer berichtete von neuen Mounjaro-Preisen inklusive Steuern ab Freitag, dem 4. Dezember 2026. Diese Beträge standen nicht auf der offiziellen Website (geprüft am 3. Dezember 2026); bitte bestätigen Sie sie bei der Klinik. 1 Monat = 4 Pens: 2,5 mg ¥8.980; 5 mg ¥18.800; 7,5 mg ¥26.800; 10 mg ¥36.800; 12,5 mg ¥46.000; 15 mg ¥55.200. 3 Monate (12 Pens): 2,5 mg ¥26.600; 5 mg ¥55.800; 7,5 mg ¥78.900; 10 mg ¥110.100; 12,5 mg ¥137.700; 15 mg ¥165.200. 6 Monate (24 Pens): 2,5 mg ¥52.000; 5 mg ¥108.900; 7,5 mg ¥155.300. 12 Monate (48 Pens): 2,5 mg ¥102.800; 5 mg ¥213.900; 7,5 mg ¥308.000. Ab 10 mg kann höchstens für 3 Monate gekauft werden. Personen ohne Wohnsitz in Japan benötigen außerdem ein englisches Rezeptzertifikat (+¥5.500 inkl. Steuern). Residentinnen und Residenten bringen einen Ausweis mit (zum Beispiel die Aufenthaltskarte). Bitte über LINE buchen; die Klinik nimmt keine telefonischen Buchungen entgegen."
+        }
+      },
+      "walkIn": "reservation-required",
+      "walkInSource": "https://pique-clinic.com/first-visit/",
+      "walkInChecked": "2026-12-03",
+      "walkInQuote": "LINEからご予約ください。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-04",
+  "pricesCheckedOn": "2026-12-05",
   "schemaVersion": 2
 }
