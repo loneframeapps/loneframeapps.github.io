@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-05",
+  "generatedOn": "2026-12-06",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -24410,7 +24410,7 @@
     },
     {
       "id": "tokyo-pique-shibuya",
-      "name": "PIQUÉ CLINIC",
+      "name": "PIQUE' CLINIC",
       "nameJa": "ピケクリニック",
       "nameKo": "피케 클리닉",
       "city": "Tokyo",
@@ -24593,6 +24593,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-05",
+  "pricesCheckedOn": "2026-12-06",
   "schemaVersion": 2
 }
