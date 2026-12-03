@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-03",
+  "generatedOn": "2026-12-04",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -18424,7 +18424,17 @@
       "importantInfoSource": "https://sapporo.taclinic.jp/price/surgery_other/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "notes": {
+        "checked": "2026-12-03",
+        "lang": "en",
+        "gloss": {
+          "en": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting.",
+          "ko": "사용자가 마운자로가 품절이라고 제보했습니다(2026년 12월). 방문 전에 LINE으로 확인해 주세요.",
+          "es": "Un usuario informó que Mounjaro estaba agotado (dic. de 2026). Consulte por LINE antes de visitar.",
+          "de": "Ein Nutzer berichtete, dass Mounjaro nicht vorrätig war (Dez. 2026). Bitte vor dem Besuch per LINE nachfragen."
+        }
+      },
       "walkIn": "unknown",
       "walkInSource": "https://sapporo.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -24399,6 +24409,6 @@
       "walkInQuoteEn": "Patients wishing to buy: please make a purchase reservation on the website."
     }
   ],
-  "pricesCheckedOn": "2026-12-03",
+  "pricesCheckedOn": "2026-12-04",
   "schemaVersion": 2
 }
