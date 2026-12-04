@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-07",
+  "generatedOn": "2026-12-08",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -11209,27 +11209,42 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
-        "source": "https://shibuya-hifuka.jp/wppage/?p=6017",
+        "checked": "2026-12-04",
+        "source": "https://shibuya-hifuka.jp/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 19140
+            "jpy": 14080
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 30800
+            "jpy": 28380
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 34870
+            "jpy": 32780
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 40480
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 48180
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 55880
           }
         ],
         "tax": true,
-        "consult": null
+        "consult": 1100
       },
       "reservationOnly": false,
       "visitModes": [
@@ -11252,15 +11267,25 @@
         "mounjaroAndVisitors": "https://shibuya-hifuka.jp/wppage/?p=6017"
       },
       "importantInfoSource": "https://shibuya-hifuka.jp/",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-04",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://shibuya-hifuka.jp/faq.html",
       "walkInChecked": "2026-12-02",
-      "priceNote": "Stock limit (official Mounjaro page, checked 2 Dec 2026): all doses are limited to 1 month's supply per person. The clinic says it will switch from Mounjaro to Zepbound step by step (same active ingredient, tirzepatide, same maker). If Zepbound is delayed, the clinic may offer Mounjaro instead.",
+      "priceNote": "Checked 4 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. Because of low stock, each person can get up to 1 month for now, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
       "walkInQuote": "初診の診察はご予約不要です",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "First-visit consultations do not require a reservation."
+      "walkInQuoteEn": "First-visit consultations do not require a reservation.",
+      "notes": {
+        "checked": "2026-12-04",
+        "lang": "en",
+        "gloss": {
+          "en": "Checked 4 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. Because of low stock, each person can get up to 1 month for now, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
+          "ko": "2026년 12월 4일 확인. 1개월(4펜) 기준, 세금 포함. 진찰료 1,100엔 별도, 온라인 처방은 냉장 배송비 2,200엔 추가. 재고 사정으로 당분간 모든 용량 1인 1개월분까지만 처방합니다. 같은 성분(티르제파타이드)의 젭바운드로 순차 전환 중입니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes (4 plumas), impuestos incluidos. Consulta ¥1.100 extra; los pedidos online añaden ¥2.200 de envío en frío. Por falta de existencias, de momento cada persona puede obtener hasta 1 mes, en cualquier dosis. La clínica está pasando poco a poco a Zepbound (mismo medicamento, tirzepatida).",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat (4 Pens), inkl. Steuer. Beratung ¥1.100 extra; bei Online-Bestellungen kommen ¥2.200 für den Kühlversand hinzu. Wegen knapper Bestände kann jede Person vorerst nur 1 Monat erhalten, in jeder Dosis. Die Klinik stellt schrittweise auf Zepbound um (dasselbe Arzneimittel, Tirzepatid)."
+        }
+      }
     },
     {
       "id": "swift-shimbashi",
@@ -24632,6 +24657,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-07",
+  "pricesCheckedOn": "2026-12-08",
   "schemaVersion": 2
 }
