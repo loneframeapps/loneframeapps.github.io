@@ -50,6 +50,56 @@
           "body": "Wir haben die PIQUE' CLINIC (ピケクリニック) in Shibuya, Tokio, ergänzt. Ein Nutzer berichtete von neuen Mounjaro-Preisen inklusive Steuern ab Freitag, dem 4. Dezember 2026 (2,5 mg ¥8.980 für 1 Monat / 4 Pens, weitere Dosierungen sowie 3-, 6- und 12-Monats-Pläne). Diese Beträge standen am 3. Dezember 2026 nicht auf der offiziellen Website; bitte bestätigen Sie die Preise vor dem Besuch bei der Klinik. Ab 10 mg kann höchstens für 3 Monate gekauft werden. Personen ohne Wohnsitz in Japan benötigen außerdem ein englisches Rezeptzertifikat (+¥5.500 inkl. Steuern).\n\nIhre Hinweise sind eine große Hilfe. Vielen Dank! Wenn Sie einen falschen Preis oder Bestand sehen, tippen Sie auf der Seite der Klinik auf „Problem melden“."
         }
       }
+    },
+    {
+      "id": "2026-12-04-tokyo-silk-stock",
+      "date": "2026-12-04",
+      "at": "2026-12-04T13:30:00+09:00",
+      "type": "stock",
+      "clinicId": "tokyo-silk-shinjuku",
+      "text": {
+        "en": {
+          "title": "Tokyo Silk Clinic: from Dec 3, each person can buy up to 1 month (4 pens) for now.",
+          "body": "From Dec 3, each person can buy up to 1 month (4 pens) of Mounjaro for now at Tokyo Silk Clinic (Shinjuku and Kanda). Online orders add ¥2,000 for cold shipping."
+        },
+        "ko": {
+          "title": "도쿄 실크 클리닉: 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다.",
+          "body": "12월 3일부터 도쿄 실크 클리닉(신주쿠·간다)에서는 당분간 1인 1개월분(4펜)까지만 마운자로를 처방합니다. 온라인 처방은 냉장 배송비 2,000엔이 추가됩니다."
+        },
+        "es": {
+          "title": "Tokyo Silk Clinic: desde el 3 de dic., de momento cada persona puede comprar hasta 1 mes (4 plumas).",
+          "body": "Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas) de Mounjaro en Tokyo Silk Clinic (Shinjuku y Kanda). Los pedidos online añaden ¥2.000 de envío en frío."
+        },
+        "de": {
+          "title": "Tokyo Silk Clinic: ab 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen.",
+          "body": "Ab dem 3. Dezember kann jede Person vorerst nur 1 Monat (4 Pens) Mounjaro in der Tokyo Silk Clinic (Shinjuku und Kanda) kaufen. Bei Online-Bestellungen kommen ¥2.000 für den Kühlversand hinzu."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04-landg-shinjuku-price",
+      "date": "2026-12-04",
+      "at": "2026-12-04T13:31:00+09:00",
+      "type": "price",
+      "clinicId": "landg-shinjuku",
+      "text": {
+        "en": {
+          "title": "Shinjuku L&G Beauty Clinic: new Mounjaro prices from Dec 4 (2.5 mg ¥14,000 for 4 pens).",
+          "body": "New tax-included Mounjaro prices from Dec 4: 2.5 mg ¥7,000 for 2 pens / ¥14,000 for 4 pens; 5 mg ¥13,000 / ¥26,000; 7.5 mg ¥19,000 / ¥38,000; 10 mg ¥23,000 / ¥46,000. Supply is unstable, so the dose or number of pens you want may not be available. Blood test ¥5,500 and prescription certificate ¥5,500 are extra."
+        },
+        "ko": {
+          "title": "신주쿠 L&G 미용 클리닉: 12월 4일부터 마운자로 새 가격(2.5mg 4펜 14,000엔).",
+          "body": "12월 4일부터 세금 포함 새 마운자로 가격입니다. 2.5mg 2펜 7,000엔 / 4펜 14,000엔, 5mg 13,000엔 / 26,000엔, 7.5mg 19,000엔 / 38,000엔, 10mg 23,000엔 / 46,000엔. 의약품 공급이 불안정해 원하는 용량이나 수량을 처방받지 못할 수 있습니다. 혈액검사 5,500엔, 처방증명서 5,500엔은 별도입니다."
+        },
+        "es": {
+          "title": "Shinjuku L&G Beauty Clinic: nuevos precios de Mounjaro desde el 4 de dic. (2,5 mg ¥14.000 por 4 plumas).",
+          "body": "Nuevos precios de Mounjaro, impuestos incluidos, desde el 4 de diciembre: 2,5 mg ¥7.000 por 2 plumas / ¥14.000 por 4 plumas; 5 mg ¥13.000 / ¥26.000; 7,5 mg ¥19.000 / ¥38.000; 10 mg ¥23.000 / ¥46.000. El suministro es inestable, por lo que es posible que no haya la dosis o el número de plumas que desee. El análisis de sangre (¥5.500) y el certificado de receta (¥5.500) son adicionales."
+        },
+        "de": {
+          "title": "Shinjuku L&G Beauty Clinic: neue Mounjaro-Preise ab 4. Dez. (2,5 mg ¥14.000 für 4 Pens).",
+          "body": "Neue Mounjaro-Preise inkl. Steuern ab 4. Dezember: 2,5 mg ¥7.000 für 2 Pens / ¥14.000 für 4 Pens; 5 mg ¥13.000 / ¥26.000; 7,5 mg ¥19.000 / ¥38.000; 10 mg ¥23.000 / ¥46.000. Die Versorgung ist unsicher, daher kann die gewünschte Dosis oder Anzahl an Pens fehlen. Bluttest ¥5.500 und Rezeptzertifikat ¥5.500 sind extra."
+        }
+      }
     }
   ]
 }
