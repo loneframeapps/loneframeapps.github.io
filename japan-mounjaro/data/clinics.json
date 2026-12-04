@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-06",
+  "generatedOn": "2026-12-07",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -15512,7 +15512,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-03",
+        "checked": "2026-12-04",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -15618,7 +15618,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -15630,7 +15630,17 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 3 Dec 2026 on the clinic's menu page. Price per month of 4 pens, tax included. The monthly price is lower on 3–5 month and 6+ month plans. A cold-delivery fee and a per-person limit are not listed on the clinic's site, so check with the clinic.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+      "notes": {
+        "checked": "2026-12-04",
+        "lang": "en",
+        "gloss": {
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 처방은 냉장 배송비 2,000엔이 추가됩니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Los pedidos online añaden ¥2.000 de envío en frío.",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Bei Online-Bestellungen kommen ¥2.000 für den Kühlversand hinzu."
+        }
+      },
       "walkIn": "reservation-required",
       "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -15735,7 +15745,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-03",
+        "checked": "2026-12-04",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -15842,7 +15852,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-04",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -15854,7 +15864,17 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 3 Dec 2026 on the clinic's menu page. Price per month of 4 pens, tax included. The monthly price is lower on 3–5 month and 6+ month plans. A cold-delivery fee and a per-person limit are not listed on the clinic's site, so check with the clinic.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+      "notes": {
+        "checked": "2026-12-04",
+        "lang": "en",
+        "gloss": {
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 처방은 냉장 배송비 2,000엔이 추가됩니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Los pedidos online añaden ¥2.000 de envío en frío.",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Bei Online-Bestellungen kommen ¥2.000 für den Kühlversand hinzu."
+        }
+      },
       "walkIn": "reservation-required",
       "walkInSource": "https://tokyosilkclinic.com/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -17711,38 +17731,48 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-04",
         "source": "https://landg.or.jp/price/",
         "lines": [
           {
             "doseMg": "2.5",
-            "pens": 2,
-            "jpy": 5500
+            "jpy": 7000,
+            "pens": 2
           },
           {
             "doseMg": "2.5",
-            "pens": 4,
-            "jpy": 9800
+            "jpy": 14000,
+            "pens": 4
           },
           {
             "doseMg": "5",
-            "pens": 2,
-            "jpy": 9800
+            "jpy": 13000,
+            "pens": 2
           },
           {
             "doseMg": "5",
-            "pens": 4,
-            "jpy": 17800
+            "jpy": 26000,
+            "pens": 4
           },
           {
             "doseMg": "7.5",
-            "pens": 2,
-            "jpy": 14800
+            "jpy": 19000,
+            "pens": 2
           },
           {
             "doseMg": "7.5",
-            "pens": 4,
-            "jpy": 26800
+            "jpy": 38000,
+            "pens": 4
+          },
+          {
+            "doseMg": "10",
+            "jpy": 23000,
+            "pens": 2
+          },
+          {
+            "doseMg": "10",
+            "jpy": 46000,
+            "pens": 4
           }
         ],
         "tax": true,
@@ -17770,10 +17800,19 @@
         "menu": "https://landg.or.jp/menu/oral-medicine/"
       },
       "importantInfoSource": "https://landg.or.jp/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-04",
       "onlineOnly": false,
-      "priceNote": "Official (tax included). Bulk discount: 4 boxes minus 1,000 yen, 6 boxes (12 pens) minus 2,000 yen, 8 boxes minus 3,000 yen. Optional blood test 5,500 yen.",
-      "price12Note": "Official bulk rule: 6 boxes (12 pens) total minus 2,000 yen",
+      "priceNote": "Checked 4 Dec 2026. New prices from Dec 4, tax included. Supply is unstable, so the dose or number of pens you want may not be available. Blood test ¥5,500 and prescription certificate ¥5,500 are extra.",
+      "notes": {
+        "checked": "2026-12-04",
+        "lang": "en",
+        "gloss": {
+          "en": "Checked 4 Dec 2026. New prices from Dec 4, tax included. Supply is unstable, so the dose or number of pens you want may not be available. Blood test ¥5,500 and prescription certificate ¥5,500 are extra.",
+          "ko": "2026년 12월 4일 확인. 12월 4일부터 새 가격(세금 포함). 의약품 공급이 불안정해 원하는 용량이나 수량을 처방받지 못할 수 있습니다. 혈액검사 5,500엔, 처방증명서 5,500엔은 별도입니다.",
+          "es": "Comprobado el 4 dic 2026. Nuevos precios desde el 4 de diciembre, impuestos incluidos. El suministro es inestable, por lo que es posible que no haya la dosis o el número de plumas que desee. El análisis de sangre (¥5.500) y el certificado de receta (¥5.500) son adicionales.",
+          "de": "Geprüft am 4. Dez. 2026. Neue Preise ab 4. Dez., inkl. Steuer. Die Versorgung ist unsicher, daher kann die gewünschte Dosis oder Anzahl an Pens fehlen. Bluttest ¥5.500 und Rezeptzertifikat ¥5.500 sind extra."
+        }
+      },
       "walkIn": "unknown",
       "walkInSource": "https://landg.or.jp/price/",
       "walkInChecked": "2026-12-02"
@@ -24593,6 +24632,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-06",
+  "pricesCheckedOn": "2026-12-07",
   "schemaVersion": 2
 }
