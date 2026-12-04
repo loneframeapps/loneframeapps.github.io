@@ -150,6 +150,31 @@
           "body": "5 mg und 12,5 mg gingen am 4. Dezember 2026 aus. Die nächste Lieferung wird für Montag, den 7. Dezember, oder später erwartet; bitte kommen Sie ab Montag, wenn Sie diese Dosierungen brauchen. Wenn Sie in Japan wohnen und bereits ohne Kenntnis davon in der Klinik waren, kann die Klinik das Arzneimittel nach der Ankunft per Nachnahme schicken."
         }
       }
+    },
+    {
+      "id": "2026-12-05-east-womens-shinjuku-stock",
+      "date": "2026-12-05",
+      "at": "2026-12-05T08:30:00+09:00",
+      "type": "stock",
+      "clinicId": "east-womens-shinjuku",
+      "text": {
+        "en": {
+          "title": "East Ekimae Clinic Women's Clinic Shinjuku: no subscription delivery for first-time patients from Dec 5",
+          "body": "From 5 Dec 2026, first-time patients at East Ekimae Clinic Women's Clinic Shinjuku (イースト駅前クリニック女性外来 新宿院) can't use Mounjaro subscription delivery. Regular prescriptions continue as before."
+        },
+        "ko": {
+          "title": "이스트 역앞 클리닉 여성외래 신주쿠: 12월 5일부터 첫 환자 정기 배송 불가",
+          "body": "2026년 12월 5일부터 이스트 역앞 클리닉 여성외래 신주쿠(イースト駅前クリニック女性外来 新宿院)에서 처음 방문하는 환자는 마운자로 정기 배송을 이용할 수 없습니다. 일반 처방은 기존과 같이 계속됩니다."
+        },
+        "es": {
+          "title": "East Ekimae Clinic Women's Clinic Shinjuku: sin envío por suscripción para pacientes nuevos desde el 5 de dic.",
+          "body": "Desde el 5 de diciembre de 2026, los pacientes nuevos de East Ekimae Clinic Women's Clinic Shinjuku (イースト駅前クリニック女性外来 新宿院) no pueden usar el envío de Mounjaro por suscripción. Las recetas normales continúan como antes."
+        },
+        "de": {
+          "title": "East Ekimae Clinic Women's Clinic Shinjuku: ab 5. Dez. kein Abo-Versand für Erstpatientinnen",
+          "body": "Ab 5. Dezember 2026 können Erstpatientinnen der East Ekimae Clinic Women's Clinic Shinjuku (イースト駅前クリニック女性外来 新宿院) den Mounjaro-Abo-Versand nicht nutzen. Normale Verschreibungen gehen wie bisher weiter."
+        }
+      }
     }
   ]
 }
