@@ -100,6 +100,56 @@
           "body": "Neue Mounjaro-Preise inkl. Steuern ab 4. Dezember: 2,5 mg ¥7.000 für 2 Pens / ¥14.000 für 4 Pens; 5 mg ¥13.000 / ¥26.000; 7,5 mg ¥19.000 / ¥38.000; 10 mg ¥23.000 / ¥46.000. Die Versorgung ist unsicher, daher kann die gewünschte Dosis oder Anzahl an Pens fehlen. Bluttest ¥5.500 und Rezeptzertifikat ¥5.500 sind extra."
         }
       }
+    },
+    {
+      "id": "2026-12-04-oshima-shibuya-stock",
+      "date": "2026-12-04",
+      "at": "2026-12-04T21:00:00+09:00",
+      "type": "stock",
+      "clinicId": "oshima-shibuya",
+      "text": {
+        "en": {
+          "title": "Oshima Dermatology Shibuya: each person can buy up to 1 month (4 pens) of Mounjaro for now.",
+          "body": "Each person can buy up to 1 month (4 pens) of Mounjaro for now at Oshima Dermatology Shibuya, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide)."
+        },
+        "ko": {
+          "title": "시부야역앞 오시마 피부과: 당분간 마운자로는 1인 1개월분(4펜)까지만 처방합니다.",
+          "body": "시부야역앞 오시마 피부과에서는 당분간 마운자로를 모든 용량 1인 1개월분(4펜)까지만 처방합니다. 같은 성분(티르제파타이드)의 젭바운드로 순차 전환 중입니다."
+        },
+        "es": {
+          "title": "Oshima Dermatology Shibuya: de momento cada persona puede comprar hasta 1 mes (4 plumas) de Mounjaro.",
+          "body": "De momento cada persona puede comprar hasta 1 mes (4 plumas) de Mounjaro en Oshima Dermatology Shibuya, en cualquier dosis. La clínica está pasando poco a poco a Zepbound (mismo medicamento, tirzepatida)."
+        },
+        "de": {
+          "title": "Oshima Dermatology Shibuya: jede Person kann vorerst nur 1 Monat (4 Pens) Mounjaro kaufen.",
+          "body": "Jede Person kann vorerst nur 1 Monat (4 Pens) Mounjaro in der Oshima Dermatology Shibuya kaufen, in jeder Dosis. Die Klinik stellt schrittweise auf Zepbound um (dasselbe Arzneimittel, Tirzepatid)."
+        }
+      }
+    },
+    {
+      "id": "2026-12-04-baba-kasuga-stock",
+      "date": "2026-12-04",
+      "at": "2026-12-04T21:01:00+09:00",
+      "type": "stock",
+      "clinicId": "baba-kasuga",
+      "text": {
+        "en": {
+          "title": "Baba Total Care Clinic: 5 mg and 12.5 mg Mounjaro are out of stock for now.",
+          "body": "5 mg and 12.5 mg ran out on 4 Dec 2026. The next delivery is expected Monday 7 Dec or later, so please visit from Monday if you need those doses. If you live in Japan and already came in without knowing, the clinic can send the medicine cash on delivery after it arrives."
+        },
+        "ko": {
+          "title": "바바 토털케어 클리닉: 당분간 마운자로 5mg와 12.5mg가 품절입니다.",
+          "body": "5mg와 12.5mg는 2026년 12월 4일에 소진되었습니다. 다음 입고는 12월 7일(월) 이후로 예정되어 있으니, 해당 용량이 필요하시면 월요일 이후에 방문해 주세요. 일본에 거주 중이며 이 사실을 모르고 이미 방문하신 경우, 입고 후 착불로 약을 보내 드립니다."
+        },
+        "es": {
+          "title": "Baba Total Care Clinic: por ahora no hay existencias de Mounjaro de 5 mg y 12,5 mg.",
+          "body": "El 5 mg y el 12,5 mg se agotaron el 4 de diciembre de 2026. La próxima entrega se espera el lunes 7 de diciembre o más tarde, así que visite a partir del lunes si necesita esas dosis. Si vive en Japón y ya acudió sin saberlo, la clínica puede enviar el medicamento contrarreembolso cuando llegue."
+        },
+        "de": {
+          "title": "Baba Total Care Clinic: 5 mg und 12,5 mg Mounjaro sind vorerst nicht vorrätig.",
+          "body": "5 mg und 12,5 mg gingen am 4. Dezember 2026 aus. Die nächste Lieferung wird für Montag, den 7. Dezember, oder später erwartet; bitte kommen Sie ab Montag, wenn Sie diese Dosierungen brauchen. Wenn Sie in Japan wohnen und bereits ohne Kenntnis davon in der Klinik waren, kann die Klinik das Arzneimittel nach der Ankunft per Nachnahme schicken."
+        }
+      }
     }
   ]
 }
