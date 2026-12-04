@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-08",
+  "generatedOn": "2026-12-09",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -10401,6 +10401,182 @@
       "walkIn": "unknown",
       "walkInSource": "https://www.eastcl.com/shinjuku/medical-diet/",
       "walkInChecked": "2026-12-03"
+    },
+    {
+      "id": "east-womens-shinjuku",
+      "name": "East Ekimae Clinic Women's Clinic Shinjuku",
+      "nameJa": "イースト駅前クリニック女性外来 新宿院",
+      "nameKo": "이스트 역앞 클리닉 여성외래 신주쿠",
+      "city": "Tokyo",
+      "area": "Shinjuku",
+      "address": "新宿区新宿3-chome 25-1 ヒューリック新宿8F, Tokyo, 160-0022",
+      "addressJa": "〒160-0022 東京都新宿区新宿3丁目25-1 ヒューリック新宿8F",
+      "nearestStation": {
+        "name": "JR Shinjuku Station (East exit)",
+        "nameJa": "JR新宿駅 東口",
+        "exit": null,
+        "walk": "2-minute walk",
+        "source": "https://www.womens.eastcl.com/shinjuku/"
+      },
+      "phone": "03-3225-0367",
+      "website": "https://www.womens.eastcl.com/shinjuku/",
+      "lat": 35.692337,
+      "lng": 139.701843,
+      "pinAccuracy": "approximate",
+      "pinSource": "GSI address search for official address (東京都新宿区新宿三丁目２５番１号)",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "holiday": [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "15:30",
+            "19:00"
+          ]
+        ],
+        "source": "https://www.womens.eastcl.com/shinjuku/"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-05",
+        "source": "https://www.womens.eastcl.com/price/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 19200
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 37800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 68200
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": false,
+      "visitModes": [
+        "in-person",
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "mounjaro": "https://www.womens.eastcl.com/diet/",
+        "mounjaroPrice": "https://www.womens.eastcl.com/price/",
+        "access": "https://www.womens.eastcl.com/shinjuku/",
+        "subscriptionNotice": "https://www.womens.eastcl.com/news/%e5%ae%9a%e6%9c%9f%e9%85%8d%e9%80%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+      },
+      "importantInfoSource": "https://www.womens.eastcl.com/diet/",
+      "lastChecked": "2026-12-05",
+      "onlineOnly": false,
+      "walkIn": "unknown",
+      "walkInSource": "https://www.womens.eastcl.com/diet/",
+      "walkInChecked": "2026-12-05",
+      "priceNote": "Women only. From Dec 5, first-time patients can't use subscription delivery; regular prescriptions continue. Not prescribed to people under 20 or aged 65 and over. 1 month = 4 pens, tax included; 3 months of 2.5 mg is ¥54,720.",
+      "notes": {
+        "checked": "2026-12-05",
+        "lang": "en",
+        "gloss": {
+          "en": "Women only. From Dec 5, first-time patients can't use subscription delivery; regular prescriptions continue. Not prescribed to people under 20 or aged 65 and over. 1 month = 4 pens, tax included; 3 months of 2.5 mg is ¥54,720.",
+          "ko": "여성 전용. 12월 5일부터 처음 방문하는 환자는 정기 배송을 이용할 수 없으며, 일반 처방은 계속됩니다. 20세 미만 및 65세 이상은 처방받을 수 없습니다. 1개월 = 4펜, 세금 포함. 2.5mg 3개월분은 54,720엔입니다.",
+          "es": "Solo mujeres. Desde el 5 de dic., los pacientes nuevos no pueden usar el envío por suscripción; las recetas normales continúan. No se receta a menores de 20 años ni a personas de 65 años o más. 1 mes = 4 plumas, impuestos incluidos; 3 meses de 2,5 mg cuestan ¥54.720.",
+          "de": "Nur für Frauen. Ab 5. Dez. können Erstpatientinnen den Abo-Versand nicht nutzen; normale Verschreibungen gehen weiter. Keine Verschreibung unter 20 Jahren oder ab 65 Jahren. 1 Monat = 4 Pens, inkl. Steuer; 3 Monate 2,5 mg kosten ¥54.720."
+        }
+      }
     },
     {
       "id": "eastcl-ueno",
@@ -24657,6 +24833,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-08",
+  "pricesCheckedOn": "2026-12-09",
   "schemaVersion": 2
 }
