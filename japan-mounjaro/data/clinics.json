@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-13",
+  "generatedOn": "2026-12-14",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -24841,8 +24841,181 @@
       "walkInQuote": "LINEからご予約ください。",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "Please book via LINE."
+    },
+    {
+      "id": "lipolab-tokyo",
+      "name": "Liposuction Lab Tokyo",
+      "nameJa": "脂肪吸引ラボトウキョウ",
+      "nameKo": "지방흡입 랩 도쿄",
+      "city": "Tokyo",
+      "area": "Ginza",
+      "address": "3F Albore Ginza, 2-4-18 Ginza, Chuo-ku, Tokyo 104-0061",
+      "addressJa": "〒104-0061 東京都中央区銀座2丁目4-18 アルボーレ銀座3階",
+      "nearestStation": {
+        "name": "Ginza-itchome Station (Yurakucho line)",
+        "nameJa": "銀座一丁目駅（有楽町線）",
+        "exit": "Exit 5",
+        "walk": "1-minute walk (Ginza Station Exit C8 about 4 minutes; Yurakucho Station Exit D8 about 5 minutes)",
+        "source": "https://lipolab.tokyo/mounjaro/"
+      },
+      "phone": "03-6264-4432",
+      "website": "https://lipolab.tokyo/mounjaro/",
+      "lat": 35.674328,
+      "lng": 139.766403,
+      "pinAccuracy": "approximate",
+      "pinSource": "GSI address search for official address (東京都中央区銀座二丁目４番１８号)",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "notes": [
+          "irregularHolidays",
+          "appointmentOnlyHours"
+        ],
+        "source": "https://lipolab.tokyo/mounjaro/"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-05",
+        "source": "https://lipolab.tokyo/news/0723/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 3600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 11000
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 6000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 18900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 8800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 26950
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 11600
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 36300
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "no"
+      },
+      "sources": {
+        "mounjaroAndVisitors": "https://lipolab.tokyo/mounjaro/",
+        "price": "https://lipolab.tokyo/price/",
+        "priceNotice": "https://lipolab.tokyo/news/0723/",
+        "access": "https://lipolab.tokyo/mounjaro/"
+      },
+      "importantInfoSource": "https://lipolab.tokyo/mounjaro/",
+      "lastChecked": "2026-12-05",
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://lipolab.tokyo/mounjaro/",
+      "walkInChecked": "2026-12-05",
+      "walkInQuote": "Reservations are temporarily suspended. We are currently unable to accept bookings.",
+      "walkInQuoteLang": "en",
+      "walkInQuoteEn": "Reservations are temporarily suspended. We are currently unable to accept bookings.",
+      "priceNote": "Bookings are temporarily paused, and the clinic is not accepting reservations now. Please check the clinic's website for updates. In-person consultation only; bring your passport. No online prescriptions and no shipping. Korean information sheets and consent forms are available; a translation app is used for other languages. An English prescription certificate is ¥4,400 (tax included). Consultation and counseling are free. Payment: cash, VISA, Mastercard, JCB, and AMEX. Prices below apply from Monday 7 Dec 2026, tax included. Stock is arriving as usual for now, but it could sell out, and prices may change again. The clinic cannot give advance stock information or reserve stock.",
+      "notes": {
+        "checked": "2026-12-05",
+        "lang": "en",
+        "gloss": {
+          "en": "Bookings are temporarily paused, and the clinic is not accepting reservations now. Please check the clinic's website for updates. In-person consultation only; bring your passport. No online prescriptions and no shipping. Korean information sheets and consent forms are available; a translation app is used for other languages. An English prescription certificate is ¥4,400 (tax included). Consultation and counseling are free. Payment: cash, VISA, Mastercard, JCB, and AMEX. Prices below apply from Monday 7 Dec 2026, tax included. Stock is arriving as usual for now, but it could sell out, and prices may change again. The clinic cannot give advance stock information or reserve stock.",
+          "ko": "지금은 예약이 일시 중단되어, 예약을 받지 않습니다. 새 소식은 클리닉 웹사이트에서 확인해 주세요. 대면 진료만 가능하며, 여권을 지참해 주세요. 온라인 처방과 배송은 없습니다. 한국어 안내문과 동의서가 있으며, 그 외 언어는 번역 앱을 사용합니다. 영어 처방전 증명서는 4,400엔(세금 포함)입니다. 진찰과 상담은 무료입니다. 결제: 현금, VISA, Mastercard, JCB, AMEX. 아래 가격은 2026년 12월 7일(월)부터 적용되며, 세금 포함입니다. 지금은 입하가 평소대로 이루어지고 있으나, 품절될 수 있고 가격이 다시 바뀔 수 있습니다. 사전 재고 안내와 재고 예약은 할 수 없습니다.",
+          "es": "Las reservas están temporalmente suspendidas y la clínica no acepta citas ahora. Consulte el sitio web de la clínica para ver actualizaciones. Solo consulta presencial; lleve su pasaporte. No hay recetas en línea ni envíos. Hay hojas informativas y formularios de consentimiento en coreano; para otros idiomas se usa una app de traducción. Un certificado de receta en inglés cuesta ¥4.400 (impuestos incluidos). La consulta y el asesoramiento son gratis. Pago: efectivo, VISA, Mastercard, JCB y AMEX. Los precios siguientes rigen desde el lunes 7 de diciembre de 2026, impuestos incluidos. El stock está llegando con normalidad por ahora, pero puede agotarse y los precios pueden volver a cambiar. La clínica no puede informar del stock por adelantado ni reservarlo.",
+          "de": "Buchungen sind vorübergehend ausgesetzt; die Klinik nimmt derzeit keine Reservierungen an. Bitte prüfen Sie die Website der Klinik auf aktuelle Hinweise. Nur persönliche Beratung; bitte Reisepass mitbringen. Keine Online-Rezepte und kein Versand. Es gibt Infoblätter und Einwilligungsformulare auf Koreanisch; für andere Sprachen wird eine Übersetzungs-App verwendet. Ein englisches Rezeptzertifikat kostet ¥4.400 (inkl. Steuer). Beratung und Counseling sind kostenlos. Zahlung: bar, VISA, Mastercard, JCB und AMEX. Die folgenden Preise gelten ab Montag, dem 7. Dezember 2026, inkl. Steuer. Der Nachschub kommt derzeit wie gewohnt, es kann aber ausverkauft sein, und die Preise können sich erneut ändern. Die Klinik kann keine Bestandsauskunft im Voraus geben und keinen Bestand reservieren."
+        }
+      }
     }
   ],
-  "pricesCheckedOn": "2026-12-13",
+  "pricesCheckedOn": "2026-12-14",
   "schemaVersion": 2
 }
