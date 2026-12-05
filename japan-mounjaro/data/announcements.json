@@ -200,6 +200,31 @@
           "body": "Slim Clinic (alle Partnerkliniken) hat neue Mounjaro-Preise für Besuche ab dem 5. Dezember. Bereits gebuchte Termine werden nach dem Besuchsdatum berechnet. Für einen Monat (4 Pens) kostet 2,5 mg ¥15.000, 5 mg ¥29.000 und 7,5 mg ¥41.000. Ab 10 mg ist es günstiger als zuvor: 10 mg ¥42.500, 12,5 mg ¥52.000 und 15 mg ¥63.000. Längere Buchungen haben einen etwas niedrigeren Monatspreis."
         }
       }
+    },
+    {
+      "id": "2026-12-05-dmm-price",
+      "date": "2026-12-05",
+      "at": "2026-12-05T16:42:00+09:00",
+      "type": "price",
+      "clinicId": "dmm-online",
+      "text": {
+        "en": {
+          "title": "DMM Online Clinic raises Mounjaro prices and ends multi-month bundles",
+          "body": "DMM Online Clinic now charges ¥18,200 for one month of Mounjaro 2.5 mg (¥17,700/month on its regular-delivery plan). 2- and 3-month bundles are no longer available."
+        },
+        "ko": {
+          "title": "DMM 온라인 클리닉, 마운자로 가격 인상 및 다개월 묶음 판매 종료",
+          "body": "DMM 온라인 클리닉의 마운자로 2.5mg 1개월분 가격은 18,200엔입니다(정기 배송 플랜은 월 17,700엔). 2개월·3개월 묶음 구매는 더 이상 제공되지 않습니다."
+        },
+        "es": {
+          "title": "DMM Online Clinic sube los precios de Mounjaro y deja de ofrecer packs de varios meses",
+          "body": "DMM Online Clinic ahora cobra ¥18.200 por un mes de Mounjaro de 2,5 mg (¥17.700 al mes en su plan de envío periódico). Los packs de 2 y 3 meses ya no están disponibles."
+        },
+        "de": {
+          "title": "DMM Online Clinic erhöht die Mounjaro-Preise und stellt Mehr-Monats-Pakete ein",
+          "body": "DMM Online Clinic verlangt jetzt ¥18.200 für einen Monat Mounjaro 2,5 mg (¥17.700/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete sind nicht mehr erhältlich."
+        }
+      }
     }
   ]
 }
