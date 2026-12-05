@@ -1,6 +1,11 @@
 {
   "app": "마라자로 번역기 (Marajaro Translator)",
-  "file": "announcements.json",
-  "updatedAt": "2026-12-05T19:55:00+09:00",
-  "timezone": "Asia/Seoul"
+  "file": "announcements.json, hotels.json, clinics.json",
+  "updatedAt": "2026-12-05T20:30:00+09:00",
+  "timezone": "Asia/Seoul",
+  "files": [
+    "announcements.json",
+    "hotels.json",
+    "clinics.json"
+  ]
 }

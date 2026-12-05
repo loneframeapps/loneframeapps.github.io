@@ -1,0 +1,181 @@
+{
+  "_how_to_add": "Only add a place after checking its OFFICIAL site (hospital site or the company's own site). type: hospital | online. Each entry needs official URL, plain notes (ko+en), and checkedOn. Say only what the official page says; put traveller reports in reports[] with a date. Do not state doses. If the official page does not say a clinic prescribes a medicine, say so. Never announce newly added places in the news. Update updatedAt here and in last-updated.json.",
+  "schema": 1,
+  "updatedAt": "2026-12-05T20:30:00+09:00",
+  "clinics": [
+    {
+      "id": "qingdao-municipal-international",
+      "type": "hospital",
+      "city": "qingdao",
+      "district": {
+        "zh": "市南区",
+        "en": "Shinan District",
+        "ko": "스난구"
+      },
+      "name": {
+        "zh": "青岛市市立医院国际门诊",
+        "en": "Qingdao Municipal Hospital, International Clinic",
+        "ko": "칭다오시립병원 국제진료(국제문진)"
+      },
+      "address": "青岛市东海中路5号 (East campus / 东院)",
+      "phone": "0532-82716767",
+      "phoneNote": {
+        "ko": "병원 대표 번호예요. 국제진료 예약 번호는 공식 페이지에서 확인하세요.",
+        "en": "This is the hospital's main number. Check the official page for the international clinic booking line."
+      },
+      "officialUrl": "https://www.qdslyy.cn/room_view.aspx?id=307",
+      "officialLabel": {
+        "ko": "병원 공식 국제진료 페이지 (중국어)",
+        "en": "Hospital's official international clinic page (Chinese)"
+      },
+      "official": [
+        {
+          "ko": "외국인을 위해 만든 국제진료예요. 예약제이고, 전화로 예약할 때 외국 여권 정보를 알려 줘야 해요.",
+          "en": "A clinic set up for foreigners. It works by appointment; when you book by phone you give your foreign passport details."
+        },
+        {
+          "ko": "간호사는 영어, 한국어, 중국어를 할 수 있다고 안내돼 있어요.",
+          "en": "The page says the nurses speak English, Korean and Chinese."
+        },
+        {
+          "ko": "일반진료(가정의학), 내과 등 여러 진료과가 적혀 있어요.",
+          "en": "It lists general medicine, internal medicine and other departments."
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11",
+          "text": {
+            "ko": "여행자 후기: 체중 관리 목적의 첫 진료는 진료비 약 100위안이고, 한 번에 펜 1개(4주분)만 처방받았다는 후기가 있어요. 병원이 공식으로 알린 내용은 아니에요.",
+            "en": "Traveller reports: a first weight-management visit cost about 100 yuan for the consultation and gave one pen (4 weeks) at a time. The hospital has not stated this officially."
+          }
+        }
+      ],
+      "caution": {
+        "ko": "이 병원이 어떤 약을 처방하는지는 공식 페이지에 나와 있지 않아요. 예약할 때 직접 물어보세요.",
+        "en": "The official page does not say which medicines this clinic prescribes. Ask when you book."
+      },
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "weihai-municipal-international",
+      "type": "hospital",
+      "city": "weihai",
+      "district": null,
+      "name": {
+        "zh": "威海市立医院国际门诊",
+        "en": "Weihai Municipal Hospital, International Clinic",
+        "ko": "웨이하이시립병원 국제진료"
+      },
+      "address": "威海市和平路70号, 总院区 1号楼5楼 (Main campus, Building 1, 5th floor)",
+      "phone": "0631-5289120",
+      "phoneNote": {
+        "ko": "공식 페이지의 예약 전화예요.",
+        "en": "The booking phone on the official page."
+      },
+      "officialUrl": "https://www.shiliyiyuan.cn/zhinan/show-6025.html",
+      "officialLabel": {
+        "ko": "병원 공식 국제진료 안내 (중국어)",
+        "en": "Hospital's official international clinic guide (Chinese)"
+      },
+      "official": [
+        {
+          "ko": "관광으로 온 외국인도 대상이에요. 중국어, 영어, 한국어, 일본어, 러시아어, 독일어로 안내한다고 적혀 있어요.",
+          "en": "Foreign tourists are included. The page says service is in Chinese, English, Korean, Japanese, Russian and German."
+        },
+        {
+          "ko": "예약 전화 또는 현장 접수. 진료 시간은 월~금 8:00–12:00, 13:30–17:00이에요.",
+          "en": "Book by phone or register on site. Hours are Monday–Friday 8:00–12:00 and 13:30–17:00."
+        },
+        {
+          "ko": "진료비(등록비)는 1회 500위안이라고 적혀 있어요. 진료 당일 여권과 이전 진료 기록을 가져오세요.",
+          "en": "The listed fee is 500 yuan per visit. Bring your passport and any earlier medical records."
+        }
+      ],
+      "reports": [],
+      "caution": {
+        "ko": "안내문 날짜가 2021년이에요. 이 병원이 어떤 약을 처방하는지도 나와 있지 않으니, 가기 전에 전화로 확인하세요.",
+        "en": "The guide is dated 2021, and it does not say which medicines are prescribed. Call to confirm before you go."
+      },
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "alibaba-health",
+      "type": "online",
+      "city": "online",
+      "district": null,
+      "name": {
+        "zh": "阿里健康大药房",
+        "en": "Alibaba Health pharmacy (in the Taobao app)",
+        "ko": "알리헬스 대약방 (타오바오 앱 안)"
+      },
+      "address": null,
+      "phone": null,
+      "phoneNote": null,
+      "officialUrl": "https://www.alihealth.cn/",
+      "officialLabel": {
+        "ko": "알리헬스 회사 공식 사이트 (중국어)",
+        "en": "Alibaba Health company site (Chinese)"
+      },
+      "official": [
+        {
+          "ko": "중국의 처방약 인터넷 판매 규정(시장감독관리총국, 2022)은 처방이 진짜인지 확인하고 실명으로 사야 한다고 정해 두었어요.",
+          "en": "China's online drug-sales rules (State Administration for Market Regulation, 2022) require a genuine prescription and buying under your real name for prescription medicine."
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11",
+          "text": {
+            "ko": "여행자 후기: 여권으로 가입하고 앱 안 의사와 채팅 문진을 한 뒤 전자 처방으로 샀다는 후기가 11~12월에 여러 개 있어요. 규정과 확인 절차는 언제든 바뀔 수 있어요.",
+            "en": "Traveller reports: several in Nov–Dec say they signed up with a passport, answered an in-app doctor chat and bought with an e-prescription. Rules and checks can change at any time."
+          }
+        }
+      ],
+      "caution": {
+        "ko": "이 링크는 회사 소개 사이트예요. 약국은 타오바오 앱 안에서 찾아요. 품절이나 주문 취소가 있을 수 있어요.",
+        "en": "This link is the company's own site. The pharmacy itself is inside the Taobao app. Stock-outs and cancelled orders happen."
+      },
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "id": "jd-health",
+      "type": "online",
+      "city": "online",
+      "district": null,
+      "name": {
+        "zh": "京东健康",
+        "en": "JD Health (in the JD app)",
+        "ko": "징동 건강 (징동 앱 안)"
+      },
+      "address": null,
+      "phone": null,
+      "phoneNote": null,
+      "officialUrl": "https://www.jdh.com/",
+      "officialLabel": {
+        "ko": "징동 건강 공식 사이트 (중국어)",
+        "en": "JD Health official site (Chinese)"
+      },
+      "official": [
+        {
+          "ko": "중국의 처방약 인터넷 판매 규정(시장감독관리총국, 2022)은 처방이 진짜인지 확인하고 실명으로 사야 한다고 정해 두었어요.",
+          "en": "China's online drug-sales rules (State Administration for Market Regulation, 2022) require a genuine prescription and buying under your real name for prescription medicine."
+        }
+      ],
+      "reports": [
+        {
+          "date": "2026-11-20",
+          "text": {
+            "ko": "여행자 후기: 징동 약국 주문에는 중국 휴대폰 번호가 필요했다는 후기가 있어요. 한국 번호로 안 됐다고 해요.",
+            "en": "Traveller reports: one said a Chinese mobile number was needed for a JD pharmacy order; a Korean number did not work."
+          }
+        }
+      ],
+      "caution": {
+        "ko": "이 링크는 회사 소개 사이트예요. 약국은 징동 앱 안에서 찾아요. 앱마다 확인 절차가 달라요.",
+        "en": "This link is the company's own site. The pharmacy itself is inside the JD app. Each app checks differently."
+      },
+      "checkedOn": "2026-12-05"
+    }
+  ]
+}
