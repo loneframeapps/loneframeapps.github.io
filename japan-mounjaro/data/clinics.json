@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-10",
+  "generatedOn": "2026-12-11",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -15831,15 +15831,15 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
       "notes": {
         "checked": "2026-12-04",
         "lang": "en",
         "gloss": {
-          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
-          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 처방은 냉장 배송비 2,000엔이 추가됩니다.",
-          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Los pedidos online añaden ¥2.000 de envío en frío.",
-          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Bei Online-Bestellungen kommen ¥2.000 für den Kühlversand hinzu."
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas).",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen."
         }
       },
       "walkIn": "reservation-required",
@@ -16065,15 +16065,15 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
       "notes": {
         "checked": "2026-12-04",
         "lang": "en",
         "gloss": {
-          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online orders add ¥2,000 for cold shipping.",
-          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 처방은 냉장 배송비 2,000엔이 추가됩니다.",
-          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Los pedidos online añaden ¥2.000 de envío en frío.",
-          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Bei Online-Bestellungen kommen ¥2.000 für den Kühlversand hinzu."
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas).",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen."
         }
       },
       "walkIn": "reservation-required",
@@ -24833,6 +24833,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-10",
+  "pricesCheckedOn": "2026-12-11",
   "schemaVersion": 2
 }
