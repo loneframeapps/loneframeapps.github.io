@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-09",
+  "generatedOn": "2026-12-10",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -21241,44 +21241,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21349,44 +21349,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The official site says this second Shinsaibashi location is not separately selectable in the booking form yet; from 2026-12-03, Shinsaibashi bookings may be assigned here.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The official site says this second Shinsaibashi location is not separately selectable in the booking form yet; from 2026-12-03, Shinsaibashi bookings may be assigned here.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21457,44 +21457,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21565,44 +21565,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21673,44 +21673,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21781,44 +21781,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21889,44 +21889,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -21998,44 +21998,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22106,44 +22106,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22214,44 +22214,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22322,44 +22322,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22430,44 +22430,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22538,44 +22538,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22646,44 +22646,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22754,44 +22754,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The partner clinic is on the 6th floor of the same building as Yokohama TA Clinic (9th floor); they are different clinics.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The partner clinic is on the 6th floor of the same building as Yokohama TA Clinic (9th floor); they are different clinics.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22862,44 +22862,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -22970,44 +22970,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23078,44 +23078,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23186,44 +23186,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23294,44 +23294,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23402,44 +23402,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23510,44 +23510,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23618,44 +23618,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23726,44 +23726,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23834,44 +23834,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -23942,44 +23942,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -24050,44 +24050,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -24158,44 +24158,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -24266,44 +24266,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -24412,44 +24412,44 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10700
+            "jpy": 15000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 21400
+            "jpy": 29000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 31800
+            "jpy": 41000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 42500
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 52000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 63000
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-01, tax included. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+      "priceNote": "Official Slim Clinic booking prices for visits from 2026-12-05, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
       "reservationOnly": true,
       "visitModes": [
         "in-person"
@@ -24833,6 +24833,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-09",
+  "pricesCheckedOn": "2026-12-10",
   "schemaVersion": 2
 }
