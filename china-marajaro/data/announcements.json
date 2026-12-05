@@ -1,0 +1,38 @@
+{
+  "_how_to_add": "Append new items at the END (oldest first, newest last). Each needs id, date (YYYY-MM-DD, Korea date), at (ISO +09:00), type (app|rules|stock|price|closure), text.ko + text.en (both required). State changes plainly and never say where the information came from. Never announce newly added places or hotels. A stock item must end with a line saying stock will be refilled and to check the source for updates. Verify on official sources first. Also update updatedAt here and in last-updated.json.",
+  "updatedAt": "2026-12-05T19:55:00+09:00",
+  "announcements": [
+    {
+      "id": "2026-12-05-welcome",
+      "date": "2026-12-05",
+      "at": "2026-12-05T18:00:00+09:00",
+      "type": "app",
+      "text": {
+        "ko": {
+          "title": "마라자로 번역기를 시작했어요",
+          "body": "중국에서는 인터넷이 끊기거나 일부 앱이 막힐 수 있어요. 이 앱의 가이드와 중국어 카드는 인터넷 없이도 열려요.\n\n출국 전에 한국 와이파이에서 실시간 통역 언어 파일을 받아 두세요."
+        },
+        "en": {
+          "title": "Welcome to Marajaro Translator",
+          "body": "In China the internet can drop and some apps may be blocked. This app's guides and Chinese cards open without a connection.\n\nBefore you fly, download the live translation language files on Korean Wi-Fi."
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-visa-free",
+      "date": "2026-12-05",
+      "at": "2026-12-05T18:01:00+09:00",
+      "type": "rules",
+      "text": {
+        "ko": {
+          "title": "한국 여권 중국 무비자 입국, 2028년 말까지 연장",
+          "body": "중국 정부가 2026년 12월 1일, 한국을 포함한 국가의 무비자 입국 정책을 2028년 12월 31일까지 연장한다고 발표했어요.\n\n체류 가능 기간 등 자세한 조건은 출국 전에 주한 중국대사관 공지를 확인하세요."
+        },
+        "en": {
+          "title": "Visa-free entry to China for Korean passports extended to end of 2028",
+          "body": "On 1 December 2026, China announced that visa-free entry for countries including Korea is extended to 31 December 2028.\n\nCheck the Chinese Embassy in Korea's notice for details such as the length of stay before you fly."
+        }
+      }
+    }
+  ]
+}
