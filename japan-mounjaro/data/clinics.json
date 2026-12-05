@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-12",
+  "generatedOn": "2026-12-13",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -6430,7 +6430,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-05",
         "source": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
         "lines": [
           {
@@ -6441,27 +6441,27 @@
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 22000
+            "jpy": 16000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 29000
+            "jpy": 23000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 36000
+            "jpy": 30000
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 43000
+            "jpy": 37000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 51000
+            "jpy": 44000
           },
           {
             "doseMg": "2.5",
@@ -6471,27 +6471,27 @@
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 66000
+            "jpy": 48000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 87000
+            "jpy": 69000
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 108000
+            "jpy": 90000
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 129000
+            "jpy": 111000
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 153000
+            "jpy": 132000
           }
         ],
         "tax": true,
@@ -6540,7 +6540,17 @@
       "importantInfoSource": "https://ubclinic-online.netlify.app/",
       "lastChecked": "2026-12-01",
       "onlineOnly": true,
-      "priceNote": "Medication price paid by card; cool delivery from ¥1,215 (Kanto, paid on delivery), so 5 mg 1 month is ¥23,215 in total. No consultation fee. Official PDF lists the same monthly medication rate for any duration (1–12 months).",
+      "priceNote": "Medicine paid by card (Visa/Mastercard only). For bookings from Dec 1, 12:00, an admin fee is added: ¥5,500 if you live outside Japan (¥3,300 if you live in Japan). Cool delivery from ¥1,215, paid on delivery. No consultation fee. Book your consult at least 7 days before the day you want to receive the medicine. Closed Dec 30–Jan 3.",
+      "notes": {
+        "checked": "2026-12-05",
+        "lang": "en",
+        "gloss": {
+          "en": "Medicine paid by card (Visa/Mastercard only). For bookings from Dec 1, 12:00, an admin fee is added: ¥5,500 if you live outside Japan (¥3,300 if you live in Japan). Cool delivery from ¥1,215, paid on delivery. No consultation fee. Book your consult at least 7 days before the day you want to receive the medicine. Closed Dec 30–Jan 3.",
+          "ko": "약값은 카드 결제(VISA·Mastercard만). 12월 1일 12시 이후 예약부터 사무 수수료 추가: 해외 거주자 5,500엔(일본 거주자 3,300엔). 냉장 배송비 1,215엔부터, 받을 때 지불. 진찰료 없음. 받고 싶은 날의 7일 이상 전에 진찰 예약. 12월 30일~1월 3일 휴진.",
+          "es": "El medicamento se paga con tarjeta (solo Visa/Mastercard). Para las reservas a partir del 1 de diciembre a las 12:00, se añade una tasa administrativa: ¥5.500 si vives fuera de Japón (¥3.300 si vives en Japón). Entrega refrigerada desde ¥1.215, a pagar en la entrega. Sin tarifa de consulta. Reserva la consulta al menos 7 días antes del día en que quieras recibir el medicamento. Cerrado del 30 de diciembre al 3 de enero.",
+          "de": "Das Arzneimittel wird per Karte bezahlt (nur Visa/Mastercard). Für Buchungen ab dem 1. Dezember, 12:00 Uhr, kommt eine Verwaltungsgebühr hinzu: ¥5.500, wenn Sie außerhalb Japans wohnen (¥3.300, wenn Sie in Japan wohnen). Kühlversand ab ¥1.215, zahlbar bei Lieferung. Keine Beratungsgebühr. Buchen Sie die Beratung mindestens 7 Tage vor dem gewünschten Empfangstag. Geschlossen vom 30. Dezember bis 3. Januar."
+        }
+      },
       "tsushima": {
         "source": "https://ubclinic-online.netlify.app/",
         "checked": "2026-11-19",
@@ -24833,6 +24843,6 @@
       "walkInQuoteEn": "Please book via LINE."
     }
   ],
-  "pricesCheckedOn": "2026-12-12",
+  "pricesCheckedOn": "2026-12-13",
   "schemaVersion": 2
 }
