@@ -175,6 +175,31 @@
           "body": "Ab 5. Dezember 2026 können Erstpatientinnen der East Ekimae Clinic Women's Clinic Shinjuku (イースト駅前クリニック女性外来 新宿院) den Mounjaro-Abo-Versand nicht nutzen. Normale Verschreibungen gehen wie bisher weiter."
         }
       }
+    },
+    {
+      "id": "2026-12-05-slim-clinic-price",
+      "date": "2026-12-05",
+      "at": "2026-12-05T11:40:00+09:00",
+      "type": "price",
+      "clinicId": "slim-clinic-nagasaki",
+      "text": {
+        "en": {
+          "title": "Slim Clinic: new Mounjaro prices from Dec 5; 10 mg and up are cheaper",
+          "body": "Slim Clinic (all partner clinics) has new Mounjaro prices for visits from Dec 5. Existing bookings are charged by the visit date. For one month (4 pens), 2.5 mg is ¥15,000, 5 mg ¥29,000 and 7.5 mg ¥41,000. 10 mg and up are cheaper than before: 10 mg ¥42,500, 12.5 mg ¥52,000 and 15 mg ¥63,000. Longer bookings have a slightly lower monthly rate."
+        },
+        "ko": {
+          "title": "슬림클리닉: 12월 5일 방문분부터 마운자로 가격 변경, 10mg 이상은 기존보다 저렴",
+          "body": "슬림클리닉(전국 제휴 클리닉)은 12월 5일 방문분부터 마운자로 가격을 변경합니다. 이미 예약하신 분도 방문일 기준으로 적용됩니다. 1개월(4펜) 기준 2.5mg 15,000엔, 5mg 29,000엔, 7.5mg 41,000엔입니다. 10mg 이상은 기존보다 저렴합니다(10mg 42,500엔, 12.5mg 52,000엔, 15mg 63,000엔). 2~5개월·6개월은 월 단가가 조금 더 낮습니다."
+        },
+        "es": {
+          "title": "Slim Clinic: nuevos precios de Mounjaro desde el 5 de dic.; 10 mg o más son más baratos",
+          "body": "Slim Clinic (todas las clínicas asociadas) tiene nuevos precios de Mounjaro para las visitas a partir del 5 de diciembre. Las reservas ya hechas se cobran según la fecha de la visita. Por un mes (4 plumas), 2,5 mg cuesta ¥15.000, 5 mg ¥29.000 y 7,5 mg ¥41.000. A partir de 10 mg el precio es más bajo que antes: 10 mg ¥42.500, 12,5 mg ¥52.000 y 15 mg ¥63.000. Las reservas más largas tienen una tarifa mensual un poco más baja."
+        },
+        "de": {
+          "title": "Slim Clinic: neue Mounjaro-Preise ab 5. Dez.; 10 mg und mehr sind günstiger",
+          "body": "Slim Clinic (alle Partnerkliniken) hat neue Mounjaro-Preise für Besuche ab dem 5. Dezember. Bereits gebuchte Termine werden nach dem Besuchsdatum berechnet. Für einen Monat (4 Pens) kostet 2,5 mg ¥15.000, 5 mg ¥29.000 und 7,5 mg ¥41.000. Ab 10 mg ist es günstiger als zuvor: 10 mg ¥42.500, 12,5 mg ¥52.000 und 15 mg ¥63.000. Längere Buchungen haben einen etwas niedrigeren Monatspreis."
+        }
+      }
     }
   ]
 }
