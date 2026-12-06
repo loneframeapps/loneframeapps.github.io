@@ -274,6 +274,31 @@
           "body": "Seit dem 1. Dezember nimmt Japan Post bis auf Weiteres keine gekühlten Yu-Pack-Sendungen mehr zur Abholung in Postämtern der Stadt Tsushima entgegen. Normales Yu-Pack und gewöhnliche Post sind nicht betroffen. Seit dem 25. November hat auch die Yamato-Niederlassung Tsushima Hitakatsu den Abholservice in der Niederlassung ausgesetzt. Bitte lassen Sie die Klinik vor der Bestellung an Ihr Hotel oder eine andere Adresse liefern, und prüfen Sie die Website des Versanddienstes auf aktuelle Hinweise."
         }
       }
+    },
+    {
+      "id": "2026-12-06-modena-tenjin-booking-pause",
+      "date": "2026-12-06",
+      "at": "2026-12-06T17:28:00+09:00",
+      "type": "stock",
+      "clinicId": "modena-tenjin",
+      "text": {
+        "en": {
+          "title": "Modena Clinic Tenjin: no new Mounjaro bookings from Dec 4",
+          "body": "Modena Clinic Tenjin has stopped taking new Mounjaro bookings and holds since Dec 4, 2026, including for past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "모데나 클리닉 텐진: 12월 4일부터 마운자로 신규 예약 중단",
+          "body": "모데나 클리닉 텐진은 2026년 12월 4일부터 기존 환자를 포함해 마운자로 신규 예약과 약 보관 신청을 받지 않습니다. 이미 확정된 예약은 그대로 유효합니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "es": {
+          "title": "Modena Clinic Tenjin: no hay nuevas reservas de Mounjaro desde el 4 de diciembre",
+          "body": "Modena Clinic Tenjin ha dejado de aceptar nuevas reservas y reservas de recogida de Mounjaro desde el 4 de diciembre de 2026, también para pacientes anteriores. Las reservas ya confirmadas siguen siendo válidas. El stock se repondrá; consulte el sitio web de la clínica para ver las actualizaciones."
+        },
+        "de": {
+          "title": "Modena Clinic Tenjin: keine neuen Mounjaro-Buchungen ab dem 4. Dezember",
+          "body": "Modena Clinic Tenjin nimmt seit dem 4. Dezember 2026 keine neuen Mounjaro-Buchungen und keine Reservierungen zur Abholung mehr an, auch nicht für frühere Patienten. Bereits bestätigte Buchungen bleiben gültig. Der Vorrat wird wieder aufgefüllt; aktuelle Hinweise finden Sie auf der Website der Klinik."
+        }
+      }
     }
   ]
 }

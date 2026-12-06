@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-15",
+  "generatedOn": "2026-12-16",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -976,10 +976,10 @@
         "nameJa": "エアポート院（福岡市博多区空港前・福岡空港駅",
         "exit": "4番出口",
         "walk": "8-minute walk",
-        "source": "https://modena-clinic.com/mounjaro-kr/"
+        "source": "https://modena-clinic.com/menu/4430/"
       },
       "phone": "092-738-5785",
-      "website": "https://modena-clinic.com/mounjaro-kr/",
+      "website": "https://modena-clinic.com/menu/4430/",
       "lat": 33.588505,
       "lng": 130.395706,
       "pinAccuracy": "approximate",
@@ -992,28 +992,73 @@
         "fri": null,
         "sat": null,
         "sun": null,
-        "source": "https://modena-clinic.com/mounjaro-kr/"
+        "source": "https://modena-clinic.com/menu/4430/"
       },
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-06",
         "source": "https://modena-clinic.com/menu/4430/",
         "lines": [
           {
             "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 5000
+          },
+          {
+            "doseMg": "2.5",
             "pens": 4,
-            "jpy": 12500
+            "jpy": 18200
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 9400
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 22800
+            "jpy": 34300
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 12600
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 32300
+            "jpy": 45700
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 14600
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 53200
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 16400
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 59600
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 18600
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 67600
           }
         ],
         "tax": true,
@@ -1057,20 +1102,30 @@
         "onlineConsult": "not_stated"
       },
       "sources": {
-        "mounjaro": "https://modena-clinic.com/mounjaro-kr/",
-        "access": "https://modena-clinic.com/mounjaro-kr/",
+        "mounjaro": "https://modena-clinic.com/menu/4430/",
+        "access": "https://modena-clinic.com/menu/4430/",
         "price": "https://modena-clinic.com/menu/4430/"
       },
-      "importantInfoSource": "https://modena-clinic.com/mounjaro-kr/",
-      "lastChecked": "2026-12-01",
+      "importantInfoSource": "https://modena-clinic.com/menu/4430/",
+      "lastChecked": "2026-12-06",
       "onlineOnly": false,
-      "priceNote": "No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese.",
+      "priceNote": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese.",
       "walkIn": "reservation-required",
       "walkInSource": "https://modena-clinic.com/price/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "無料カウンセリングは予約制です",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Free counseling is by reservation."
+      "walkInQuoteEn": "Free counseling is by reservation.",
+      "notes": {
+        "checked": "2026-12-06",
+        "lang": "en",
+        "gloss": {
+          "en": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates.",
+          "ko": "2026년 12월 4일부터 기존 환자를 포함해 마운자로 신규 예약과 약 보관 신청을 받지 않습니다. 이미 확정된 예약은 그대로 유효합니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
+          "es": "No hay nuevas reservas ni reservas de recogida de Mounjaro desde el 4 de diciembre de 2026, incluidos los pacientes anteriores. Las reservas ya confirmadas siguen siendo válidas. El stock se repondrá; consulte el sitio web de la clínica para ver las actualizaciones.",
+          "de": "Seit dem 4. Dezember 2026 keine neuen Mounjaro-Buchungen oder Reservierungen zur Abholung, auch nicht für frühere Patienten. Bereits bestätigte Buchungen bleiben gültig. Der Vorrat wird wieder aufgefüllt; aktuelle Hinweise finden Sie auf der Website der Klinik."
+        }
+      }
     },
     {
       "id": "fukuoka-m-fukuoka",
@@ -25022,6 +25077,6 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-15",
+  "pricesCheckedOn": "2026-12-16",
   "schemaVersion": 2
 }
