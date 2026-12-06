@@ -250,6 +250,30 @@
           "body": "Nagoya Joy Clinic hat die Verschreibung von Mounjaro für Reisende aus Korea eingestellt und nimmt keine neuen Buchungen mehr an. Wenn Sie bis zum 3. Dezember gebucht und bezahlt haben, wird Ihr Arzneimittel wie geplant geliefert."
         }
       }
+    },
+    {
+      "id": "2026-12-06-tsushima-chilled-pickup",
+      "date": "2026-12-06",
+      "at": "2026-12-06T12:08:00+09:00",
+      "type": "rules",
+      "text": {
+        "en": {
+          "title": "Tsushima: chilled-parcel pickup paused at post offices and Yamato Hitakatsu",
+          "body": "Since Dec 1, Japan Post has stopped accepting chilled Yu-Pack parcels for pickup at post offices in Tsushima City, until further notice. Regular Yu-Pack and mail are not affected. Since Nov 25, Yamato's Tsushima Hitakatsu office has also paused its office pickup service. Before you order, ask the clinic to ship to your hotel or another address, and check the carrier's website for updates."
+        },
+        "ko": {
+          "title": "대마도: 우체국·야마토 히타카츠 냉장 택배 보관 수령 일시 중단",
+          "body": "일본우편은 12월 1일부터 당분간 쓰시마시 우체국 유치(局留め) 냉장 유팩 접수를 중단했습니다. 일반 유팩과 우편물은 영향이 없습니다. 야마토운수 쓰시마 히타카츠 영업소도 11월 25일부터 영업소 보관 서비스를 일시 중단했습니다. 주문 전에 클리닉에 숙소 등 다른 주소로 배송을 요청하고, 배송사 웹사이트에서 최신 정보를 확인하세요."
+        },
+        "es": {
+          "title": "Tsushima: recogida de paquetes refrigerados suspendida en correos y en Yamato Hitakatsu",
+          "body": "Desde el 1 de diciembre, Japan Post ha dejado de aceptar paquetes Yu-Pack refrigerados para su recogida en las oficinas de correos de la ciudad de Tsushima, hasta nuevo aviso. El Yu-Pack ordinario y el correo postal no se ven afectados. Desde el 25 de noviembre, la oficina de Yamato en Tsushima Hitakatsu también ha suspendido su servicio de recogida en oficina. Antes de pedir, solicite a la clínica que envíe el paquete a su hotel u otra dirección, y consulte el sitio web de la empresa de transporte para ver las actualizaciones."
+        },
+        "de": {
+          "title": "Tsushima: Abholung gekühlter Pakete bei Postämtern und Yamato Hitakatsu ausgesetzt",
+          "body": "Seit dem 1. Dezember nimmt Japan Post bis auf Weiteres keine gekühlten Yu-Pack-Sendungen mehr zur Abholung in Postämtern der Stadt Tsushima entgegen. Normales Yu-Pack und gewöhnliche Post sind nicht betroffen. Seit dem 25. November hat auch die Yamato-Niederlassung Tsushima Hitakatsu den Abholservice in der Niederlassung ausgesetzt. Bitte lassen Sie die Klinik vor der Bestellung an Ihr Hotel oder eine andere Adresse liefern, und prüfen Sie die Website des Versanddienstes auf aktuelle Hinweise."
+        }
+      }
     }
   ]
 }
