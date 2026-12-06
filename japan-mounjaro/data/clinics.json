@@ -2,7 +2,7 @@
   "appName": "JP Bound Clinic Finder",
   "appNameNote": "Information-only first edition",
   "version": "0.7.0",
-  "generatedOn": "2026-12-14",
+  "generatedOn": "2026-12-15",
   "timezone": "Asia/Seoul",
   "mapNote": "The map overview starts at the selected city. Pins use the clinic’s published street address when OpenStreetMap has a match. If only a nearby block or neighborhood match is available, the pin is marked as an approximate location. Use Open in Google Maps for the official address.",
   "clinics": [
@@ -5074,10 +5074,6 @@
           "label": "Korean"
         },
         {
-          "id": "visitors",
-          "label": "Accepts visitors"
-        },
-        {
           "id": "online",
           "label": "Online consult"
         },
@@ -5090,7 +5086,7 @@
         "prescriptionRequired": "yes",
         "hotelDelivery": "yes",
         "refrigerationGuidance": "yes",
-        "visitorsAccepted": "yes",
+        "visitorsAccepted": "no",
         "onlineConsult": "yes"
       },
       "sources": {
@@ -5100,15 +5096,25 @@
         "price": "https://nagoya-joy-clinic.com/ko/faq-ko/"
       },
       "importantInfoSource": "https://nagoya-joy-clinic.com/news/mounjaro-korea-travelers/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-06",
       "onlineOnly": true,
-      "priceNote": "All-in price: consultation, prescription, refrigerated delivery and tax included; English prescription certificate free. Online consultation only after arriving in Japan (passport ID check; no residence card or Japan address needed). Delivery to your hotel or a Yamato office.",
+      "priceNote": "Stopped Mounjaro prescriptions for travelers from Korea. Only bookings and payments completed by Dec 3 are still being delivered. All-in price: consultation, prescription, refrigerated delivery and tax included; English prescription certificate free. Online consultation only after arriving in Japan (passport ID check; no residence card or Japan address needed). Delivery to your hotel or a Yamato office.",
       "walkIn": "online-only",
       "walkInSource": "https://nagoya-joy-clinic.com/ko/faq-ko/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "名古屋ジョイクリニックはLINEで完結するオンライン診療専門のクリニックです",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Nagoya Joy Clinic is an online-consultation clinic completed via LINE."
+      "walkInQuoteEn": "Nagoya Joy Clinic is an online-consultation clinic completed via LINE.",
+      "notes": {
+        "checked": "2026-12-06",
+        "lang": "en",
+        "gloss": {
+          "en": "Stopped Mounjaro prescriptions for travelers from Korea. Only bookings and payments completed by Dec 3 are still being delivered.",
+          "ko": "한국에서 오신 여행객 대상 마운자로 처방을 종료했습니다. 12월 3일까지 예약·결제를 마친 분만 예정대로 배송됩니다.",
+          "es": "Se han interrumpido las prescripciones de Mounjaro para viajeros de Corea. Solo se siguen entregando las reservas y los pagos completados hasta el 3 de diciembre.",
+          "de": "Verschreibungen von Mounjaro für Reisende aus Korea wurden eingestellt. Nur Buchungen und Zahlungen, die bis zum 3. Dezember abgeschlossen wurden, werden weiterhin geliefert."
+        }
+      }
     },
     {
       "id": "osaka-wclinic-osaka",
@@ -25016,6 +25022,6 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-14",
+  "pricesCheckedOn": "2026-12-15",
   "schemaVersion": 2
 }

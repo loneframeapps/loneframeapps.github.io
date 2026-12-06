@@ -225,6 +225,31 @@
           "body": "DMM Online Clinic verlangt jetzt ¥18.200 für einen Monat Mounjaro 2,5 mg (¥17.700/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete sind nicht mehr erhältlich."
         }
       }
+    },
+    {
+      "id": "2026-12-06-joy-nagoya-closure",
+      "date": "2026-12-06",
+      "at": "2026-12-06T10:26:00+09:00",
+      "type": "closure",
+      "clinicId": "joy-nagoya",
+      "text": {
+        "en": {
+          "title": "Nagoya Joy Clinic: no new Mounjaro bookings for travelers from Korea",
+          "body": "Nagoya Joy Clinic has stopped prescribing Mounjaro to travelers from Korea and is not taking new bookings. If you booked and paid by Dec 3, your medicine will still be delivered as planned."
+        },
+        "ko": {
+          "title": "나고야 조이 클리닉: 한국 여행객 마운자로 신규 예약 종료",
+          "body": "나고야 조이 클리닉은 한국에서 오신 여행객 대상 마운자로 처방을 종료했으며, 신규 예약은 받지 않습니다. 12월 3일까지 예약·결제를 마친 분은 예정대로 약이 배송됩니다."
+        },
+        "es": {
+          "title": "Nagoya Joy Clinic: no hay nuevas reservas de Mounjaro para viajeros de Corea",
+          "body": "Nagoya Joy Clinic ha dejado de recetar Mounjaro a los viajeros de Corea y no acepta nuevas reservas. Si reservó y pagó hasta el 3 de diciembre, su medicamento se entregará según lo previsto."
+        },
+        "de": {
+          "title": "Nagoya Joy Clinic: keine neuen Mounjaro-Buchungen für Reisende aus Korea",
+          "body": "Nagoya Joy Clinic hat die Verschreibung von Mounjaro für Reisende aus Korea eingestellt und nimmt keine neuen Buchungen mehr an. Wenn Sie bis zum 3. Dezember gebucht und bezahlt haben, wird Ihr Arzneimittel wie geplant geliefert."
+        }
+      }
     }
   ]
 }
