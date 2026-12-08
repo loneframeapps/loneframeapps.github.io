@@ -154,7 +154,18 @@
       "pinSource": "GSI address search for official address",
       "walkIn": "unknown",
       "walkInSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "Mounjaro bookings are temporarily paused at Clara Beauty Clinic Fukuoka Tenjin (as of Dec 8, 2026). Stock will be refilled. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro bookings are temporarily paused at Clara Beauty Clinic Fukuoka Tenjin (as of Dec 8, 2026). Stock will be refilled. Please check the clinic's website for updates.",
+          "ko": "클라라 미용피부과 후쿠오카 텐진점은 마운자로 예약을 일시 중단했습니다(2026년 12월 8일 기준). 재고는 다시 채워질 예정이니 방문 전 클리닉 웹사이트에서 최신 정보를 확인하세요.",
+          "es": "Las reservas de Mounjaro están temporalmente suspendidas en Clara Beauty Clinic Fukuoka Tenjin (a 8 de diciembre de 2026). Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
+          "de": "Mounjaro-Buchungen sind bei der Clara Beauty Clinic Fukuoka Tenjin vorübergehend pausiert (Stand: 8. Dezember 2026). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
     },
     {
       "id": "fukuoka-eastcl",
@@ -467,7 +478,18 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "원칙적으로 완전 예약제입니다",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "Can I visit without a reservation?"
+      "walkInQuoteEn": "Can I visit without a reservation?",
+      "priceNote": "As of Dec 8, 2026, FONTANA CLINIC no longer lists Mounjaro on its website, and its Korean page is blank. Prices shown were last confirmed Dec 1. Contact the clinic before booking.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 8, 2026, FONTANA CLINIC no longer lists Mounjaro on its website, and its Korean page is blank. Prices shown were last confirmed Dec 1. Contact the clinic before booking.",
+          "ko": "2026년 12월 8일 기준 폰타나 클리닉 홈페이지에 마운자로 항목이 보이지 않고 한국어 안내 페이지도 비어 있습니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 예약 전에 클리닉에 문의하세요.",
+          "es": "A 8 de diciembre de 2026, FONTANA CLINIC ya no muestra Mounjaro en su sitio web, y su página en coreano está en blanco. Los precios mostrados se confirmaron por última vez el 1 de diciembre. Contacta con la clínica antes de reservar.",
+          "de": "Stand 8. Dezember 2026 führt FONTANA CLINIC Mounjaro nicht mehr auf seiner Website, und die koreanische Seite ist leer. Die angezeigten Preise wurden zuletzt am 1. Dezember bestätigt. Kontaktieren Sie die Klinik, bevor Sie buchen."
+        }
+      }
     },
     {
       "id": "ta-clinic-fukuoka",
@@ -25294,8 +25316,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-16",
-  "dataVersion": 1,
+  "pricesCheckedOn": "2026-12-17",
+  "dataVersion": 2,
   "checkedOn": "2026-12-08",
   "schemaVersion": 2
 }

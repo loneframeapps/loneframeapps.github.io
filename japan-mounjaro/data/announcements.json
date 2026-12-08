@@ -499,6 +499,31 @@
           "body": "PIQUÉ CLINIC in Shibuya kann vom 8. bis 10. Dezember kein Mounjaro 2,5 mg oder 5 mg abgeben. Für Besuche ab dem 11. Dezember kostet 1 Monat (4 Pens) ¥9.800 für 2,5 mg und ¥19.800 für 5 mg. Die Preise ab 7,5 mg bleiben gleich. Wenn Sie Mounjaro aus Japan mitnehmen, benötigen Sie ein englisches Rezeptzertifikat (¥5.500). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
       }
+    },
+    {
+      "id": "2026-12-08-clara-fukuoka-booking-pause",
+      "date": "2026-12-08",
+      "at": "2026-12-08T14:24:00+09:00",
+      "type": "stock",
+      "clinicId": "clara-fukuoka",
+      "text": {
+        "en": {
+          "title": "Clara Beauty Clinic Fukuoka Tenjin pauses Mounjaro bookings",
+          "body": "Mounjaro bookings are temporarily paused at Clara Beauty Clinic Fukuoka Tenjin (as of Dec 8, 2026). Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "클라라 미용피부과 후쿠오카 텐진점, 마운자로 예약 일시 중단",
+          "body": "클라라 미용피부과 후쿠오카 텐진점은 마운자로 예약을 일시 중단했습니다(2026년 12월 8일 기준). 재고는 다시 채워질 예정이니 방문 전 클리닉 웹사이트에서 최신 정보를 확인하세요."
+        },
+        "es": {
+          "title": "Clara Beauty Clinic Fukuoka Tenjin suspende temporalmente las reservas de Mounjaro",
+          "body": "Las reservas de Mounjaro están temporalmente suspendidas en Clara Beauty Clinic Fukuoka Tenjin (a 8 de diciembre de 2026). Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
+        },
+        "de": {
+          "title": "Clara Beauty Clinic Fukuoka Tenjin pausiert Mounjaro-Buchungen",
+          "body": "Mounjaro-Buchungen sind bei der Clara Beauty Clinic Fukuoka Tenjin vorübergehend pausiert (Stand: 8. Dezember 2026). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
     }
   ]
 }
