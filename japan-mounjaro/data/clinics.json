@@ -511,23 +511,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://fukuoka.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           },
           {
             "doseMg": "10",
@@ -561,9 +561,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://fukuoka.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price: 5 mg '1ヵ月' 19,600 yen (9,800 yen per box). Pen count per month not printed.",
+      "priceNote": "Official TA Clinic group price: 5 mg '1ヵ月' 24,000 yen (12,000 yen per box). Pen count per month not printed.",
       "walkIn": "unknown",
       "walkInSource": "https://fukuoka.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -855,9 +855,9 @@
     },
     {
       "id": "mirai-medical-fukuoka",
-      "name": "Mirai Medical Clinic",
-      "nameJa": "ミライメディカルクリニック（MiRAI MEDICAL CLINIC）",
-      "nameKo": "미라이 메디컬 클리닉",
+      "name": "Mirai Medical Clinic (Fukuoka, Hakata)",
+      "nameJa": "ミライメディカルクリニック（福岡・博多）",
+      "nameKo": "미라이 메디컬 클리닉 (후쿠오카 하카타)",
       "city": "Fukuoka",
       "area": "Hakata",
       "address": "福岡市博多区下川端町3-1 博多リバレイン1F, Fukuoka, 812-0027",
@@ -961,6 +961,137 @@
       "walkInQuote": "완전 예약제로 운영하고 있습니다",
       "walkInQuoteLang": "ko",
       "walkInQuoteEn": "We operate on a completely reservation-only basis."
+    },
+    {
+      "id": "tokyo-mirai-medical-online",
+      "name": "Mirai Medical Clinic (Tokyo, Korean online)",
+      "nameJa": "ミライメディカルクリニック（東京・韓国語オンライン診療）",
+      "nameKo": "미라이 메디컬 클리닉 (도쿄·한국어 온라인 진료)",
+      "city": "Tokyo",
+      "area": "Setagaya (Taishido)",
+      "address": "T-one Setagaya Bldg, 2-12-2 Taishido, Setagaya-ku, Tokyo 154-0004",
+      "addressJa": "〒154-0004 東京都世田谷区太子堂2丁目12-2 T-one世田谷ビル",
+      "website": "https://mirai-medical.clinic/ko/mounjaro/",
+      "hours": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": null,
+        "fri": null,
+        "sat": null,
+        "sun": null,
+        "notes": [
+          "Online consultations 24 hours a day, 365 days a year (Korean Mounjaro page)."
+        ],
+        "source": "https://mirai-medical.clinic/ko/mounjaro/"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-08",
+        "source": "https://mirai-medical.clinic/ko/mounjaro/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 10000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 18000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 24000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 30000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 27000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 51000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 69000
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 87000
+          }
+        ],
+        "tax": null,
+        "consult": 0
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "hotel",
+          "label": "Hotel delivery"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "yes",
+        "refrigerationGuidance": "yes",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "mounjaro": "https://mirai-medical.clinic/ko/mounjaro/",
+        "visitorsKorean": "https://mirai-medical.clinic/ko/mounjaro/",
+        "delivery": "https://mirai-medical.clinic/ko/mounjaro/",
+        "packages": "https://mirai-medical.clinic/ko/mounjaro-comparison/"
+      },
+      "importantInfoSource": "https://mirai-medical.clinic/ko/mounjaro/",
+      "lastChecked": "2026-12-08",
+      "onlineOnly": true,
+      "priceNote": "Korean-language online clinic for travelers in Japan. Medicine price per 4 pens (1 month): 2.5 mg ¥10,000, 5 mg ¥18,000, 7.5 mg ¥24,000, 10 mg ¥30,000. Cheaper per month on 3-month plans (per 4 pens: ¥9,000 / ¥17,000 / ¥23,000 / ¥29,000; 12 pens of 2.5 mg = ¥27,000) and 6-month plans (¥7,500 / ¥15,500 / ¥21,500 / ¥27,500). Step-up packages: 3-month starter (2.5 mg x 4 + 5 mg x 8) ¥40,000; 6-month (2.5 mg x 4 + 5 mg x 8 + 7.5 mg x 12) ¥105,000. No consultation fee, but a ¥3,000 booking deposit is paid when booking and is not refunded after the consult. Chilled delivery is free by default; some options cost extra. English medical/prescription certificate ¥5,000 if wanted. Pay by credit card in yen. Book via the official KakaoTalk channel.",
+      "notes": {
+        "source": "https://mirai-medical.clinic/ko/mounjaro/",
+        "checked": "2026-12-08",
+        "lang": "ko",
+        "quote": "진료·결제 완료 후 배송까지 약 3일이 걸립니다.",
+        "gloss": {
+          "en": "Online only: book and consult in Korean via KakaoTalk, with a video or voice call with a Japanese doctor. After the consult and payment, delivery takes about 3 days, so finish the consult and payment at least 3 days before the day you want the medicine (Hokkaido, Okinawa and remote islands can take longer). Chilled delivery goes to hotels in Japan only; if you stay in an Airbnb or other non-hotel lodging, pick up at a nearby Yamato Transport office. Travelers with no Japanese address can use it. Mounjaro is kept at 2-8 C; unopened pens can be kept at room temperature up to 30 C for up to 21 days. Not the same clinic as the Mirai Medical Clinic in Hakata, Fukuoka.",
+          "ko": "온라인 전용: 카카오톡으로 한국어 예약·진료를 하고, 일본 의사와 영상·음성 통화로 진료받습니다. 진료와 결제 후 배송까지 약 3일이 걸리므로, 약을 받고 싶은 날의 3일 전까지 진료와 결제를 마쳐야 합니다(홋카이도·오키나와·낙도는 더 걸릴 수 있음). 냉장 배송은 일본 내 호텔로만 가능하며, 에어비앤비 등 호텔이 아닌 숙소에 묵으면 가까운 야마토 운수 영업소에서 받습니다. 일본 주소가 없는 여행객도 이용할 수 있습니다. 마운자로는 2~8℃ 냉장 보관이 원칙이며, 미개봉 펜은 30℃ 이하 실온에서 최대 21일까지 보관할 수 있습니다. 후쿠오카 하카타의 미라이 메디컬 클리닉과는 다른 클리닉입니다.",
+          "es": "Solo en línea: la reserva y la consulta se hacen en coreano por KakaoTalk, con una videollamada o llamada de voz con un médico japonés. Tras la consulta y el pago, la entrega tarda unos 3 días, así que termine ambas al menos 3 días antes del día en que quiera recibir el medicamento (Hokkaido, Okinawa e islas remotas pueden tardar más). La entrega refrigerada solo se hace a hoteles en Japón; si se aloja en un Airbnb u otro alojamiento que no sea hotel, recoja el paquete en una oficina cercana de Yamato Transport. Los viajeros sin dirección en Japón pueden usarlo. Mounjaro se conserva a 2-8 °C; las plumas sin abrir pueden conservarse a temperatura ambiente de hasta 30 °C durante un máximo de 21 días. No es la misma clínica que Mirai Medical Clinic de Hakata, Fukuoka.",
+          "de": "Nur online: Buchung und Beratung erfolgen auf Koreanisch über KakaoTalk, per Video- oder Sprachanruf mit einer japanischen Ärztin oder einem japanischen Arzt. Nach Beratung und Zahlung dauert die Lieferung etwa 3 Tage; schließen Sie beides daher mindestens 3 Tage vor dem gewünschten Empfangstag ab (Hokkaido, Okinawa und abgelegene Inseln können länger brauchen). Die gekühlte Lieferung erfolgt nur an Hotels in Japan; wenn Sie in einem Airbnb oder einer anderen Unterkunft ohne Hotel wohnen, holen Sie das Paket in einer nahegelegenen Yamato-Transport-Niederlassung ab. Reisende ohne Adresse in Japan können den Service nutzen. Mounjaro wird bei 2-8 °C gelagert; ungeöffnete Pens können bis zu 21 Tage bei Raumtemperatur bis 30 °C gelagert werden. Dies ist nicht dieselbe Klinik wie die Mirai Medical Clinic in Hakata, Fukuoka."
+        }
+      },
+      "walkIn": "online-only",
+      "walkInSource": "https://mirai-medical.clinic/ko/mounjaro/",
+      "walkInChecked": "2026-12-08",
+      "walkInQuote": "미라이 메디컬 클리닉은 일본 전국을 대상으로 24시간 운영하는 온라인 진료 전문 클리닉입니다.",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "Mirai Medical Clinic is an online-only clinic operating 24 hours a day for all of Japan."
     },
     {
       "id": "modena-tenjin",
@@ -6491,68 +6622,68 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://ubclinic-online.netlify.app/assets/pdf/price_list_ja.pdf",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 9000
+            "jpy": 10000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 16000
+            "jpy": 20000
           },
           {
             "doseMg": "7.5",
-            "pens": 4,
-            "jpy": 23000
-          },
-          {
-            "doseMg": "10",
             "pens": 4,
             "jpy": 30000
           },
           {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 40000
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 37000
+            "jpy": 50000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 44000
+            "jpy": 60000
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 27000
+            "jpy": 30000
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 48000
+            "jpy": 60000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 69000
+            "jpy": 90000
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 90000
+            "jpy": 120000
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 111000
+            "jpy": 150000
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 132000
+            "jpy": 180000
           }
         ],
         "tax": true,
@@ -6599,7 +6730,7 @@
         "mounjaroAndVisitors": "https://ubclinic-online.netlify.app/"
       },
       "importantInfoSource": "https://ubclinic-online.netlify.app/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": true,
       "priceNote": "Medicine paid by card (Visa/Mastercard only). For bookings from Dec 1, 12:00, an admin fee is added: ¥5,500 if you live outside Japan (¥3,300 if you live in Japan). Cool delivery from ¥1,215, paid on delivery. No consultation fee. Book your consult at least 7 days before the day you want to receive the medicine. Closed Dec 30–Jan 3.",
       "notes": {
@@ -15784,7 +15915,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-04",
+        "checked": "2026-12-08",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -15805,17 +15936,17 @@
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 34800
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 42600
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 51600
           },
           {
             "doseMg": "2.5",
@@ -15890,7 +16021,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -16017,7 +16148,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-04",
+        "checked": "2026-12-08",
         "source": "https://tokyosilkclinic.com/menu/909/",
         "lines": [
           {
@@ -16038,17 +16169,17 @@
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 44800
+            "jpy": 34800
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 57500
+            "jpy": 42600
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 73000
+            "jpy": 51600
           },
           {
             "doseMg": "2.5",
@@ -16124,7 +16255,7 @@
         "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -18251,23 +18382,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://ginza.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18296,9 +18427,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://ginza.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
       "walkInSource": "https://ginza.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -18376,23 +18507,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://shinjuku.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18421,9 +18552,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://shinjuku.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
       "walkInSource": "https://shinjuku.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -18470,23 +18601,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://yokohama.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18515,9 +18646,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://yokohama.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
       "walkInSource": "https://yokohama.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -18594,23 +18725,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://osaka.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18639,9 +18770,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://osaka.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
       "walkInSource": "https://osaka.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -18688,23 +18819,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://sapporo.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18733,17 +18864,17 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://sapporo.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "notes": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-08",
         "lang": "en",
         "gloss": {
-          "en": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
-          "ko": "사용자가 마운자로가 품절이라고 제보했습니다(2026년 12월). 방문 전에 LINE으로 확인해 주세요. TA 클리닉 그룹 공식 가격(전 지점 공통): 5 mg '1ヵ月' 19,600엔, 1박스당 9,800엔으로 표기. 2.5 mg 9,800엔, 7.5 mg 29,400엔(1개월). 10 mg은 후쿠오카 지점만 취급합니다. 1개월당 펜 수는 표기되어 있지 않습니다(마운자로 1박스는 펜 2개).",
-          "es": "Un usuario informó que Mounjaro estaba agotado (dic. de 2026). Consulte por LINE antes de visitar. Precio oficial del grupo TA Clinic (todas las sedes): 5 mg '1ヵ月' 19.600 yenes, indicado como 9.800 yenes por caja; 2,5 mg 9.800 y 7,5 mg 29.400 al mes. 10 mg solo en Fukuoka. No se indica cuántas plumas incluye cada mes (las cajas de Mounjaro contienen 2 plumas).",
-          "de": "Ein Nutzer berichtete, dass Mounjaro nicht vorrätig war (Dez. 2026). Bitte vor dem Besuch per LINE nachfragen. Offizieller Preis der TA-Clinic-Gruppe (alle Standorte): 5 mg '1ヵ月' 19.600 Yen, angegeben als 9.800 Yen pro Packung; 2,5 mg 9.800 und 7,5 mg 29.400 pro Monat. 10 mg nur in Fukuoka. Die Anzahl der Pens pro Monat ist nicht angegeben (eine Mounjaro-Packung enthält 2 Pens)."
+          "en": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+          "ko": "사용자가 마운자로가 품절이라고 제보했습니다(2026년 12월). 방문 전에 LINE으로 확인해 주세요. TA 클리닉 그룹 공식 가격(전 지점 공통): 5 mg '1ヵ月' 24,000엔, 1박스당 12,000엔으로 표기. 2.5 mg 14,000엔, 7.5 mg 35,000엔(1개월). 10 mg은 후쿠오카 지점만 취급합니다. 1개월당 펜 수는 표기되어 있지 않습니다(마운자로 1박스는 펜 2개).",
+          "es": "Un usuario informó que Mounjaro estaba agotado (dic. de 2026). Consulte por LINE antes de visitar. Precio oficial del grupo TA Clinic (todas las sedes): 5 mg '1ヵ月' 24.000 yenes, indicado como 12.000 yenes por caja; 2,5 mg 14.000 y 7,5 mg 35.000 al mes. 10 mg solo en Fukuoka. No se indica cuántas plumas incluye cada mes (las cajas de Mounjaro contienen 2 plumas).",
+          "de": "Ein Nutzer berichtete, dass Mounjaro nicht vorrätig war (Dez. 2026). Bitte vor dem Besuch per LINE nachfragen. Offizieller Preis der TA-Clinic-Gruppe (alle Standorte): 5 mg '1ヵ月' 24.000 Yen, angegeben als 12.000 Yen pro Packung; 2,5 mg 14.000 und 7,5 mg 35.000 pro Monat. 10 mg nur in Fukuoka. Die Anzahl der Pens pro Monat ist nicht angegeben (eine Mounjaro-Packung enthält 2 Pens)."
         }
       },
       "walkIn": "unknown",
@@ -18792,23 +18923,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://sendai.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -18837,9 +18968,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://sendai.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
+      "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
       "walkInSource": "https://sendai.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -19319,23 +19450,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://kawagoe.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -19364,9 +19495,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://kawagoe.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (Kawagoe TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
+      "priceNote": "Official TA Clinic group price (Kawagoe TA Clinic listed): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
       "walkIn": "unknown",
       "walkInSource": "https://kawagoe.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -19416,23 +19547,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-08",
         "source": "https://takasaki.taclinic.jp/price/surgery_other/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 9800
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 19600
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 29400
+            "jpy": 35000
           }
         ],
         "tax": null,
@@ -19461,9 +19592,9 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://takasaki.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "Official TA Clinic group price (Takasaki TA Clinic listed): 5 mg '1ヵ月' 19,600 yen, shown as 9,800 yen per box; 2.5 mg 9,800 and 7.5 mg 29,400 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
+      "priceNote": "Official TA Clinic group price (Takasaki TA Clinic listed): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
       "walkIn": "unknown",
       "walkInSource": "https://takasaki.taclinic.jp/price/surgery_other/",
       "walkInChecked": "2026-12-02"
@@ -21312,7 +21443,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21328,7 +21459,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21383,7 +21514,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21420,7 +21551,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21436,7 +21567,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21491,7 +21622,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21528,7 +21659,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21544,7 +21675,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21599,7 +21730,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21636,7 +21767,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21652,7 +21783,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21707,7 +21838,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21744,7 +21875,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21760,7 +21891,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21815,7 +21946,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21852,7 +21983,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21868,7 +21999,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -21923,7 +22054,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -21960,7 +22091,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -21976,7 +22107,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22032,7 +22163,7 @@
         "map": "https://maps.app.goo.gl/n5xjUrFkMZUjnmNx8"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22069,7 +22200,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22085,7 +22216,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22140,7 +22271,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22177,7 +22308,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22193,7 +22324,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22248,7 +22379,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22285,7 +22416,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22301,7 +22432,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22356,7 +22487,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22393,7 +22524,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22409,7 +22540,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22464,7 +22595,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22501,7 +22632,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22517,7 +22648,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22572,7 +22703,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22609,7 +22740,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22625,7 +22756,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22680,7 +22811,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22717,7 +22848,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22733,7 +22864,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22788,7 +22919,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22825,7 +22956,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22841,7 +22972,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -22896,7 +23027,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22933,7 +23064,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -22949,7 +23080,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23004,7 +23135,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23041,7 +23172,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23057,7 +23188,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23112,7 +23243,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23149,7 +23280,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23165,7 +23296,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23220,7 +23351,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23257,7 +23388,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23273,7 +23404,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23328,7 +23459,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23365,7 +23496,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23381,7 +23512,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23436,7 +23567,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23473,7 +23604,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23489,7 +23620,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23544,7 +23675,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23581,7 +23712,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23597,7 +23728,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23652,7 +23783,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23689,7 +23820,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23705,7 +23836,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23760,7 +23891,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23797,7 +23928,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23813,7 +23944,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23868,7 +23999,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23905,7 +24036,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -23921,7 +24052,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -23976,7 +24107,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24013,7 +24144,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -24029,7 +24160,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -24084,7 +24215,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24121,7 +24252,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -24137,7 +24268,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -24192,7 +24323,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24229,7 +24360,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -24245,7 +24376,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -24300,7 +24431,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24337,7 +24468,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -24353,7 +24484,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -24408,7 +24539,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24483,7 +24614,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-08",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
@@ -24499,7 +24630,7 @@
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 41000
+            "jpy": 33800
           },
           {
             "doseMg": "10",
@@ -24555,7 +24686,7 @@
         "accessJa": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
       "phone": "050-2030-6782",
       "walkIn": "reservation-required",

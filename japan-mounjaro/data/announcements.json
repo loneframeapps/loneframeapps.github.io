@@ -299,6 +299,106 @@
           "body": "Modena Clinic Tenjin nimmt seit dem 4. Dezember 2026 keine neuen Mounjaro-Buchungen und keine Reservierungen zur Abholung mehr an, auch nicht für frühere Patienten. Bereits bestätigte Buchungen bleiben gültig. Der Vorrat wird wieder aufgefüllt; aktuelle Hinweise finden Sie auf der Website der Klinik."
         }
       }
+    },
+    {
+      "id": "2026-12-08-ta-clinic-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:05:00+09:00",
+      "type": "price",
+      "clinicId": "ta-sapporo",
+      "text": {
+        "en": {
+          "title": "TA Clinic raises Mounjaro prices at all branches: 1-month 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥35,000",
+          "body": "TA Clinic has raised its Mounjaro prices at all branches. For one month, 2.5 mg is ¥14,000, 5 mg ¥24,000 and 7.5 mg ¥35,000."
+        },
+        "ko": {
+          "title": "TA 클리닉, 전 지점 마운자로 가격 인상: 1개월 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 35,000엔",
+          "body": "TA 클리닉이 전 지점에서 마운자로 가격을 인상했습니다. 1개월 기준 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 35,000엔입니다."
+        },
+        "es": {
+          "title": "TA Clinic sube los precios de Mounjaro en todas sus sedes: 1 mes 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥35.000",
+          "body": "TA Clinic ha subido sus precios de Mounjaro en todas sus sedes. Por un mes, 2,5 mg cuesta ¥14.000, 5 mg ¥24.000 y 7,5 mg ¥35.000."
+        },
+        "de": {
+          "title": "TA Clinic erhöht die Mounjaro-Preise an allen Standorten: 1 Monat 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥35.000",
+          "body": "TA Clinic hat die Mounjaro-Preise an allen Standorten erhöht. Für einen Monat kostet 2,5 mg ¥14.000, 5 mg ¥24.000 und 7,5 mg ¥35.000."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08-ub-clinic-online-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:06:00+09:00",
+      "type": "price",
+      "clinicId": "ub-clinic-online",
+      "text": {
+        "en": {
+          "title": "UB Clinic Online raises Mounjaro prices for payments from Dec 7: 1-month ¥10,000 (2.5 mg) to ¥60,000 (15 mg)",
+          "body": "UB Clinic Online has raised its Mounjaro prices for payments from Dec 7. For one month (4 pens): 2.5 mg ¥10,000, 5 mg ¥20,000, 7.5 mg ¥30,000, 10 mg ¥40,000, 12.5 mg ¥50,000 and 15 mg ¥60,000."
+        },
+        "ko": {
+          "title": "UB 클리닉 온라인, 12월 7일 결제분부터 마운자로 가격 인상: 1개월 10,000엔(2.5mg)~60,000엔(15mg)",
+          "body": "UB 클리닉 온라인은 12월 7일 결제분부터 마운자로 가격을 인상합니다. 1개월(4펜) 기준 2.5mg 10,000엔, 5mg 20,000엔, 7.5mg 30,000엔, 10mg 40,000엔, 12.5mg 50,000엔, 15mg 60,000엔입니다."
+        },
+        "es": {
+          "title": "UB Clinic Online sube los precios de Mounjaro para pagos desde el 7 de dic.: 1 mes de ¥10.000 (2,5 mg) a ¥60.000 (15 mg)",
+          "body": "UB Clinic Online ha subido sus precios de Mounjaro para los pagos a partir del 7 de diciembre. Por un mes (4 plumas): 2,5 mg ¥10.000, 5 mg ¥20.000, 7,5 mg ¥30.000, 10 mg ¥40.000, 12,5 mg ¥50.000 y 15 mg ¥60.000."
+        },
+        "de": {
+          "title": "UB Clinic Online erhöht die Mounjaro-Preise für Zahlungen ab 7. Dez.: 1 Monat ¥10.000 (2,5 mg) bis ¥60.000 (15 mg)",
+          "body": "UB Clinic Online hat die Mounjaro-Preise für Zahlungen ab dem 7. Dezember erhöht. Für einen Monat (4 Pens): 2,5 mg ¥10.000, 5 mg ¥20.000, 7,5 mg ¥30.000, 10 mg ¥40.000, 12,5 mg ¥50.000 und 15 mg ¥60.000."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08-tokyo-silk-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:07:00+09:00",
+      "type": "price",
+      "clinicId": "tokyo-silk-shinjuku",
+      "text": {
+        "en": {
+          "title": "Tokyo Silk Clinic (Shinjuku, Kanda) lowers higher-dose prices from Dec 7: 10 mg ¥34,800, 12.5 mg ¥42,600, 15 mg ¥51,600",
+          "body": "Tokyo Silk Clinic (Shinjuku and Kanda) has lowered its prices for higher Mounjaro doses from Dec 7. For one month (4 pens), 10 mg is ¥34,800, 12.5 mg ¥42,600 and 15 mg ¥51,600. The limit of one month per person still applies."
+        },
+        "ko": {
+          "title": "도쿄 실크 클리닉(신주쿠·간다), 12월 7일부터 고용량 가격 인하: 1개월 10mg 34,800엔, 12.5mg 42,600엔, 15mg 51,600엔",
+          "body": "도쿄 실크 클리닉(신주쿠·간다)은 12월 7일부터 마운자로 고용량 가격을 인하합니다. 1개월(4펜) 기준 10mg 34,800엔, 12.5mg 42,600엔, 15mg 51,600엔입니다. 1인 1개월분 제한은 그대로 적용됩니다."
+        },
+        "es": {
+          "title": "Tokyo Silk Clinic (Shinjuku, Kanda) baja dosis altas desde el 7 de dic.: 10 mg ¥34.800, 12,5 mg ¥42.600, 15 mg ¥51.600",
+          "body": "Tokyo Silk Clinic (Shinjuku y Kanda) ha bajado sus precios de las dosis altas de Mounjaro desde el 7 de diciembre. Por un mes (4 plumas), 10 mg cuesta ¥34.800, 12,5 mg ¥42.600 y 15 mg ¥51.600. El límite de un mes por persona sigue vigente."
+        },
+        "de": {
+          "title": "Tokyo Silk Clinic (Shinjuku, Kanda) senkt höhere Dosen ab 7. Dez.: 10 mg ¥34.800, 12,5 mg ¥42.600, 15 mg ¥51.600",
+          "body": "Tokyo Silk Clinic (Shinjuku und Kanda) hat die Preise für höhere Mounjaro-Dosen ab dem 7. Dezember gesenkt. Für einen Monat (4 Pens) kostet 10 mg ¥34.800, 12,5 mg ¥42.600 und 15 mg ¥51.600. Die Begrenzung auf einen Monat pro Person gilt weiterhin."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08-slim-clinic-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:08:00+09:00",
+      "type": "price",
+      "clinicId": "slim-clinic-nagasaki",
+      "text": {
+        "en": {
+          "title": "Slim Clinic lowers 7.5 mg Mounjaro 1-month price to ¥33,800 at all branches, for visits from Dec 7",
+          "body": "Slim Clinic has lowered the price of one month (4 pens) of Mounjaro 7.5 mg to ¥33,800 at all branches, for visits from Dec 7. Already booked visits are charged by the visit date."
+        },
+        "ko": {
+          "title": "슬림클리닉, 전 지점 마운자로 7.5mg 1개월 가격 33,800엔으로 인하(12월 7일 방문분부터)",
+          "body": "슬림클리닉은 12월 7일 방문분부터 전 지점에서 마운자로 7.5mg 1개월(4펜) 가격을 33,800엔으로 인하합니다. 이미 예약하신 분도 방문일 기준으로 적용됩니다."
+        },
+        "es": {
+          "title": "Slim Clinic baja el precio de 1 mes de Mounjaro 7,5 mg a ¥33.800 en todas sus sedes, para visitas desde el 7 de dic.",
+          "body": "Slim Clinic ha bajado el precio de un mes (4 plumas) de Mounjaro 7,5 mg a ¥33.800 en todas sus sedes, para las visitas a partir del 7 de diciembre. Las visitas ya reservadas se cobran según la fecha de la visita."
+        },
+        "de": {
+          "title": "Slim Clinic senkt den Preis für 1 Monat Mounjaro 7,5 mg an allen Standorten auf ¥33.800, für Besuche ab 7. Dez.",
+          "body": "Slim Clinic hat den Preis für einen Monat (4 Pens) Mounjaro 7,5 mg an allen Standorten auf ¥33.800 gesenkt, für Besuche ab dem 7. Dezember. Bereits gebuchte Besuche werden nach dem Besuchsdatum berechnet."
+        }
+      }
     }
   ]
 }
