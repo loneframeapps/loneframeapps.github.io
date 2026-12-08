@@ -6687,7 +6687,7 @@
           }
         ],
         "tax": true,
-        "consult": 0
+        "consult": 5500
       },
       "reservationOnly": true,
       "visitModes": [
@@ -6732,7 +6732,7 @@
       "importantInfoSource": "https://ubclinic-online.netlify.app/",
       "lastChecked": "2026-12-08",
       "onlineOnly": true,
-      "priceNote": "Medicine paid by card (Visa/Mastercard only). For bookings from Dec 1, 12:00, an admin fee is added: ¥5,500 if you live outside Japan (¥3,300 if you live in Japan). Cool delivery from ¥1,215, paid on delivery. No consultation fee. Book your consult at least 7 days before the day you want to receive the medicine. Closed Dec 30–Jan 3.",
+      "priceNote": "Medicine and the consultation fee are paid by card (Visa/Mastercard only). From payments on 7 Dec 2026, a consultation fee is charged: ¥5,500 if you live outside Japan, ¥3,300 if you live in Japan. Cool delivery ¥1,215, paid on delivery. Book at least 7 days before the day you want to receive the medicine. Closed Dec 30–Jan 3.",
       "notes": {
         "checked": "2026-12-05",
         "lang": "en",
@@ -15197,62 +15197,122 @@
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 3400
+            "jpy": 3500
           },
           {
-            "doseMg": "5",
-            "pens": 1,
-            "jpy": 5800
-          },
-          {
-            "doseMg": "7.5",
-            "pens": 1,
-            "jpy": 7300
-          },
-          {
-            "doseMg": "10",
-            "pens": 1,
-            "jpy": 8800
-          },
-          {
-            "doseMg": "12.5",
-            "pens": 1,
-            "jpy": 12000
-          },
-          {
-            "doseMg": "15",
-            "pens": 1,
+            "doseMg": "2.5",
+            "pens": 4,
             "jpy": 14000
           },
           {
             "doseMg": "2.5",
+            "pens": 8,
+            "jpy": 26400
+          },
+          {
+            "doseMg": "2.5",
             "pens": 12,
-            "jpy": 30000
+            "jpy": 34800
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 6000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 24000
+          },
+          {
+            "doseMg": "5",
+            "pens": 8,
+            "jpy": 47200
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 54000
+            "jpy": 64800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 8000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 32000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 8,
+            "jpy": 62400
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 72000
+            "jpy": 86400
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 10000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 40000
+          },
+          {
+            "doseMg": "10",
+            "pens": 8,
+            "jpy": 78400
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 96000
+            "jpy": 115200
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 12500
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 50000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 8,
+            "jpy": 98400
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 120000
+            "jpy": 144000
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 15000
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 60000
+          },
+          {
+            "doseMg": "15",
+            "pens": 8,
+            "jpy": 118400
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 144000
+            "jpy": 172800
           }
         ],
         "tax": true,
@@ -15285,7 +15345,7 @@
       "walkIn": "unknown",
       "walkInSource": "https://naika.clinic/medical/mounjaro.html",
       "walkInChecked": "2026-12-02",
-      "priceNote": "The 12-pen (3-month) set prices are for continuing prescriptions, when the doctor agrees. Price change announced: the 7.5 mg 12-pen set rises from ¥72,000 to ¥75,000 (tax included) for purchases from 5 Jan 2027 (clinic blog, checked 2 Dec 2026). The price shown is today's. Please confirm with the clinic."
+      "priceNote": "New prices for bookings made from 4 Dec 2026, 11:00 Japan time (earlier bookings keep the old prices). Mounjaro is sold from 2 pens; the 1-pen price is for comparison. 8- and 12-pen sets need a continuing prescription the doctor agrees to, and are cash in Japanese yen only (no cards, IC cards or foreign currency). Consultation is free."
     },
     {
       "id": "shinagawa-front",
@@ -15966,17 +16026,17 @@
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 129600
+            "jpy": 103800
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 166200
+            "jpy": 127200
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 210600
+            "jpy": 154200
           }
         ],
         "tax": true,
@@ -16199,17 +16259,17 @@
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 129600
+            "jpy": 103800
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 166200
+            "jpy": 127200
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 210600
+            "jpy": 154200
           }
         ],
         "tax": true,
@@ -17018,32 +17078,32 @@
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 8000
+            "jpy": 10000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 16000
+            "jpy": 20000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 24000
+            "jpy": 30000
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 22800
+            "jpy": 30000
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 45600
+            "jpy": 60000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 68400
+            "jpy": 90000
           }
         ],
         "tax": true,
@@ -17205,32 +17265,32 @@
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 8000
+            "jpy": 10000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 16000
+            "jpy": 20000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 24000
+            "jpy": 30000
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 22800
+            "jpy": 30000
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 45600
+            "jpy": 60000
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 68400
+            "jpy": 90000
           }
         ],
         "tax": true,
@@ -20300,12 +20360,32 @@
             "doseMg": "2.5",
             "pens": 12,
             "jpy": 32100
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 86900
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 109400
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 128500
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 150400
           }
         ],
         "tax": true,
         "consult": 0
       },
-      "priceNote": "Online orders add shipping (flat ¥2,500; Kyushu and Okinawa +¥800); none for in-clinic pickup. Consultation ¥0 if your medicine and dose are already decided, ¥5,500 if you want advice on medicine, dose or plan (clinic page, checked 2 Dec 2026).",
+      "priceNote": "Online orders add shipping: ¥2,500 (¥3,300 to Kansai, Chugoku, Shikoku, Kyushu and Okinawa); ¥3,500 / ¥5,000 when the order is 13 pens or more. No shipping for in-clinic pickup. If you only want 4 pens of Mounjaro, visit the clinic in person. Consultation ¥0 if your medicine and dose are already decided, ¥5,500 if you want advice.",
       "reservationOnly": false,
       "visitModes": [
         "in-person",
@@ -25109,7 +25189,7 @@
         "listed": true,
         "currency": "JPY",
         "checked": "2026-12-05",
-        "source": "https://lipolab.tokyo/news/0723/",
+        "source": "https://lipolab.tokyo/news/120702-2/",
         "lines": [
           {
             "doseMg": "2.5",

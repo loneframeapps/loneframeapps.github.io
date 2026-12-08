@@ -399,6 +399,81 @@
           "body": "Slim Clinic hat den Preis für einen Monat (4 Pens) Mounjaro 7,5 mg an allen Standorten auf ¥33.800 gesenkt, für Besuche ab dem 7. Dezember. Bereits gebuchte Besuche werden nach dem Besuchsdatum berechnet."
         }
       }
+    },
+    {
+      "id": "2026-12-08-light-mental-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:48:00+09:00",
+      "type": "price",
+      "clinicId": "lightmental-shibuya",
+      "text": {
+        "en": {
+          "title": "Light Mental Clinic (Shibuya, Takadanobaba) raises Mounjaro prices: 1-month ¥10,000 (2.5 mg) to ¥30,000 (7.5 mg)",
+          "body": "Light Mental Clinic (Shibuya and Takadanobaba) has raised its Mounjaro prices. For one month (4 pens), 2.5 mg is ¥10,000, 5 mg ¥20,000 and 7.5 mg ¥30,000. For three months (12 pens), 2.5 mg is ¥30,000, 5 mg ¥60,000 and 7.5 mg ¥90,000. Prices are for the medicine only; the consultation fee of ¥1,100 is extra, and online prescriptions also add ¥1,100 shipping."
+        },
+        "ko": {
+          "title": "라이트 멘탈 클리닉(시부야·다카다노바바), 마운자로 가격 인상: 1개월 10,000엔(2.5mg)~30,000엔(7.5mg)",
+          "body": "라이트 멘탈 클리닉(시부야·다카다노바바)은 마운자로 가격을 인상합니다. 1개월(4펜) 기준 2.5mg 10,000엔, 5mg 20,000엔, 7.5mg 30,000엔입니다. 3개월(12펜) 기준 2.5mg 30,000엔, 5mg 60,000엔, 7.5mg 90,000엔입니다. 약값 기준이며, 진찰료 1,100엔이 별도로 들고 온라인 진료는 배송비 1,100엔이 추가됩니다."
+        },
+        "es": {
+          "title": "Light Mental Clinic (Shibuya, Takadanobaba) sube los precios de Mounjaro: 1 mes de ¥10.000 (2,5 mg) a ¥30.000 (7,5 mg)",
+          "body": "Light Mental Clinic (Shibuya y Takadanobaba) ha subido sus precios de Mounjaro. Por un mes (4 plumas), 2,5 mg cuesta ¥10.000, 5 mg ¥20.000 y 7,5 mg ¥30.000. Por tres meses (12 plumas), 2,5 mg cuesta ¥30.000, 5 mg ¥60.000 y 7,5 mg ¥90.000. Los precios son solo del medicamento; la consulta (¥1.100) es adicional, y las recetas en línea suman ¥1.100 de envío."
+        },
+        "de": {
+          "title": "Light Mental Clinic (Shibuya, Takadanobaba) erhöht die Mounjaro-Preise: 1 Monat ¥10.000 (2,5 mg) bis ¥30.000 (7,5 mg)",
+          "body": "Light Mental Clinic (Shibuya und Takadanobaba) hat die Mounjaro-Preise erhöht. Für einen Monat (4 Pens) kostet 2,5 mg ¥10.000, 5 mg ¥20.000 und 7,5 mg ¥30.000. Für drei Monate (12 Pens) kostet 2,5 mg ¥30.000, 5 mg ¥60.000 und 7,5 mg ¥90.000. Die Preise gelten nur für das Medikament; die Beratungsgebühr von ¥1.100 kommt hinzu, bei Online-Rezepten zusätzlich ¥1.100 Versand."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08-shimada-shinjuku-price",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:48:00+09:00",
+      "type": "price",
+      "clinicId": "shimada-shinjuku",
+      "text": {
+        "en": {
+          "title": "Shinjuku Shimada Internal Medicine Clinic: new Mounjaro prices for bookings from Dec 4; 8- and 12-pen sets cash only",
+          "body": "Shinjuku Shimada Internal Medicine Clinic has new Mounjaro prices for bookings made from Dec 4, 11:00 Japan time (earlier bookings keep the old prices). For one month (4 pens): 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥32,000, 10 mg ¥40,000, 12.5 mg ¥50,000 and 15 mg ¥60,000. For three months (12 pens): 2.5 mg ¥34,800, 5 mg ¥64,800, 7.5 mg ¥86,400, 10 mg ¥115,200, 12.5 mg ¥144,000 and 15 mg ¥172,800. The 8-pen and 12-pen sets can only be paid in cash in Japanese yen (no cards, IC cards or foreign currency)."
+        },
+        "ko": {
+          "title": "신주쿠 시마다 내과 클리닉, 12월 4일 11시 이후 예약분부터 마운자로 새 가격: 8펜·12펜 세트는 엔화 현금만 가능",
+          "body": "신주쿠 시마다 내과 클리닉은 일본 시간 12월 4일 오전 11시 이후 예약분부터 마운자로 새 가격을 적용합니다(그 전에 예약한 분은 기존 가격). 1개월(4펜) 기준 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 32,000엔, 10mg 40,000엔, 12.5mg 50,000엔, 15mg 60,000엔입니다. 3개월(12펜) 기준 2.5mg 34,800엔, 5mg 64,800엔, 7.5mg 86,400엔, 10mg 115,200엔, 12.5mg 144,000엔, 15mg 172,800엔입니다. 8펜·12펜 세트는 일본 엔화 현금으로만 결제할 수 있습니다(카드, 교통카드, 외화 불가)."
+        },
+        "es": {
+          "title": "Clínica Shimada (Shinjuku): nuevos precios de Mounjaro desde el 4 de dic.; packs de 8 y 12 plumas solo en efectivo",
+          "body": "Shinjuku Shimada Internal Medicine Clinic aplica nuevos precios de Mounjaro a las reservas hechas desde el 4 de diciembre a las 11:00, hora de Japón (las reservas anteriores mantienen los precios antiguos). Por un mes (4 plumas): 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥32.000, 10 mg ¥40.000, 12,5 mg ¥50.000 y 15 mg ¥60.000. Por tres meses (12 plumas): 2,5 mg ¥34.800, 5 mg ¥64.800, 7,5 mg ¥86.400, 10 mg ¥115.200, 12,5 mg ¥144.000 y 15 mg ¥172.800. Los packs de 8 y 12 plumas solo se pueden pagar en efectivo en yenes japoneses (sin tarjetas, tarjetas IC ni moneda extranjera)."
+        },
+        "de": {
+          "title": "Shinjuku Shimada Internal Medicine Clinic: neue Mounjaro-Preise für Buchungen ab 4. Dez.; 8- und 12-Pen-Sets nur bar",
+          "body": "Shinjuku Shimada Internal Medicine Clinic hat neue Mounjaro-Preise für Buchungen ab dem 4. Dezember, 11:00 Uhr japanischer Zeit (frühere Buchungen behalten die alten Preise). Für einen Monat (4 Pens): 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥32.000, 10 mg ¥40.000, 12,5 mg ¥50.000 und 15 mg ¥60.000. Für drei Monate (12 Pens): 2,5 mg ¥34.800, 5 mg ¥64.800, 7,5 mg ¥86.400, 10 mg ¥115.200, 12,5 mg ¥144.000 und 15 mg ¥172.800. Die 8- und 12-Pen-Sets können nur bar in japanischen Yen bezahlt werden (keine Karten, IC-Karten oder Fremdwährungen)."
+        }
+      }
+    },
+    {
+      "id": "2026-12-08-ub-clinic-online-consult-fee",
+      "date": "2026-12-08",
+      "at": "2026-12-08T10:48:00+09:00",
+      "type": "price",
+      "clinicId": "ub-clinic-online",
+      "text": {
+        "en": {
+          "title": "UB Clinic Online: consultation fee for payments from Dec 7, ¥5,500 outside Japan / ¥3,300 in Japan",
+          "body": "UB Clinic Online charges a consultation fee for payments made from Dec 7. It is ¥5,500 if you live outside Japan and ¥3,300 if you live in Japan. People who paid by Dec 6 are not charged."
+        },
+        "ko": {
+          "title": "UB 클리닉 온라인, 12월 7일 결제분부터 진찰료 부과: 해외 거주자 5,500엔, 일본 거주자 3,300엔",
+          "body": "UB 클리닉 온라인은 12월 7일 이후 결제분부터 진찰료를 받습니다. 해외 거주자는 5,500엔, 일본 거주자는 3,300엔입니다. 12월 6일까지 결제한 분은 진찰료가 없습니다."
+        },
+        "es": {
+          "title": "UB Clinic Online: tarifa de consulta para pagos desde el 7 de dic., ¥5.500 fuera de Japón / ¥3.300 en Japón",
+          "body": "UB Clinic Online cobra una tarifa de consulta por los pagos realizados a partir del 7 de diciembre. Es de ¥5.500 si vives fuera de Japón y de ¥3.300 si vives en Japón. Quienes pagaron hasta el 6 de diciembre no la pagan."
+        },
+        "de": {
+          "title": "UB Clinic Online: Beratungsgebühr für Zahlungen ab 7. Dez., ¥5.500 außerhalb Japans / ¥3.300 in Japan",
+          "body": "UB Clinic Online berechnet für Zahlungen ab dem 7. Dezember eine Beratungsgebühr. Sie beträgt ¥5.500 für Personen, die außerhalb Japans leben, und ¥3.300 für Personen, die in Japan leben. Wer bis zum 6. Dezember bezahlt hat, zahlt keine Gebühr."
+        }
+      }
     }
   ]
 }
