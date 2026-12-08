@@ -474,6 +474,31 @@
           "body": "UB Clinic Online berechnet für Zahlungen ab dem 7. Dezember eine Beratungsgebühr. Sie beträgt ¥5.500 für Personen, die außerhalb Japans leben, und ¥3.300 für Personen, die in Japan leben. Wer bis zum 6. Dezember bezahlt hat, zahlt keine Gebühr."
         }
       }
+    },
+    {
+      "id": "2026-12-08-tokyo-pique-shibuya-stock",
+      "date": "2026-12-08",
+      "at": "2026-12-08T11:32:00+09:00",
+      "type": "stock",
+      "clinicId": "tokyo-pique-shibuya",
+      "text": {
+        "en": {
+          "title": "PIQUÉ CLINIC (Shibuya): no 2.5 mg or 5 mg Mounjaro Dec 8–10, new prices from Dec 11",
+          "body": "PIQUÉ CLINIC in Shibuya can't hand out 2.5 mg or 5 mg Mounjaro on Dec 8–10. From visits on Dec 11, 1 month (4 pens) costs ¥9,800 for 2.5 mg and ¥19,800 for 5 mg. Prices for 7.5 mg and up stay the same. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500). Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "피케 클리닉(시부야), 12월 8~10일 마운자로 2.5mg·5mg 수령 불가, 12월 11일부터 가격 변경",
+          "body": "시부야의 피케 클리닉은 12월 8~10일에 마운자로 2.5mg과 5mg을 수령할 수 없습니다. 12월 11일 내원분부터 1개월분(4개) 가격은 2.5mg 9,800엔, 5mg 19,800엔입니다. 7.5mg 이상은 가격 변동이 없습니다. 마운자로를 일본 밖으로 가지고 나가는 경우 영문 처방 증명서(5,500엔)가 필요합니다. 재고는 다시 채워질 예정이니 클리닉 웹사이트에서 최신 정보를 확인해 주세요."
+        },
+        "es": {
+          "title": "PIQUÉ CLINIC (Shibuya): sin Mounjaro de 2,5 mg ni 5 mg del 8 al 10 de dic., precios nuevos desde el 11 de dic.",
+          "body": "PIQUÉ CLINIC en Shibuya no puede entregar Mounjaro de 2,5 mg ni de 5 mg del 8 al 10 de diciembre. Para las visitas desde el 11 de diciembre, 1 mes (4 plumas) cuesta ¥9.800 para 2,5 mg y ¥19.800 para 5 mg. Los precios de 7,5 mg en adelante no cambian. Si sacas Mounjaro de Japón, necesitas un certificado de receta en inglés (¥5.500). Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
+        },
+        "de": {
+          "title": "PIQUÉ CLINIC (Shibuya): kein Mounjaro 2,5 mg oder 5 mg vom 8. bis 10. Dez., neue Preise ab 11. Dez.",
+          "body": "PIQUÉ CLINIC in Shibuya kann vom 8. bis 10. Dezember kein Mounjaro 2,5 mg oder 5 mg abgeben. Für Besuche ab dem 11. Dezember kostet 1 Monat (4 Pens) ¥9.800 für 2,5 mg und ¥19.800 für 5 mg. Die Preise ab 7,5 mg bleiben gleich. Wenn Sie Mounjaro aus Japan mitnehmen, benötigen Sie ein englisches Rezeptzertifikat (¥5.500). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
     }
   ]
 }

@@ -24974,17 +24974,18 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-03",
+        "checked": "2026-12-08",
+        "source": "https://x.com/pique_cilnic_mj/status/2129873300683972838",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 8980
+            "jpy": 9800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 18800
+            "jpy": 19800
           },
           {
             "doseMg": "7.5",
@@ -25009,12 +25010,12 @@
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 26600
+            "jpy": 29400
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 55800
+            "jpy": 59400
           },
           {
             "doseMg": "7.5",
@@ -25025,6 +25026,11 @@
             "doseMg": "10",
             "pens": 12,
             "jpy": 110100
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 213200
           },
           {
             "doseMg": "12.5",
@@ -25039,12 +25045,12 @@
           {
             "doseMg": "2.5",
             "pens": 24,
-            "jpy": 52000
+            "jpy": 58800
           },
           {
             "doseMg": "5",
             "pens": 24,
-            "jpy": 108900
+            "jpy": 118800
           },
           {
             "doseMg": "7.5",
@@ -25054,12 +25060,12 @@
           {
             "doseMg": "2.5",
             "pens": 48,
-            "jpy": 102800
+            "jpy": 117600
           },
           {
             "doseMg": "5",
             "pens": 48,
-            "jpy": 213900
+            "jpy": 237600
           },
           {
             "doseMg": "7.5",
@@ -25094,17 +25100,17 @@
         "firstVisit": "https://pique-clinic.com/first-visit/"
       },
       "importantInfoSource": "https://pique-clinic.com/",
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "A user reported new Mounjaro prices, tax included, from Friday 4 Dec 2026. These figures were not on the official website (checked 3 Dec 2026), so please confirm with the clinic. 1 month = 4 pens: 2.5 mg ¥8,980; 5 mg ¥18,800; 7.5 mg ¥26,800; 10 mg ¥36,800; 12.5 mg ¥46,000; 15 mg ¥55,200. 3 months (12 pens): 2.5 mg ¥26,600; 5 mg ¥55,800; 7.5 mg ¥78,900; 10 mg ¥110,100; 12.5 mg ¥137,700; 15 mg ¥165,200. 6 months (24 pens): 2.5 mg ¥52,000; 5 mg ¥108,900; 7.5 mg ¥155,300. 12 months (48 pens): 2.5 mg ¥102,800; 5 mg ¥213,900; 7.5 mg ¥308,000. 10 mg and above can only be bought for up to 3 months. Non-residents of Japan also need an English prescription certificate (+¥5,500 incl. tax). Residents bring ID (for example a residence card). Book by LINE; the clinic does not take phone bookings.",
+      "priceNote": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings.",
       "notes": {
-        "checked": "2026-12-03",
+        "checked": "2026-12-08",
         "lang": "en",
         "gloss": {
-          "en": "A user reported new Mounjaro prices, tax included, from Friday 4 Dec 2026. These figures were not on the official website (checked 3 Dec 2026), so please confirm with the clinic. 1 month = 4 pens: 2.5 mg ¥8,980; 5 mg ¥18,800; 7.5 mg ¥26,800; 10 mg ¥36,800; 12.5 mg ¥46,000; 15 mg ¥55,200. 3 months (12 pens): 2.5 mg ¥26,600; 5 mg ¥55,800; 7.5 mg ¥78,900; 10 mg ¥110,100; 12.5 mg ¥137,700; 15 mg ¥165,200. 6 months (24 pens): 2.5 mg ¥52,000; 5 mg ¥108,900; 7.5 mg ¥155,300. 12 months (48 pens): 2.5 mg ¥102,800; 5 mg ¥213,900; 7.5 mg ¥308,000. 10 mg and above can only be bought for up to 3 months. Non-residents of Japan also need an English prescription certificate (+¥5,500 incl. tax). Residents bring ID (for example a residence card). Book by LINE; the clinic does not take phone bookings.",
-          "ko": "사용자 제보에 따르면, 세금 포함 새 마운자로 가격이 2026년 12월 4일(금)부터 적용됩니다. 2026년 12월 3일 확인 시점의 공식 사이트에는 이 가격이 나와 있지 않았으니, 클리닉에서 확인해 주세요. 1개월=4펜: 2.5mg 8,980엔, 5mg 18,800엔, 7.5mg 26,800엔, 10mg 36,800엔, 12.5mg 46,000엔, 15mg 55,200엔. 3개월(12펜): 2.5mg 26,600엔, 5mg 55,800엔, 7.5mg 78,900엔, 10mg 110,100엔, 12.5mg 137,700엔, 15mg 165,200엔. 6개월(24펜): 2.5mg 52,000엔, 5mg 108,900엔, 7.5mg 155,300엔. 12개월(48펜): 2.5mg 102,800엔, 5mg 213,900엔, 7.5mg 308,000엔. 10mg 이상은 최대 3개월분까지만 구매할 수 있습니다. 일본 비거주자는 영문 처방 증명서(+5,500엔, 세금 포함)가 필요합니다. 거주자는 재류카드 등 신분증을 지참하세요. 예약은 LINE으로 하며, 전화 예약은 받지 않습니다.",
-          "es": "Un usuario informó de nuevos precios de Mounjaro, con impuestos incluidos, a partir del viernes 4 de diciembre de 2026. Estas cifras no estaban en el sitio oficial (consultado el 3 de diciembre de 2026), así que confírmelas con la clínica. 1 mes = 4 plumas: 2,5 mg ¥8.980; 5 mg ¥18.800; 7,5 mg ¥26.800; 10 mg ¥36.800; 12,5 mg ¥46.000; 15 mg ¥55.200. 3 meses (12 plumas): 2,5 mg ¥26.600; 5 mg ¥55.800; 7,5 mg ¥78.900; 10 mg ¥110.100; 12,5 mg ¥137.700; 15 mg ¥165.200. 6 meses (24 plumas): 2,5 mg ¥52.000; 5 mg ¥108.900; 7,5 mg ¥155.300. 12 meses (48 plumas): 2,5 mg ¥102.800; 5 mg ¥213.900; 7,5 mg ¥308.000. A partir de 10 mg solo se puede comprar hasta 3 meses. Quienes no residan en Japón también necesitan un certificado de receta en inglés (+¥5.500, impuestos incluidos). Los residentes deben llevar un documento de identidad (por ejemplo, la tarjeta de residencia). Reserve por LINE; la clínica no acepta reservas por teléfono.",
-          "de": "Ein Nutzer berichtete von neuen Mounjaro-Preisen inklusive Steuern ab Freitag, dem 4. Dezember 2026. Diese Beträge standen nicht auf der offiziellen Website (geprüft am 3. Dezember 2026); bitte bestätigen Sie sie bei der Klinik. 1 Monat = 4 Pens: 2,5 mg ¥8.980; 5 mg ¥18.800; 7,5 mg ¥26.800; 10 mg ¥36.800; 12,5 mg ¥46.000; 15 mg ¥55.200. 3 Monate (12 Pens): 2,5 mg ¥26.600; 5 mg ¥55.800; 7,5 mg ¥78.900; 10 mg ¥110.100; 12,5 mg ¥137.700; 15 mg ¥165.200. 6 Monate (24 Pens): 2,5 mg ¥52.000; 5 mg ¥108.900; 7,5 mg ¥155.300. 12 Monate (48 Pens): 2,5 mg ¥102.800; 5 mg ¥213.900; 7,5 mg ¥308.000. Ab 10 mg kann höchstens für 3 Monate gekauft werden. Personen ohne Wohnsitz in Japan benötigen außerdem ein englisches Rezeptzertifikat (+¥5.500 inkl. Steuern). Residentinnen und Residenten bringen einen Ausweis mit (zum Beispiel die Aufenthaltskarte). Bitte über LINE buchen; die Klinik nimmt keine telefonischen Buchungen entgegen."
+          "en": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings.",
+          "ko": "2026년 12월 11일 내원분부터 적용되는 새 가격입니다(세금 포함). 12월 8~10일에는 2.5mg과 5mg을 수령할 수 없습니다. 10mg은 최대 6개월분, 12.5mg·15mg은 최대 3개월분까지 구매할 수 있습니다. 마운자로를 일본 밖으로 가지고 나가는 경우 영문 처방 증명서(5,500엔, 세금 포함)가 필요합니다. 예약은 LINE으로 하며, 전화 예약은 받지 않습니다.",
+          "es": "Precios nuevos para las visitas desde el 11 de diciembre de 2026, impuestos incluidos. El 8–10 de diciembre de 2026 no hay 2,5 mg ni 5 mg disponibles. El de 10 mg se puede comprar hasta para 6 meses, y los de 12,5 mg y 15 mg hasta para 3 meses. Si sacas Mounjaro de Japón, necesitas un certificado de receta en inglés (¥5.500, impuestos incluidos). Reserva por LINE; la clínica no acepta reservas por teléfono.",
+          "de": "Neue Preise für Besuche ab dem 11. Dezember 2026, inklusive Steuern. Vom 8. bis 10. Dezember 2026 sind 2,5 mg und 5 mg nicht verfügbar. 10 mg kann für höchstens 6 Monate gekauft werden, 12,5 mg und 15 mg für höchstens 3 Monate. Wenn Sie Mounjaro aus Japan mitnehmen, benötigen Sie ein englisches Rezeptzertifikat (¥5.500 inkl. Steuern). Bitte über LINE buchen; die Klinik nimmt keine telefonischen Buchungen entgegen."
         }
       },
       "walkIn": "reservation-required",
