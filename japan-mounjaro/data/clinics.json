@@ -9734,7 +9734,18 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "ご予約なしのご来院も可能です",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Visits without a reservation are also possible."
+      "walkInQuoteEn": "Visits without a reservation are also possible.",
+      "priceNote": "New bookings for 2.5 mg, 5 mg and 7.5 mg Mounjaro are temporarily paused. 10 mg, 12.5 mg and 15 mg can still be booked. New in-person bookings and shipping to Tsushima are also temporarily paused. Restock of the paused doses is expected around the end of December, but the date is not confirmed. Stock will be refilled. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-09",
+        "lang": "en",
+        "gloss": {
+          "en": "New bookings for 2.5 mg, 5 mg and 7.5 mg Mounjaro are temporarily paused. 10 mg, 12.5 mg and 15 mg can still be booked. New in-person bookings and shipping to Tsushima are also temporarily paused. Restock of the paused doses is expected around the end of December, but the date is not confirmed. Stock will be refilled. Please check the clinic's website for updates.",
+          "ko": "마운자로 2.5mg·5mg·7.5mg 신규 예약이 일시 중단되었습니다. 10mg·12.5mg·15mg은 계속 예약할 수 있습니다. 대면 진료 신규 예약과 대마도 발송도 일시 중단입니다. 중단된 용량은 12월 말 재입고 예정이지만 날짜는 확정되지 않았습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
+          "es": "Las nuevas reservas de Mounjaro de 2,5 mg, 5 mg y 7,5 mg están temporalmente suspendidas. Las de 10 mg, 12,5 mg y 15 mg se pueden seguir reservando. Las nuevas reservas de consulta presencial y el envío a Tsushima también están temporalmente suspendidos. Se espera que las dosis suspendidas se repongan hacia finales de diciembre, pero la fecha no está confirmada. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
+          "de": "Neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg sind vorübergehend pausiert. 10 mg, 12,5 mg und 15 mg können weiterhin gebucht werden. Neue Buchungen für die persönliche Beratung und der Versand nach Tsushima sind ebenfalls vorübergehend pausiert. Die Wiederauffüllung der pausierten Dosierungen wird gegen Ende Dezember erwartet, das Datum ist jedoch nicht bestätigt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
     },
     {
       "id": "eastcl-akihabara",
@@ -25501,8 +25512,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-22",
-  "dataVersion": 7,
+  "pricesCheckedOn": "2026-12-23",
+  "dataVersion": 8,
   "checkedOn": "2026-12-08",
   "schemaVersion": 2
 }
