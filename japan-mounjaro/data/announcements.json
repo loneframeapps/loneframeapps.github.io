@@ -524,6 +524,31 @@
           "body": "Mounjaro-Buchungen sind bei der Clara Beauty Clinic Fukuoka Tenjin vorübergehend pausiert (Stand: 8. Dezember 2026). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
       }
+    },
+    {
+      "id": "2026-12-09-fukuoka-mbcf-price",
+      "date": "2026-12-09",
+      "at": "2026-12-09T12:28:00+09:00",
+      "type": "price",
+      "clinicId": "fukuoka-mbcf",
+      "text": {
+        "en": {
+          "title": "Medical Beauty Clinic Fukuoka raises Mounjaro prices: 1-month 2.5 mg ¥16,500, 5 mg ¥27,000",
+          "body": "Medical Beauty Clinic Fukuoka (メディカル美容クリニック福岡) in Daimyo has raised its Mounjaro prices. For one month (4 pens), 2.5 mg is now ¥16,500 and 5 mg is ¥27,000, tax included."
+        },
+        "ko": {
+          "title": "메디컬 미용 클리닉 후쿠오카, 마운자로 가격 인상: 1개월 2.5mg 16,500엔, 5mg 27,000엔",
+          "body": "다이묘의 메디컬 미용 클리닉 후쿠오카(メディカル美容クリニック福岡)가 마운자로 가격을 인상했습니다. 1개월분(4개) 기준 2.5mg은 16,500엔, 5mg은 27,000엔입니다(세금 포함)."
+        },
+        "es": {
+          "title": "Medical Beauty Clinic Fukuoka sube los precios de Mounjaro: 1 mes 2,5 mg ¥16.500, 5 mg ¥27.000",
+          "body": "Medical Beauty Clinic Fukuoka (メディカル美容クリニック福岡), en Daimyo, ha subido sus precios de Mounjaro. Por un mes (4 plumas), 2,5 mg cuesta ahora ¥16.500 y 5 mg ¥27.000, impuestos incluidos."
+        },
+        "de": {
+          "title": "Medical Beauty Clinic Fukuoka erhöht die Mounjaro-Preise: 1 Monat 2,5 mg ¥16.500, 5 mg ¥27.000",
+          "body": "Medical Beauty Clinic Fukuoka (メディカル美容クリニック福岡) in Daimyo hat die Mounjaro-Preise erhöht. Für einen Monat (4 Pens) kostet 2,5 mg jetzt ¥16.500 und 5 mg ¥27.000, inklusive Steuern."
+        }
+      }
     }
   ]
 }

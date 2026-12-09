@@ -1795,28 +1795,28 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-09",
         "source": "https://www.mbcf.jp/pricemenu/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 3250
+            "jpy": 4125
           },
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 16500
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 5500
+            "jpy": 6750
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 22000
+            "jpy": 27000
           }
         ],
         "tax": true
@@ -1848,7 +1848,7 @@
         "access": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/"
       },
       "importantInfoSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-09",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
@@ -25124,15 +25124,15 @@
       "importantInfoSource": "https://pique-clinic.com/",
       "lastChecked": "2026-12-08",
       "onlineOnly": false,
-      "priceNote": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings.",
+      "priceNote": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings. Mounjaro arrived on Dec 9. If you had a 2.5 mg or 5 mg booking for Dec 8–10 and cancelled it after the clinic's Dec 7 notice, you can come without a reservation from Dec 9 to Dec 29, until 14:00, at the Dec 7 price.",
       "notes": {
         "checked": "2026-12-08",
         "lang": "en",
         "gloss": {
-          "en": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings.",
-          "ko": "2026년 12월 11일 내원분부터 적용되는 새 가격입니다(세금 포함). 12월 8~10일에는 2.5mg과 5mg을 수령할 수 없습니다. 10mg은 최대 6개월분, 12.5mg·15mg은 최대 3개월분까지 구매할 수 있습니다. 마운자로를 일본 밖으로 가지고 나가는 경우 영문 처방 증명서(5,500엔, 세금 포함)가 필요합니다. 예약은 LINE으로 하며, 전화 예약은 받지 않습니다.",
-          "es": "Precios nuevos para las visitas desde el 11 de diciembre de 2026, impuestos incluidos. El 8–10 de diciembre de 2026 no hay 2,5 mg ni 5 mg disponibles. El de 10 mg se puede comprar hasta para 6 meses, y los de 12,5 mg y 15 mg hasta para 3 meses. Si sacas Mounjaro de Japón, necesitas un certificado de receta en inglés (¥5.500, impuestos incluidos). Reserva por LINE; la clínica no acepta reservas por teléfono.",
-          "de": "Neue Preise für Besuche ab dem 11. Dezember 2026, inklusive Steuern. Vom 8. bis 10. Dezember 2026 sind 2,5 mg und 5 mg nicht verfügbar. 10 mg kann für höchstens 6 Monate gekauft werden, 12,5 mg und 15 mg für höchstens 3 Monate. Wenn Sie Mounjaro aus Japan mitnehmen, benötigen Sie ein englisches Rezeptzertifikat (¥5.500 inkl. Steuern). Bitte über LINE buchen; die Klinik nimmt keine telefonischen Buchungen entgegen."
+          "en": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings. Mounjaro arrived on Dec 9. If you had a 2.5 mg or 5 mg booking for Dec 8–10 and cancelled it after the clinic's Dec 7 notice, you can come without a reservation from Dec 9 to Dec 29, until 14:00, at the Dec 7 price.",
+          "ko": "2026년 12월 11일 내원분부터 적용되는 새 가격입니다(세금 포함). 12월 8~10일에는 2.5mg과 5mg을 수령할 수 없습니다. 10mg은 최대 6개월분, 12.5mg·15mg은 최대 3개월분까지 구매할 수 있습니다. 마운자로를 일본 밖으로 가지고 나가는 경우 영문 처방 증명서(5,500엔, 세금 포함)가 필요합니다. 예약은 LINE으로 하며, 전화 예약은 받지 않습니다. 12월 9일에 마운자로가 입고되었습니다. 12월 8~10일에 2.5mg 또는 5mg으로 예약했다가 클리닉의 12월 7일 안내 이후 취소한 분은 12월 9일부터 12월 29일 14:00까지 예약 없이 방문할 수 있으며, 12월 7일 기준 가격이 적용됩니다.",
+          "es": "Precios nuevos para las visitas desde el 11 de diciembre de 2026, impuestos incluidos. El 8–10 de diciembre de 2026 no hay 2,5 mg ni 5 mg disponibles. El de 10 mg se puede comprar hasta para 6 meses, y los de 12,5 mg y 15 mg hasta para 3 meses. Si sacas Mounjaro de Japón, necesitas un certificado de receta en inglés (¥5.500, impuestos incluidos). Reserva por LINE; la clínica no acepta reservas por teléfono. Mounjaro llegó el 9 de diciembre. Si tenías una reserva de 2,5 mg o 5 mg para el 8–10 de diciembre y la cancelaste después del aviso del 7 de diciembre de la clínica, puedes acudir sin reserva desde el 9 hasta el 29 de diciembre, hasta las 14:00, al precio del 7 de diciembre.",
+          "de": "Neue Preise für Besuche ab dem 11. Dezember 2026, inklusive Steuern. Vom 8. bis 10. Dezember 2026 sind 2,5 mg und 5 mg nicht verfügbar. 10 mg kann für höchstens 6 Monate gekauft werden, 12,5 mg und 15 mg für höchstens 3 Monate. Wenn Sie Mounjaro aus Japan mitnehmen, benötigen Sie ein englisches Rezeptzertifikat (¥5.500 inkl. Steuern). Bitte über LINE buchen; die Klinik nimmt keine telefonischen Buchungen entgegen. Mounjaro ist am 9. Dezember eingetroffen. Wenn Sie für den 8.–10. Dezember eine Buchung für 2,5 mg oder 5 mg hatten und diese nach dem Hinweis der Klinik vom 7. Dezember storniert haben, können Sie vom 9. bis zum 29. Dezember bis 14:00 Uhr ohne Reservierung kommen, zum Preis vom 7. Dezember."
         }
       },
       "walkIn": "reservation-required",
@@ -25316,8 +25316,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-17",
-  "dataVersion": 2,
+  "pricesCheckedOn": "2026-12-18",
+  "dataVersion": 3,
   "checkedOn": "2026-12-08",
   "schemaVersion": 2
 }
