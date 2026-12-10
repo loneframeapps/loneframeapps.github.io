@@ -574,6 +574,56 @@
           "body": "Beauty On Clinic Ginza (Japan Net Clinic): Neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg sind vorübergehend pausiert. 10 mg, 12,5 mg und 15 mg können weiterhin gebucht werden. Neue Buchungen für die persönliche Beratung und der Versand nach Tsushima sind ebenfalls vorübergehend pausiert. Die Wiederauffüllung der pausierten Dosierungen wird gegen Ende Dezember erwartet, das Datum ist jedoch nicht bestätigt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
       }
+    },
+    {
+      "id": "2026-12-10-dmm-price",
+      "date": "2026-12-10",
+      "at": "2026-12-10T18:33:00+09:00",
+      "type": "price",
+      "clinicId": "dmm-online",
+      "text": {
+        "en": {
+          "title": "DMM Online Clinic lowers Mounjaro prices",
+          "body": "DMM Online Clinic now charges ¥12,500 for one month of Mounjaro 2.5 mg (¥12,000/month on its regular-delivery plan). One month of 5 mg is ¥22,800 (¥22,300/month on the regular-delivery plan). 2- and 3-month bundles are still not offered."
+        },
+        "ko": {
+          "title": "DMM 온라인 클리닉, 마운자로 가격 인하",
+          "body": "DMM 온라인 클리닉의 마운자로 2.5mg 1개월분 가격은 12,500엔입니다(정기 배송 플랜은 월 12,000엔). 5mg 1개월분은 22,800엔입니다(정기 배송 플랜은 월 22,300엔). 2개월·3개월 묶음 구매는 여전히 제공되지 않습니다."
+        },
+        "es": {
+          "title": "DMM Online Clinic baja los precios de Mounjaro",
+          "body": "DMM Online Clinic ahora cobra ¥12.500 por un mes de Mounjaro de 2,5 mg (¥12.000 al mes en su plan de envío periódico). Un mes de 5 mg cuesta ¥22.800 (¥22.300 al mes en el plan de envío periódico). Los packs de 2 y 3 meses siguen sin ofrecerse."
+        },
+        "de": {
+          "title": "DMM Online Clinic senkt die Mounjaro-Preise",
+          "body": "DMM Online Clinic verlangt jetzt ¥12.500 für einen Monat Mounjaro 2,5 mg (¥12.000/Monat im regelmäßigen Lieferplan). Ein Monat 5 mg kostet ¥22.800 (¥22.300/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete werden weiterhin nicht angeboten."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-tokyo-abclinic-price",
+      "date": "2026-12-10",
+      "at": "2026-12-10T18:33:00+09:00",
+      "type": "price",
+      "clinicId": "tokyo-abclinic",
+      "text": {
+        "en": {
+          "title": "AB Beauty Clinic Shinjuku: new Mounjaro prices for 1 month",
+          "body": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included."
+        },
+        "ko": {
+          "title": "AB 미용 클리닉 신주쿠, 마운자로 1개월분 새 가격",
+          "body": "AB 미용 클리닉 신주쿠의 마운자로 1개월분(4펜) 가격은 세금 포함 2.5mg 12,000엔, 5mg 24,000엔, 7.5mg 28,800엔, 10mg 38,400엔, 12.5mg 41,600엔, 15mg 51,200엔입니다. 원내 혈액검사는 1,000엔입니다. 진료비, 보냉팩, 영문 처방전 비용은 따로 추가되지 않습니다."
+        },
+        "es": {
+          "title": "AB Beauty Clinic Shinjuku: nuevos precios de Mounjaro para 1 mes",
+          "body": "Los precios de Mounjaro de 1 mes (4 plumas) de AB Beauty Clinic Shinjuku, impuestos incluidos, son 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 y 15 mg ¥51.200. El análisis de sangre en la clínica cuesta ¥1.000. La consulta, el pack refrigerante y la receta en inglés están incluidos."
+        },
+        "de": {
+          "title": "AB Beauty Clinic Shinjuku: neue Mounjaro-Preise für 1 Monat",
+          "body": "Die Mounjaro-Preise von AB Beauty Clinic Shinjuku für 1 Monat (4 Pens), inklusive Steuern, betragen 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 und 15 mg ¥51.200. Ein Bluttest in der Klinik kostet ¥1.000. Beratung, Kühlpack und englisches Rezept sind inbegriffen."
+        }
+      }
     }
   ]
 }

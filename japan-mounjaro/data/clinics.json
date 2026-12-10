@@ -6707,13 +6707,18 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-10",
         "source": "https://clinic.dmm.com/products/300004/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 18200
+            "jpy": 12500
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 22800
           }
         ],
         "tax": true,
@@ -6745,15 +6750,15 @@
       "walkIn": "online-only",
       "walkInSource": "https://clinic.dmm.com/products/300004/",
       "walkInChecked": "2026-12-02",
-      "priceNote": "One month of 2.5 mg costs ¥18,200 (¥17,700/month on the clinic's regular-delivery plan). 2- and 3-month bundles are no longer offered. Shipping ¥550. Prices checked on 5 Dec 2026.",
+      "priceNote": "One month of 2.5 mg costs ¥12,500 (¥12,000/month on the clinic's regular-delivery plan). One month of 5 mg costs ¥22,800 (¥22,300/month on the regular-delivery plan). 2- and 3-month bundles are no longer offered. Shipping ¥550. Prices checked on 10 Dec 2026.",
       "notes": {
-        "checked": "2026-12-05",
+        "checked": "2026-12-10",
         "lang": "en",
         "gloss": {
-          "en": "One month of 2.5 mg costs ¥18,200 (¥17,700/month on the clinic's regular-delivery plan). 2- and 3-month bundles are no longer offered. Shipping ¥550. Prices checked on 5 Dec 2026.",
-          "ko": "2.5mg 1개월분은 18,200엔입니다(정기 배송 플랜은 월 17,700엔). 2개월·3개월 묶음 구매는 더 이상 제공되지 않습니다. 배송료 550엔. 2026년 12월 5일 확인 가격.",
-          "es": "Un mes de 2,5 mg cuesta ¥18.200 (¥17.700 al mes en el plan de envío periódico de la clínica). Los packs de 2 y 3 meses ya no se ofrecen. Envío ¥550. Precios comprobados el 5 de diciembre de 2026.",
-          "de": "Ein Monat 2,5 mg kostet ¥18.200 (¥17.700/Monat im regelmäßigen Lieferplan der Klinik). 2- und 3-Monats-Pakete werden nicht mehr angeboten. Versand ¥550. Preise geprüft am 5. Dezember 2026."
+          "en": "One month of 2.5 mg costs ¥12,500 (¥12,000/month on the clinic's regular-delivery plan). One month of 5 mg costs ¥22,800 (¥22,300/month on the regular-delivery plan). 2- and 3-month bundles are no longer offered. Shipping ¥550. Prices checked on 10 Dec 2026.",
+          "ko": "2.5mg 1개월분은 12,500엔입니다(정기 배송 플랜은 월 12,000엔). 5mg 1개월분은 22,800엔입니다(정기 배송 플랜은 월 22,300엔). 2개월·3개월 묶음 구매는 더 이상 제공되지 않습니다. 배송료 550엔. 2026년 12월 10일 확인 가격.",
+          "es": "Un mes de 2,5 mg cuesta ¥12.500 (¥12.000 al mes en el plan de envío periódico de la clínica). Un mes de 5 mg cuesta ¥22.800 (¥22.300 al mes en el plan de envío periódico). Los packs de 2 y 3 meses ya no se ofrecen. Envío ¥550. Precios comprobados el 10 de diciembre de 2026.",
+          "de": "Ein Monat 2,5 mg kostet ¥12.500 (¥12.000/Monat im regelmäßigen Lieferplan der Klinik). Ein Monat 5 mg kostet ¥22.800 (¥22.300/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete werden nicht mehr angeboten. Versand ¥550. Preise geprüft am 10. Dezember 2026."
         }
       },
       "walkInQuote": "DMMオンラインクリニック",
@@ -9271,7 +9276,7 @@
       },
       "price": {
         "listed": true,
-        "checked": "2026-12-01",
+        "checked": "2026-12-10",
         "checkedPage": "https://abclinic.jp/program/mounjaro/",
         "currency": "JPY",
         "source": "https://abclinic.jp/program/mounjaro/",
@@ -9284,7 +9289,7 @@
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 22000
+            "jpy": 12000
           },
           {
             "doseMg": "5",
@@ -9294,7 +9299,27 @@
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 35200
+            "jpy": 24000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 28800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 38400
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 41600
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 51200
           }
         ],
         "tax": true
@@ -9323,10 +9348,20 @@
       "importantInfoSource": "https://abclinic.jp/program/mounjaro/",
       "lastChecked": "2026-12-01",
       "onlineOnly": false,
-      "priceNote": "Official price table is listed again. Blood test ¥5,500 tax included is extra.",
+      "priceNote": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included.",
       "walkIn": "unknown",
       "walkInSource": "https://abclinic.jp/program/mounjaro/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included.",
+          "ko": "AB 미용 클리닉 신주쿠의 마운자로 1개월분(4펜) 가격은 세금 포함 2.5mg 12,000엔, 5mg 24,000엔, 7.5mg 28,800엔, 10mg 38,400엔, 12.5mg 41,600엔, 15mg 51,200엔입니다. 원내 혈액검사는 1,000엔입니다. 진료비, 보냉팩, 영문 처방전 비용은 따로 추가되지 않습니다.",
+          "es": "Los precios de Mounjaro de 1 mes (4 plumas) de AB Beauty Clinic Shinjuku, impuestos incluidos, son 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 y 15 mg ¥51.200. El análisis de sangre en la clínica cuesta ¥1.000. La consulta, el pack refrigerante y la receta en inglés están incluidos.",
+          "de": "Die Mounjaro-Preise von AB Beauty Clinic Shinjuku für 1 Monat (4 Pens), inklusive Steuern, betragen 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 und 15 mg ¥51.200. Ein Bluttest in der Klinik kostet ¥1.000. Beratung, Kühlpack und englisches Rezept sind inbegriffen."
+        }
+      }
     },
     {
       "id": "almond-ichigaya",
@@ -25512,8 +25547,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2026-12-23",
-  "dataVersion": 8,
+  "pricesCheckedOn": "2026-12-24",
+  "dataVersion": 9,
   "checkedOn": "2026-12-08",
   "schemaVersion": 2
 }
