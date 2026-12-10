@@ -624,6 +624,81 @@
           "body": "Die Mounjaro-Preise von AB Beauty Clinic Shinjuku für 1 Monat (4 Pens), inklusive Steuern, betragen 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 und 15 mg ¥51.200. Ein Bluttest in der Klinik kostet ¥1.000. Beratung, Kühlpack und englisches Rezept sind inbegriffen."
         }
       }
+    },
+    {
+      "id": "2026-12-10-higashiosaka-mb-clinic-stock",
+      "date": "2026-12-10",
+      "at": "2026-12-10T19:27:00+09:00",
+      "type": "stock",
+      "clinicId": "higashiosaka-mb-clinic",
+      "text": {
+        "en": {
+          "title": "M&B Beauty Dermatology Clinic: low Mounjaro stock, limit of 1 month per person",
+          "body": "M&B Beauty Dermatology Clinic (Higashi-Osaka): Mounjaro stock is low, and the date of the next delivery has not been set. From Dec 8, the amount prescribed is limited to a maximum of 1 month's supply per person, including people who had already booked. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "M&B 미용피부과 클리닉: 마운자로 재고 부족, 1인당 1개월분 한도",
+          "body": "M&B 미용피부과 클리닉(히가시오사카): 마운자로 재고가 부족하고 다음 입고 시기는 정해지지 않았습니다. 12월 8일부터는 이미 예약한 분을 포함해 처방 수량이 1인당 최대 1개월분으로 제한됩니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "es": {
+          "title": "M&B Beauty Dermatology Clinic: poco stock de Mounjaro, límite de 1 mes por persona",
+          "body": "M&B Beauty Dermatology Clinic (Higashi-Osaka): el stock de Mounjaro es bajo y aún no se ha fijado la fecha de la próxima entrega. Desde el 8 de diciembre, la cantidad recetada se limita a un máximo de 1 mes por persona, incluidas las personas que ya habían reservado. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
+        },
+        "de": {
+          "title": "M&B Beauty Dermatology Clinic: knapper Mounjaro-Bestand, Limit von 1 Monat pro Person",
+          "body": "M&B Beauty Dermatology Clinic (Higashi-Osaka): Der Mounjaro-Bestand ist knapp, und der Termin der nächsten Lieferung steht noch nicht fest. Ab dem 8. Dezember ist die verschriebene Menge auf höchstens 1 Monatsvorrat pro Person begrenzt, auch für bereits gebuchte Personen. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-tokyo-pertica-ginza-stock",
+      "date": "2026-12-10",
+      "at": "2026-12-10T19:27:00+09:00",
+      "type": "stock",
+      "clinicId": "tokyo-pertica-ginza",
+      "text": {
+        "en": {
+          "title": "Pertica Clinic Ginza: busy in December, walk-ins may not get Mounjaro the same day",
+          "body": "Pertica Clinic Ginza: December is busy, so pens are being set aside first for people who have booked. If you come without a reservation, a same-day prescription may not be possible on some days. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "페르티카 클리닉 긴자: 12월 혼잡, 예약 없이 방문하면 당일 처방이 어려울 수 있음",
+          "body": "페르티카 클리닉 긴자: 12월은 방문객이 많아 예약하신 분의 펜을 먼저 확보하고 있습니다. 예약 없이 방문하면 날에 따라 당일 처방이 어려울 수 있습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "es": {
+          "title": "Pertica Clinic Ginza: diciembre muy concurrido, sin reserva puede no haber receta el mismo día",
+          "body": "Pertica Clinic Ginza: diciembre está muy concurrido, por lo que las plumas se reservan primero para quienes han reservado. Si acudes sin reserva, algunos días puede no ser posible recibir la receta el mismo día. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
+        },
+        "de": {
+          "title": "Pertica Clinic Ginza: im Dezember viel los, ohne Termin gibt es Mounjaro eventuell nicht am selben Tag",
+          "body": "Pertica Clinic Ginza: Im Dezember ist viel los, daher werden die Pens zuerst für Personen mit Termin zurückgelegt. Wer ohne Reservierung kommt, bekommt an manchen Tagen eventuell keine Verschreibung am selben Tag. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
+    },
+    {
+      "id": "2026-12-10-koyomi-online-stock",
+      "date": "2026-12-10",
+      "at": "2026-12-10T19:27:00+09:00",
+      "type": "stock",
+      "clinicId": "koyomi-online",
+      "text": {
+        "en": {
+          "title": "Koyomi Clinic: new Mounjaro orders paused",
+          "body": "Koyomi Clinic (online): New Mounjaro orders have been paused since Dec 1, for all doses and plans. The restart date has not been set. Orders already placed are still seen and shipped as usual. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "코요미 클리닉: 마운자로 신규 주문 일시 중단",
+          "body": "코요미 클리닉(온라인): 12월 1일부터 모든 용량과 플랜의 마운자로 신규 주문을 일시 중단했습니다. 재개 시기는 정해지지 않았습니다. 이미 주문한 분은 평소처럼 진료·발송됩니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "es": {
+          "title": "Koyomi Clinic: nuevos pedidos de Mounjaro suspendidos",
+          "body": "Koyomi Clinic (online): desde el 1 de diciembre se han suspendido los nuevos pedidos de Mounjaro, para todas las dosis y planes. La fecha de reanudación aún no está fijada. Los pedidos ya realizados se atienden y se envían como siempre. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
+        },
+        "de": {
+          "title": "Koyomi Clinic: neue Mounjaro-Bestellungen pausiert",
+          "body": "Koyomi Clinic (online): Seit dem 1. Dezember sind neue Mounjaro-Bestellungen für alle Dosierungen und Pläne pausiert. Der Termin für die Wiederaufnahme steht noch nicht fest. Bereits aufgegebene Bestellungen werden wie gewohnt behandelt und versandt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
+        }
+      }
     }
   ]
 }

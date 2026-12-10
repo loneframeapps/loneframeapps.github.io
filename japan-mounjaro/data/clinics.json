@@ -5516,7 +5516,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-10",
         "source": "https://nagoya-maruclinic.com/ownexpense/",
         "lines": [
           {
@@ -5528,6 +5528,56 @@
             "doseMg": "5",
             "pens": 1,
             "jpy": 5250
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 7500
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 9750
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 12250
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 15250
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 12000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 21000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 30000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 39000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 49000
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 61000
           }
         ],
         "tax": true,
@@ -5535,12 +5585,17 @@
       },
       "reservationOnly": true,
       "visitModes": [
-        "in-person"
+        "in-person",
+        "online"
       ],
       "tags": [
         {
           "id": "visitors",
           "label": "Accepts visitors"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
         }
       ],
       "status": {
@@ -5548,21 +5603,32 @@
         "hotelDelivery": "not_stated",
         "refrigerationGuidance": "not_stated",
         "visitorsAccepted": "yes",
-        "onlineConsult": "not_stated"
+        "onlineConsult": "yes"
       },
       "sources": {
         "selfPay": "https://nagoya-maruclinic.com/ownexpense/",
         "mounjaroAndVisitors": "https://nagoya-maruclinic.com/ownexpense/"
       },
       "importantInfoSource": "https://nagoya-maruclinic.com/ownexpense/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-10",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://nagoya-maruclinic.com/ownexpense/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "ご来院・オンライン診療ともに、事前のご予約をお願いいたします",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Is a reservation necessary?"
+      "walkInQuoteEn": "Is a reservation necessary?",
+      "priceNote": "In the clinic, price per pen, tax included: 2.5 mg ¥3,000, 5 mg ¥5,250, 7.5 mg ¥7,500, 10 mg ¥9,750, 12.5 mg ¥12,250, 15 mg ¥15,250 (4 pens = 4 × the per-pen price). Online consultation (booked in the clinic's app; ¥550 app registration fee; credit card only; at least 2 pens per order), price per pen: 2.5 mg ¥2,750, 5 mg ¥5,000, 7.5 mg ¥7,250, 10 mg ¥9,500, 12.5 mg ¥12,000, 15 mg ¥15,000, plus chilled shipping of ¥2,000 nationwide. Mounjaro 7.5 mg and above is in limited stock: if you want several pens, ask the clinic ahead of time. The clinic may not be able to prepare the strength or quantity you want, depending on stock and the exam. Up to 3 months can be prescribed. The clinic does not recommend online consultation for people who have never used Mounjaro.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "In the clinic, price per pen, tax included: 2.5 mg ¥3,000, 5 mg ¥5,250, 7.5 mg ¥7,500, 10 mg ¥9,750, 12.5 mg ¥12,250, 15 mg ¥15,250 (4 pens = 4 × the per-pen price). Online consultation (booked in the clinic's app; ¥550 app registration fee; credit card only; at least 2 pens per order), price per pen: 2.5 mg ¥2,750, 5 mg ¥5,000, 7.5 mg ¥7,250, 10 mg ¥9,500, 12.5 mg ¥12,000, 15 mg ¥15,000, plus chilled shipping of ¥2,000 nationwide. Mounjaro 7.5 mg and above is in limited stock: if you want several pens, ask the clinic ahead of time. The clinic may not be able to prepare the strength or quantity you want, depending on stock and the exam. Up to 3 months can be prescribed. The clinic does not recommend online consultation for people who have never used Mounjaro.",
+          "ko": "클리닉 방문 시 1펜당 가격, 세금 포함: 2.5mg 3,000엔, 5mg 5,250엔, 7.5mg 7,500엔, 10mg 9,750엔, 12.5mg 12,250엔, 15mg 15,250엔(4펜 = 1펜 가격 × 4). 온라인 진료(클리닉 앱으로 예약, 앱 등록비 550엔, 신용카드 결제만 가능, 1회 주문 최소 2펜) 1펜당 가격: 2.5mg 2,750엔, 5mg 5,000엔, 7.5mg 7,250엔, 10mg 9,500엔, 12.5mg 12,000엔, 15mg 15,000엔, 그리고 전국 균일 냉장 배송비 2,000엔. 마운자로 7.5mg 이상은 재고가 한정되어 있으니 여러 펜을 원하면 미리 클리닉에 문의하세요. 재고와 진찰 결과에 따라 원하는 용량이나 수량을 준비하지 못할 수 있습니다. 최대 3개월분까지 처방할 수 있습니다. 마운자로를 써 본 적이 없는 분의 온라인 진료는 권장하지 않습니다.",
+          "es": "En la clínica, precio por pluma, impuestos incluidos: 2,5 mg ¥3.000, 5 mg ¥5.250, 7,5 mg ¥7.500, 10 mg ¥9.750, 12,5 mg ¥12.250, 15 mg ¥15.250 (4 plumas = 4 × el precio por pluma). Consulta online (reserva en la app de la clínica; ¥550 de registro; solo tarjeta de crédito; mínimo 2 plumas por pedido), precio por pluma: 2,5 mg ¥2.750, 5 mg ¥5.000, 7,5 mg ¥7.250, 10 mg ¥9.500, 12,5 mg ¥12.000, 15 mg ¥15.000, más ¥2.000 de envío refrigerado a todo el país. El stock de Mounjaro de 7,5 mg o más es limitado: si quieres varias plumas, pregunta antes a la clínica. Según el stock y la consulta, puede que no puedan preparar la dosis o cantidad que quieres. Se puede recetar hasta 3 meses. La clínica no recomienda la consulta online a quien nunca ha usado Mounjaro.",
+          "de": "In der Klinik, Preis pro Pen, inkl. Steuern: 2,5 mg ¥3.000, 5 mg ¥5.250, 7,5 mg ¥7.500, 10 mg ¥9.750, 12,5 mg ¥12.250, 15 mg ¥15.250 (4 Pens = 4 × Preis pro Pen). Online-Beratung (Buchung über die App der Klinik; ¥550 Registrierungsgebühr; nur Kreditkarte; mindestens 2 Pens pro Bestellung), Preis pro Pen: 2,5 mg ¥2.750, 5 mg ¥5.000, 7,5 mg ¥7.250, 10 mg ¥9.500, 12,5 mg ¥12.000, 15 mg ¥15.000, plus ¥2.000 Kühlversand landesweit. Mounjaro ab 7,5 mg ist nur begrenzt vorrätig: Wenn Sie mehrere Pens möchten, fragen Sie vorher bei der Klinik nach. Je nach Bestand und Untersuchung kann die gewünschte Stärke oder Menge eventuell nicht bereitgestellt werden. Bis zu 3 Monate können verschrieben werden. Die Klinik rät Personen, die Mounjaro noch nie angewendet haben, von der Online-Beratung ab."
+        }
+      }
     },
     {
       "id": "joy-nagoya",
@@ -12254,7 +12320,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-10",
         "source": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html",
         "lines": [
           {
@@ -12271,6 +12337,26 @@
             "doseMg": "7.5",
             "pens": 1,
             "jpy": 7500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 24000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 30000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 36000
           }
         ],
         "tax": true,
@@ -12287,10 +12373,6 @@
           "label": "Japanese required"
         },
         {
-          "id": "visitors",
-          "label": "Accepts foreigners"
-        },
-        {
           "id": "inperson",
           "label": "In-person"
         },
@@ -12303,22 +12385,34 @@
         "prescriptionRequired": "yes",
         "hotelDelivery": "not_stated",
         "refrigerationGuidance": "yes",
-        "visitorsAccepted": "yes",
+        "visitorsAccepted": "no",
         "onlineConsult": "yes"
       },
       "sources": {
         "mounjaroAndVisitors": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html",
         "access": "https://www.shinjyuku-ekimae-clinic.info/access.html",
-        "howItWorks": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html"
+        "howItWorks": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html",
+        "online": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro_online.html"
       },
       "importantInfoSource": "https://www.shinjyuku-ekimae-clinic.info/access.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-10",
       "walkIn": "yes",
       "walkInSource": "https://www.shinjyuku-ekimae-clinic.info/first.html",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "当院は予約制ではありません",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "This clinic is not reservation-based (\"No reservation needed\")."
+      "walkInQuoteEn": "This clinic is not reservation-based (\"No reservation needed\").",
+      "priceNote": "The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
+          "ko": "이 클리닉은 외국인 여행자에게는 마운자로를 처방하지 않습니다(클리닉의 마운자로 안내 페이지에 명시). 일본어가 필요합니다: 일본어를 쓰고 말할 수 있는 분이거나 통역할 수 있는 사람과 함께 와야 합니다. 1개월분(4펜) 가격, 세금 포함, 방문·온라인 동일: 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 30,000엔, 10mg 36,000엔. 1펜당: 2.5mg 3,500엔, 5mg 6,000엔, 7.5mg 7,500엔, 10mg 9,000엔(7.5mg와 10mg은 BMI 22 이상만). 온라인 진료는 마운자로 사용 경험이 있는 분만 가능하며, 진찰료·시스템 이용료·우편 요금은 없고 일본 국내 배송만 됩니다.",
+          "es": "La clínica no receta Mounjaro a viajeros extranjeros (sus páginas de Mounjaro lo indican). Se requiere japonés: la clínica pide que se pueda escribir y hablar japonés, o acudir con alguien que pueda interpretar. Precio para 1 mes (4 plumas), impuestos incluidos, igual presencial y online: 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥30.000, 10 mg ¥36.000. Por pluma: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥7.500 y 10 mg ¥9.000 (7,5 mg y 10 mg solo con IMC de 22 o más). Las consultas online son solo para quien ya ha usado Mounjaro, sin tarifa de consulta, de sistema ni de envío, y solo con entrega dentro de Japón.",
+          "de": "Die Klinik verschreibt Mounjaro nicht an ausländische Reisende (so steht es auf ihren Mounjaro-Seiten). Japanisch ist erforderlich: Die Klinik verlangt, dass man Japanisch schreiben und sprechen kann oder mit einem Dolmetscher kommt. Preis für 1 Monat (4 Pens), inkl. Steuern, vor Ort und online gleich: 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥30.000, 10 mg ¥36.000. Pro Pen: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥7.500 und 10 mg ¥9.000 (7,5 mg und 10 mg nur bei BMI ab 22). Online-Beratungen nur für Personen, die Mounjaro schon angewendet haben; keine Beratungs-, System- oder Portogebühr; Lieferung nur innerhalb Japans."
+        }
+      }
     },
     {
       "id": "skinlab-gotanda",
@@ -12392,106 +12486,77 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
-        "source": "https://skinlabtokyo.com/",
+        "checked": "2026-12-10",
+        "source": "https://skinlabtokyo.com/en/mounjaro",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 22800
-          },
-          {
-            "doseMg": "2.5",
-            "pens": 8,
-            "jpy": 45600
-          },
-          {
-            "doseMg": "2.5",
-            "pens": 12,
-            "jpy": 68400
+            "jpy": 14980
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 35800
-          },
-          {
-            "doseMg": "5",
-            "pens": 8,
-            "jpy": 71600
-          },
-          {
-            "doseMg": "5",
-            "pens": 12,
-            "jpy": 107400
+            "jpy": 27800
           },
           {
             "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 36800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 42800
+          },
+          {
+            "doseMg": "12.5",
             "pens": 4,
             "jpy": 47800
           },
           {
-            "doseMg": "7.5",
-            "pens": 8,
-            "jpy": 95600
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 52800
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 44940
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 83400
           },
           {
             "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 110400
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 128400
+          },
+          {
+            "doseMg": "12.5",
             "pens": 12,
             "jpy": 143400
           },
           {
-            "doseMg": "10",
-            "pens": 4,
-            "jpy": 55800
-          },
-          {
-            "doseMg": "10",
-            "pens": 8,
-            "jpy": 111600
-          },
-          {
-            "doseMg": "10",
-            "pens": 12,
-            "jpy": 167400
-          },
-          {
-            "doseMg": "12.5",
-            "pens": 4,
-            "jpy": 61800
-          },
-          {
-            "doseMg": "12.5",
-            "pens": 8,
-            "jpy": 123600
-          },
-          {
-            "doseMg": "12.5",
-            "pens": 12,
-            "jpy": 185400
-          },
-          {
-            "doseMg": "15",
-            "pens": 4,
-            "jpy": 68800
-          },
-          {
-            "doseMg": "15",
-            "pens": 8,
-            "jpy": 137600
-          },
-          {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 206400
+            "jpy": 158400
           }
         ],
-        "tax": null,
+        "tax": true,
         "consult": 0
       },
       "reservationOnly": true,
       "visitModes": [
-        "in-person"
+        "in-person",
+        "online"
       ],
       "tags": [
         {
@@ -12513,6 +12578,10 @@
         {
           "id": "hotel",
           "label": "Hotel delivery"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
         }
       ],
       "status": {
@@ -12520,20 +12589,32 @@
         "hotelDelivery": "yes",
         "refrigerationGuidance": "yes",
         "visitorsAccepted": "yes",
-        "onlineConsult": "not_stated"
+        "onlineConsult": "yes"
       },
       "sources": {
-        "mounjaroAndVisitors": "https://skinlabtokyo.com/"
+        "mounjaroAndVisitors": "https://skinlabtokyo.com/",
+        "price": "https://skinlabtokyo.com/en/mounjaro",
+        "koreanPage": "https://skinlabtokyo.com/ko/mounjaro"
       },
-      "importantInfoSource": "https://skinlabtokyo.com/",
-      "lastChecked": "2026-12-01",
+      "importantInfoSource": "https://skinlabtokyo.com/en/mounjaro",
+      "lastChecked": "2026-12-10",
       "onlineOnly": false,
-      "priceNote": "Official English page: one price covers the consultation, prescription and medication (consult ¥0). 4 pens / 1 month, 8 pens / 2 months, 12 pens / 3 months. 6- and 12-month supplies are mentioned as available in the booking form, without a listed price.",
+      "priceNote": "Prices for 1 month (4 pens) and 3 months (12 pens), tax and consultation included (consultation ¥0): 2.5 mg ¥14,980 / ¥44,940, 5 mg ¥27,800 / ¥83,400, 7.5 mg ¥36,800 / ¥110,400, 10 mg ¥42,800 / ¥128,400, 12.5 mg ¥47,800 / ¥143,400, 15 mg ¥52,800 / ¥158,400. The consultation is a video call. Pick up at the clinic for free, or have it delivered to your hotel: room temperature +¥2,000 or chilled +¥2,500 (Okinawa and outlying islands ¥1,000 more). Same-day courier to hotels in Tokyo's 23 wards +¥3,980. Full refund if the doctor does not prescribe. English prescription certificate is optional, at extra cost.",
       "walkIn": "reservation-required",
       "walkInSource": "https://skinlabtokyo.com/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "By appointment only",
-      "walkInQuoteLang": "en"
+      "walkInQuoteLang": "en",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Prices for 1 month (4 pens) and 3 months (12 pens), tax and consultation included (consultation ¥0): 2.5 mg ¥14,980 / ¥44,940, 5 mg ¥27,800 / ¥83,400, 7.5 mg ¥36,800 / ¥110,400, 10 mg ¥42,800 / ¥128,400, 12.5 mg ¥47,800 / ¥143,400, 15 mg ¥52,800 / ¥158,400. The consultation is a video call. Pick up at the clinic for free, or have it delivered to your hotel: room temperature +¥2,000 or chilled +¥2,500 (Okinawa and outlying islands ¥1,000 more). Same-day courier to hotels in Tokyo's 23 wards +¥3,980. Full refund if the doctor does not prescribe. English prescription certificate is optional, at extra cost.",
+          "ko": "1개월분(4펜)과 3개월분(12펜) 가격, 세금·진찰료 포함(진찰료 0엔): 2.5mg 14,980엔 / 44,940엔, 5mg 27,800엔 / 83,400엔, 7.5mg 36,800엔 / 110,400엔, 10mg 42,800엔 / 128,400엔, 12.5mg 47,800엔 / 143,400엔, 15mg 52,800엔 / 158,400엔. 진료는 영상 통화로 합니다. 클리닉에서 무료로 수령하거나 호텔로 배송받을 수 있습니다: 상온 +2,000엔 또는 냉장 +2,500엔(오키나와·낙도는 1,000엔 추가). 도쿄 23구 호텔 당일 퀵배송 +3,980엔. 의사가 처방하지 않으면 전액 환불됩니다. 영문 처방 증명서는 원할 때만 유료로 추가합니다.",
+          "es": "Precios para 1 mes (4 plumas) y 3 meses (12 plumas), impuestos y consulta incluidos (consulta ¥0): 2,5 mg ¥14.980 / ¥44.940, 5 mg ¥27.800 / ¥83.400, 7,5 mg ¥36.800 / ¥110.400, 10 mg ¥42.800 / ¥128.400, 12,5 mg ¥47.800 / ¥143.400, 15 mg ¥52.800 / ¥158.400. La consulta es por videollamada. Recogida gratuita en la clínica o envío al hotel: temperatura ambiente +¥2.000 o refrigerado +¥2.500 (Okinawa e islas remotas ¥1.000 más). Mensajería el mismo día a hoteles de los 23 distritos de Tokio +¥3.980. Reembolso total si el médico no receta. El certificado de receta en inglés es opcional, con coste adicional.",
+          "de": "Preise für 1 Monat (4 Pens) und 3 Monate (12 Pens), inkl. Steuern und Beratung (Beratung ¥0): 2,5 mg ¥14.980 / ¥44.940, 5 mg ¥27.800 / ¥83.400, 7,5 mg ¥36.800 / ¥110.400, 10 mg ¥42.800 / ¥128.400, 12,5 mg ¥47.800 / ¥143.400, 15 mg ¥52.800 / ¥158.400. Die Beratung erfolgt per Videoanruf. Kostenlose Abholung in der Klinik oder Lieferung ins Hotel: Raumtemperatur +¥2.000 oder gekühlt +¥2.500 (Okinawa und abgelegene Inseln ¥1.000 mehr). Same-Day-Kurier zu Hotels in den 23 Tokioter Bezirken +¥3.980. Volle Erstattung, wenn der Arzt nichts verschreibt. Das englische Rezeptzertifikat ist optional und kostet extra."
+        }
+      }
     },
     {
       "id": "wellnest-shibuya",
@@ -16481,7 +16562,8 @@
       },
       "reservationOnly": true,
       "visitModes": [
-        "in-person"
+        "in-person",
+        "online"
       ],
       "tags": [
         {
@@ -16515,10 +16597,11 @@
       "sources": {
         "mounjaro": "https://tokyosilkclinic.com/menu/909/",
         "access": "https://tokyosilkclinic.com/",
-        "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
+        "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko",
+        "online": "https://tokyosilkclinic.com/menu/1123/"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-10",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -16530,15 +16613,15 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online consultation: consultation fee ¥0, same prices as in the clinic; Mounjaro is sent chilled for ¥2,000 per order (Okinawa and some islands may cost extra). Delivery is to your hotel only.",
       "notes": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-10",
         "lang": "en",
         "gloss": {
-          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
-          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다.",
-          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas).",
-          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen."
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online consultation: consultation fee ¥0, same prices as in the clinic; Mounjaro is sent chilled for ¥2,000 per order (Okinawa and some islands may cost extra). Delivery is to your hotel only.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 진료: 진찰료 0엔, 가격은 클리닉과 같습니다. 마운자로는 1회 주문당 2,000엔의 냉장 배송비가 듭니다(오키나와와 일부 섬은 추가 요금이 있을 수 있음). 배송지는 호텔만 가능합니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Consulta online: consulta ¥0, mismos precios que en la clínica; Mounjaro se envía refrigerado por ¥2.000 por pedido (Okinawa y algunas islas pueden costar más). Solo se entrega en el hotel.",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Online-Beratung: Beratung ¥0, gleiche Preise wie in der Klinik; Mounjaro wird gekühlt für ¥2.000 pro Bestellung versandt (Okinawa und einige Inseln können mehr kosten). Lieferung nur ins Hotel."
         }
       },
       "walkIn": "reservation-required",
@@ -16714,7 +16797,8 @@
       },
       "reservationOnly": true,
       "visitModes": [
-        "in-person"
+        "in-person",
+        "online"
       ],
       "tags": [
         {
@@ -16749,10 +16833,11 @@
         "mounjaro": "https://tokyosilkclinic.com/menu/909/",
         "access": "https://tokyosilkclinic.com/access/",
         "clinic": "https://tokyosilkclinic.com/",
-        "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko"
+        "visitorsKorean": "https://silk-hp.pages.dev/mounjaro/ko",
+        "online": "https://tokyosilkclinic.com/menu/1123/"
       },
       "importantInfoSource": "https://tokyosilkclinic.com/menu/909/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-10",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://tokyosilkclinic.com/menu/1123/",
@@ -16764,15 +16849,15 @@
           "ko": "오키나와·낙도는 배송비 별도"
         }
       },
-      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
+      "priceNote": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online consultation: consultation fee ¥0, same prices as in the clinic; Mounjaro is sent chilled for ¥2,000 per order (Okinawa and some islands may cost extra). Delivery is to your hotel only.",
       "notes": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-10",
         "lang": "en",
         "gloss": {
-          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now.",
-          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다.",
-          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas).",
-          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen."
+          "en": "Checked 4 Dec 2026. Price per month of 4 pens, tax included. From Dec 3, each person can buy up to 1 month (4 pens) for now. Online consultation: consultation fee ¥0, same prices as in the clinic; Mounjaro is sent chilled for ¥2,000 per order (Okinawa and some islands may cost extra). Delivery is to your hotel only.",
+          "ko": "2026년 12월 4일 확인. 4펜(1개월) 기준, 세금 포함. 12월 3일부터 당분간 1인 1개월분(4펜)까지만 처방합니다. 온라인 진료: 진찰료 0엔, 가격은 클리닉과 같습니다. 마운자로는 1회 주문당 2,000엔의 냉장 배송비가 듭니다(오키나와와 일부 섬은 추가 요금이 있을 수 있음). 배송지는 호텔만 가능합니다.",
+          "es": "Comprobado el 4 dic 2026. Precio por mes de 4 plumas, impuestos incluidos. Desde el 3 de diciembre, de momento cada persona puede comprar hasta 1 mes (4 plumas). Consulta online: consulta ¥0, mismos precios que en la clínica; Mounjaro se envía refrigerado por ¥2.000 por pedido (Okinawa y algunas islas pueden costar más). Solo se entrega en el hotel.",
+          "de": "Geprüft am 4. Dez. 2026. Preis pro Monat mit 4 Pens, inkl. Steuer. Ab dem 3. Dez. kann jede Person vorerst nur 1 Monat (4 Pens) kaufen. Online-Beratung: Beratung ¥0, gleiche Preise wie in der Klinik; Mounjaro wird gekühlt für ¥2.000 pro Bestellung versandt (Okinawa und einige Inseln können mehr kosten). Lieferung nur ins Hotel."
         }
       },
       "walkIn": "reservation-required",
@@ -19642,7 +19727,7 @@
       "pinAccuracy": "building",
       "reservationOnly": false,
       "onlineOnly": false,
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-10",
       "id": "yonago-yamamoto",
       "name": "Yamamoto Clinic",
       "nameJa": "山本クリニック",
@@ -19776,18 +19861,29 @@
         "prescriptionRequired": "yes",
         "hotelDelivery": "not_stated",
         "refrigerationGuidance": "not_stated",
-        "visitorsAccepted": "not_stated",
+        "visitorsAccepted": "no",
         "onlineConsult": "yes"
       },
       "sources": {
         "mounjaro": "https://yamamotoclinic.or.jp/beauty/m-diet/",
-        "clinic": "https://yamamotoclinic.or.jp/clinic/"
+        "clinic": "https://yamamotoclinic.or.jp/clinic/",
+        "notice": "https://yamamotoclinic.or.jp/news/2026/12/07/%eb%8b%a4%ec%9d%b4%ec%96%b4%ed%8a%b8-%ec%95%bd-%ec%b2%98%eb%b0%a9%ec%97%90-%ea%b4%80%ed%95%98%ec%97%ac%e3%80%80%e3%80%80%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e8%96%ac%e3%81%ae%e5%87%a6/"
       },
       "importantInfoSource": "https://yamamotoclinic.or.jp/beauty/m-diet/",
-      "priceNote": "Official medical diet price list: 1 month = 4 kits, tax included. 10 mg and above are ordered on request (ask about stock). In-person or online consult. Beauty/diet doctor days vary by weekday (see the clinic page).",
+      "priceNote": "Since Dec 7, the clinic no longer prescribes to people who live outside Japan; it accepts prescription requests only from people living in Japan. Official medical diet price list: 1 month = 4 kits, tax included. 10 mg and above are ordered on request (ask about stock). In-person or online consult. Beauty/diet doctor days vary by weekday (see the clinic page).",
       "walkIn": "unknown",
       "walkInSource": "https://yamamotoclinic.or.jp/beauty/m-diet/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Since Dec 7, the clinic no longer prescribes to people who live outside Japan; it accepts prescription requests only from people living in Japan.",
+          "ko": "12월 7일부터 이 클리닉은 일본 국외에 사는 분에게는 처방하지 않으며, 일본 국내에 사는 분의 처방 신청만 받습니다.",
+          "es": "Desde el 7 de diciembre, la clínica ya no receta a personas que viven fuera de Japón; solo acepta solicitudes de personas que viven en Japón.",
+          "de": "Seit dem 7. Dezember verschreibt die Klinik nicht mehr an Personen, die außerhalb Japans wohnen; sie nimmt nur noch Anträge von Personen in Japan an."
+        }
+      }
     },
     {
       "pinAccuracy": "building",
@@ -25729,10 +25825,1600 @@
           "de": "Buchungen sind vorübergehend ausgesetzt; die Klinik nimmt derzeit keine Reservierungen an. Bitte prüfen Sie die Website der Klinik auf aktuelle Hinweise. Nur persönliche Beratung; bitte Reisepass mitbringen. Keine Online-Rezepte und kein Versand. Es gibt Infoblätter und Einwilligungsformulare auf Koreanisch; für andere Sprachen wird eine Übersetzungs-App verwendet. Ein englisches Rezeptzertifikat kostet ¥4.400 (inkl. Steuer). Beratung und Counseling sind kostenlos. Zahlung: bar, VISA, Mastercard, JCB und AMEX. Die folgenden Preise gelten ab Montag, dem 7. Dezember 2026, inkl. Steuer. Der Nachschub kommt derzeit wie gewohnt, es kann aber ausverkauft sein, und die Preise können sich erneut ändern. Die Klinik kann keine Bestandsauskunft im Voraus geben und keinen Bestand reservieren."
         }
       }
+    },
+    {
+      "id": "tokyo-ryogoku-yokozuna",
+      "name": "Ryogoku Yokozuna Clinic",
+      "nameJa": "両国横綱クリニック",
+      "nameKo": "료고쿠 요코즈나 클리닉",
+      "city": "Tokyo",
+      "area": "Ryogoku (Sumida)",
+      "address": "3-26-6 Ryogoku, Sumida-ku, Tokyo 130-0026 (6F, Shinwa Bldg)",
+      "addressJa": "〒130-0026 東京都墨田区両国3-26-6 伸和ビル６階",
+      "phone": "050-6866-5529",
+      "nearestStation": {
+        "name": "JR Ryogoku Station",
+        "nameJa": "JR両国駅",
+        "exit": "East exit",
+        "walk": "0 minutes on foot from the east exit; 3 minutes from the west exit",
+        "source": "https://ryogoku-yokozuna-clinic.jp/"
+      },
+      "website": "https://ryogoku-yokozuna-clinic.jp/",
+      "lat": 35.695587,
+      "lng": 139.793625,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (東京都墨田区両国三丁目２６番６号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://ryogoku-yokozuna-clinic.jp/%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%8c%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%ef%bc%88mounjaro%ef%bc%89%e3%80%8d",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 13200
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 26400
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://ryogoku-yokozuna-clinic.jp/%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%8c%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%ef%bc%88mounjaro%ef%bc%89%e3%80%8d",
+        "clinic": "https://ryogoku-yokozuna-clinic.jp/"
+      },
+      "importantInfoSource": "https://ryogoku-yokozuna-clinic.jp/%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%8c%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%ef%bc%88mounjaro%ef%bc%89%e3%80%8d",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "In-person clinic at JR Ryogoku Station (0 minutes on foot from the east exit, 3 minutes from the west exit). Mounjaro for 1 month (4 pens), tax included: 2.5 mg ¥13,200, 5 mg ¥26,400. A first-visit fee of ¥3,300 and a revisit fee of ¥1,100 are charged separately.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "In-person clinic at JR Ryogoku Station (0 minutes on foot from the east exit, 3 minutes from the west exit). Mounjaro for 1 month (4 pens), tax included: 2.5 mg ¥13,200, 5 mg ¥26,400. A first-visit fee of ¥3,300 and a revisit fee of ¥1,100 are charged separately.",
+          "ko": "JR 료고쿠역 바로 앞(동쪽 출구 도보 0분, 서쪽 출구 도보 3분)에 있는 방문 진료 클리닉입니다. 마운자로 1개월분(4펜) 가격, 세금 포함: 2.5mg 13,200엔, 5mg 26,400엔. 초진료 3,300엔과 재진료 1,100엔은 별도입니다.",
+          "es": "Clínica presencial en la estación JR Ryogoku (0 minutos a pie desde la salida este, 3 minutos desde la salida oeste). Mounjaro por 1 mes (4 plumas), impuestos incluidos: 2,5 mg ¥13.200, 5 mg ¥26.400. La tarifa de primera visita (¥3.300) y la de revisita (¥1.100) se cobran aparte.",
+          "de": "Präsenzklinik am JR-Bahnhof Ryogoku (0 Gehminuten vom Ostausgang, 3 Minuten vom Westausgang). Mounjaro für 1 Monat (4 Pens), inkl. Steuern: 2,5 mg ¥13.200, 5 mg ¥26.400. Die Gebühr für den Erstbesuch (¥3.300) und für Folgebesuche (¥1.100) wird separat berechnet."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://ryogoku-yokozuna-clinic.jp/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "tokyo-konno-nishi-shinjuku",
+      "name": "Nishi-Shinjuku Konno Clinic",
+      "nameJa": "西新宿今野クリニック",
+      "nameKo": "니시신주쿠 콘노 클리닉",
+      "city": "Tokyo",
+      "area": "Nishi-Shinjuku",
+      "address": "7-21-7 Nishi-Shinjuku, Shinjuku-ku, Tokyo 160-0023",
+      "addressJa": "〒160-0023 東京都新宿区西新宿7-21-7",
+      "phone": "03-3371-5813",
+      "nearestStation": {
+        "name": "Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line)",
+        "nameJa": "西新宿駅（東京メトロ丸ノ内線）",
+        "walk": "3 minutes on foot",
+        "source": "https://www.honenaika.com/ko/mounjaro/"
+      },
+      "website": "https://www.honenaika.com/ko/mounjaro/",
+      "lat": 35.694424,
+      "lng": 139.694702,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (東京都新宿区西新宿七丁目２１番７号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://www.honenaika.com/ko/mounjaro/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 3500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14000
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "reservationOnly": false,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://www.honenaika.com/ko/mounjaro/",
+        "clinic": "https://www.honenaika.com/medical-subject/diet-outpatient/"
+      },
+      "importantInfoSource": "https://www.honenaika.com/ko/mounjaro/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro 2.5 mg, tax included: 1 pen ¥3,500, 4 pens ¥14,000. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro 2.5 mg, tax included: 1 pen ¥3,500, 4 pens ¥14,000. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
+          "ko": "예약 없이 방문할 수 있는 클리닉으로, 도쿄 메트로 마루노우치선 니시신주쿠역에서 도보 3분입니다. 마운자로 2.5mg 가격, 세금 포함: 1펜 3,500엔, 4펜 14,000엔. 의사가 처방하지 않기로 하면 진찰료는 1,000엔입니다. 2.5mg 재고가 있고 의사가 적절하다고 판단하면 당일 처방하며, 재고가 없으면 처방이 어려울 수 있습니다. 한국어 진료나 통역은 보장하지 않습니다.",
+          "es": "Clínica sin cita previa, a 3 minutos a pie de la estación Nishi-Shinjuku (línea Marunouchi del Metro de Tokio). Mounjaro 2,5 mg, impuestos incluidos: 1 pluma ¥3.500, 4 plumas ¥14.000. Si el médico decide no recetar, la consulta cuesta ¥1.000. Se receta el mismo día si hay 2,5 mg en stock y el médico lo considera adecuado; sin stock puede no ser posible. La clínica no garantiza atención en coreano ni intérprete.",
+          "de": "Klinik ohne Termin, 3 Gehminuten vom Bahnhof Nishi-Shinjuku (Tokyo-Metro-Linie Marunouchi). Mounjaro 2,5 mg, inkl. Steuern: 1 Pen ¥3.500, 4 Pens ¥14.000. Wenn der Arzt nichts verschreibt, beträgt die Beratungsgebühr ¥1.000. Bei vorrätigem 2,5 mg und ärztlicher Einschätzung wird am selben Tag verschrieben; ohne Bestand ist das eventuell nicht möglich. Koreanischsprachige Betreuung oder Dolmetscher werden nicht garantiert."
+        }
+      },
+      "walkIn": "yes",
+      "walkInSource": "https://www.honenaika.com/ko/mounjaro/",
+      "walkInChecked": "2026-12-10",
+      "walkInQuote": "사전 예약이나 온라인 접수 없이 직접 내원하실 수 있습니다.",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "You can visit directly, without a prior reservation or online registration."
+    },
+    {
+      "id": "tokyo-pertica-ginza",
+      "name": "Pertica Clinic Ginza",
+      "nameJa": "Pertica Clinica & Labca 銀座本院",
+      "nameKo": "페르티카 클리닉 긴자",
+      "city": "Tokyo",
+      "area": "Ginza",
+      "address": "Daiwa Ginza Bldg Annex 2F, 6-2-3 Ginza, Chuo-ku, Tokyo 104-0061",
+      "addressJa": "〒104-0061 東京都中央区銀座6-2-3 Daiwa銀座ビル アネックス2F",
+      "phone": "070-8478-0419",
+      "website": "https://pertica-c.com/ko/mounjaro.html",
+      "lat": 35.671917,
+      "lng": 139.761139,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (東京都中央区銀座六丁目２番３号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://pertica-c.com/ko/mounjaro.html",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 16800
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 29800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 41800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 52800
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 63800
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 74800
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 38400
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68400
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 98400
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 125400
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 152400
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 179400
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": false,
+      "visitModes": [
+        "in-person",
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "hotel",
+          "label": "Hotel delivery"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "yes",
+        "refrigerationGuidance": "yes",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://pertica-c.com/ko/mounjaro.html",
+        "japanese": "https://pertica-c.com/mounjaro.html",
+        "english": "https://pertica-c.com/en/mounjaro.html"
+      },
+      "importantInfoSource": "https://pertica-c.com/ko/mounjaro.html",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "In-person prices, tax included: 1 month (4 pens) 2.5 mg ¥16,800, 5 mg ¥29,800, 7.5 mg ¥41,800, 10 mg ¥52,800, 12.5 mg ¥63,800, 15 mg ¥74,800; 3 months (12 pens) 2.5 mg ¥38,400, 5 mg ¥68,400, 7.5 mg ¥98,400, 10 mg ¥125,400, 12.5 mg ¥152,400, 15 mg ¥179,400. Online consultation with chilled delivery to a hotel in Japan, 3 months (12 pens): 2.5 mg ¥42,800, 5 mg ¥72,800, 7.5 mg ¥102,800, 10 mg ¥129,800, 12.5 mg ¥156,800, 15 mg ¥183,800 (includes a ¥2,200 first consultation fee and ¥2,200 chilled delivery). In-person consultation fee ¥0. Foreign tourists can be seen and prescribed; English documents are free. Open 10:30–19:30, every day except Jan 1. Prices checked on the clinic's page on Dec 10.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "In-person prices, tax included: 1 month (4 pens) 2.5 mg ¥16,800, 5 mg ¥29,800, 7.5 mg ¥41,800, 10 mg ¥52,800, 12.5 mg ¥63,800, 15 mg ¥74,800; 3 months (12 pens) 2.5 mg ¥38,400, 5 mg ¥68,400, 7.5 mg ¥98,400, 10 mg ¥125,400, 12.5 mg ¥152,400, 15 mg ¥179,400. Online consultation with chilled delivery to a hotel in Japan, 3 months (12 pens): 2.5 mg ¥42,800, 5 mg ¥72,800, 7.5 mg ¥102,800, 10 mg ¥129,800, 12.5 mg ¥156,800, 15 mg ¥183,800 (includes a ¥2,200 first consultation fee and ¥2,200 chilled delivery). In-person consultation fee ¥0. Foreign tourists can be seen and prescribed; English documents are free. Open 10:30–19:30, every day except Jan 1. Prices checked on the clinic's page on Dec 10.",
+          "ko": "내원 가격(세금 포함): 1개월분(4펜) 2.5mg 16,800엔, 5mg 29,800엔, 7.5mg 41,800엔, 10mg 52,800엔, 12.5mg 63,800엔, 15mg 74,800엔; 3개월분(12펜) 2.5mg 38,400엔, 5mg 68,400엔, 7.5mg 98,400엔, 10mg 125,400엔, 12.5mg 152,400엔, 15mg 179,400엔. 온라인 진료 후 일본 내 호텔로 냉장 배송, 3개월분(12펜): 2.5mg 42,800엔, 5mg 72,800엔, 7.5mg 102,800엔, 10mg 129,800엔, 12.5mg 156,800엔, 15mg 183,800엔(초진 진료비 2,200엔과 냉장 배송비 2,200엔 포함). 내원 진료비 0엔. 외국인 여행객도 진료·처방을 받을 수 있고, 영문 서류는 무료입니다. 진료 시간 10:30–19:30, 1월 1일을 제외하고 연중무휴. 가격은 12월 10일에 클리닉 페이지에서 확인했습니다.",
+          "es": "Precios presenciales, impuestos incluidos: 1 mes (4 plumas) 2,5 mg ¥16.800, 5 mg ¥29.800, 7,5 mg ¥41.800, 10 mg ¥52.800, 12,5 mg ¥63.800, 15 mg ¥74.800; 3 meses (12 plumas) 2,5 mg ¥38.400, 5 mg ¥68.400, 7,5 mg ¥98.400, 10 mg ¥125.400, 12,5 mg ¥152.400, 15 mg ¥179.400. Consulta online con envío refrigerado a un hotel en Japón, 3 meses (12 plumas): 2,5 mg ¥42.800, 5 mg ¥72.800, 7,5 mg ¥102.800, 10 mg ¥129.800, 12,5 mg ¥156.800, 15 mg ¥183.800 (incluye ¥2.200 de primera consulta y ¥2.200 de envío refrigerado). Consulta presencial ¥0. Los turistas extranjeros pueden ser atendidos y recibir receta; los documentos en inglés son gratuitos. Abierto de 10:30 a 19:30, todos los días excepto el 1 de enero. Precios comprobados en la página de la clínica el 10 de diciembre.",
+          "de": "Preise vor Ort, inkl. Steuern: 1 Monat (4 Pens) 2,5 mg ¥16.800, 5 mg ¥29.800, 7,5 mg ¥41.800, 10 mg ¥52.800, 12,5 mg ¥63.800, 15 mg ¥74.800; 3 Monate (12 Pens) 2,5 mg ¥38.400, 5 mg ¥68.400, 7,5 mg ¥98.400, 10 mg ¥125.400, 12,5 mg ¥152.400, 15 mg ¥179.400. Online-Beratung mit gekühlter Lieferung an ein Hotel in Japan, 3 Monate (12 Pens): 2,5 mg ¥42.800, 5 mg ¥72.800, 7,5 mg ¥102.800, 10 mg ¥129.800, 12,5 mg ¥156.800, 15 mg ¥183.800 (inkl. ¥2.200 Erstberatung und ¥2.200 Kühllieferung). Beratung vor Ort ¥0. Ausländische Touristen können behandelt und verschrieben bekommen; englische Dokumente sind kostenlos. Geöffnet 10:30–19:30, täglich außer am 1. Januar. Preise am 10. Dezember auf der Seite der Klinik geprüft."
+        }
+      },
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://pertica-c.com/ko/mounjaro.html",
+      "walkInChecked": "2026-12-10",
+      "walkInQuote": "예약 없이 방문 OK",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "Walk-ins are OK without a reservation."
+    },
+    {
+      "id": "tokyo-befine",
+      "name": "Be Fine Clinic",
+      "nameJa": "ビー・ファインクリニック",
+      "nameKo": "비 파인 클리닉",
+      "city": "Tokyo",
+      "area": "Nihonbashi-Muromachi",
+      "address": "3F Kamaya Bldg, 1-11-10 Nihonbashi-Muromachi, Chuo-ku, Tokyo 103-0022",
+      "addressJa": "〒103-0022 東京都中央区日本橋室町1-11-10 Kamayaビル3F",
+      "phone": "03-6821-6049",
+      "website": "https://befine-clinic.jp/medical_diet/",
+      "lat": 35.685673,
+      "lng": 139.775787,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (東京都中央区日本橋室町一丁目１１番１０号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://befine-clinic.jp/medical_diet/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 13700
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 23800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 44000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 41100
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 71400
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 132000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 82200
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 142800
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "in-person",
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://befine-clinic.jp/medical_diet/"
+      },
+      "importantInfoSource": "https://befine-clinic.jp/medical_diet/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Online or in-person consultation. Mounjaro price, tax included: 1 month (4 pens) 2.5 mg ¥13,700, 5 mg ¥23,800, 7.5 mg ¥44,000; 3 months (12 pens) 2.5 mg ¥41,100, 5 mg ¥71,400, 7.5 mg ¥132,000; 6 months (24 pens) 2.5 mg ¥82,200, 5 mg ¥142,800. A delivery fee of ¥1,100 applies (chilled delivery included).",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Online or in-person consultation. Mounjaro price, tax included: 1 month (4 pens) 2.5 mg ¥13,700, 5 mg ¥23,800, 7.5 mg ¥44,000; 3 months (12 pens) 2.5 mg ¥41,100, 5 mg ¥71,400, 7.5 mg ¥132,000; 6 months (24 pens) 2.5 mg ¥82,200, 5 mg ¥142,800. A delivery fee of ¥1,100 applies (chilled delivery included).",
+          "ko": "온라인 또는 방문 진료가 가능합니다. 마운자로 가격, 세금 포함: 1개월분(4펜) 2.5mg 13,700엔, 5mg 23,800엔, 7.5mg 44,000엔; 3개월분(12펜) 2.5mg 41,100엔, 5mg 71,400엔, 7.5mg 132,000엔; 6개월분(24펜) 2.5mg 82,200엔, 5mg 142,800엔. 배송비 1,100엔이 별도이며 냉장 배송 비용이 포함되어 있습니다.",
+          "es": "Consulta online o presencial. Precio de Mounjaro, impuestos incluidos: 1 mes (4 plumas) 2,5 mg ¥13.700, 5 mg ¥23.800, 7,5 mg ¥44.000; 3 meses (12 plumas) 2,5 mg ¥41.100, 5 mg ¥71.400, 7,5 mg ¥132.000; 6 meses (24 plumas) 2,5 mg ¥82.200, 5 mg ¥142.800. Se añaden ¥1.100 de envío (envío refrigerado incluido).",
+          "de": "Beratung online oder vor Ort. Mounjaro-Preis, inkl. Steuern: 1 Monat (4 Pens) 2,5 mg ¥13.700, 5 mg ¥23.800, 7,5 mg ¥44.000; 3 Monate (12 Pens) 2,5 mg ¥41.100, 5 mg ¥71.400, 7,5 mg ¥132.000; 6 Monate (24 Pens) 2,5 mg ¥82.200, 5 mg ¥142.800. Zusätzlich ¥1.100 Versandkosten (Kühlversand inbegriffen)."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://befine-clinic.jp/medical_diet/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "osaka-katayama",
+      "name": "Katayama Clinic",
+      "nameJa": "かたやまクリニック",
+      "nameKo": "가타야마 클리닉",
+      "city": "Osaka",
+      "area": "Tsurumi (Hanatenmae)",
+      "address": "1F Tsurumi Green Residence, 1-5-39 Imazuminami, Tsurumi-ku, Osaka 538-0043",
+      "addressJa": "〒538-0043 大阪市鶴見区今津南1-5-39 鶴見グリーンレジデンス1F",
+      "phone": "06-6965-2131",
+      "website": "https://katayamaclinic.com/medicaldiet",
+      "lat": 34.688644,
+      "lng": 135.566177,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (大阪府大阪市鶴見区今津南一丁目５番３９号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://katayamaclinic.com/medicaldiet",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 3500
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 6000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 8000
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": false,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://katayamaclinic.com/medicaldiet",
+        "clinic": "https://katayamaclinic.com/"
+      },
+      "importantInfoSource": "https://katayamaclinic.com/medicaldiet",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "No reservation needed: you can be seen any time during opening hours. Mounjaro price per pen, tax included: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥8,000. First visit ¥1,000, revisit ¥500. A screening blood test (HbA1c) is required at the first visit only: ¥2,000.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "No reservation needed: you can be seen any time during opening hours. Mounjaro price per pen, tax included: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥8,000. First visit ¥1,000, revisit ¥500. A screening blood test (HbA1c) is required at the first visit only: ¥2,000.",
+          "ko": "예약은 필요 없으며, 진료 시간 중에는 언제든 진료받을 수 있습니다. 마운자로 1펜당 가격, 세금 포함: 2.5mg 3,500엔, 5mg 6,000엔, 7.5mg 8,000엔. 초진료 1,000엔, 재진료 500엔. 첫 방문 때만 당뇨병 선별 혈액검사(HbA1c) 2,000엔이 필요합니다.",
+          "es": "No hace falta reserva: se atiende en cualquier momento del horario de apertura. Precio de Mounjaro por pluma, impuestos incluidos: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥8.000. Primera visita ¥1.000, revisita ¥500. Solo en la primera visita se requiere un análisis de sangre de cribado (HbA1c): ¥2.000.",
+          "de": "Keine Reservierung nötig: Sie werden während der Öffnungszeiten jederzeit behandelt. Mounjaro-Preis pro Pen, inkl. Steuern: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥8.000. Erstbesuch ¥1.000, Folgebesuch ¥500. Nur beim ersten Besuch ist ein Screening-Bluttest (HbA1c) für ¥2.000 erforderlich."
+        }
+      },
+      "walkIn": "yes",
+      "walkInSource": "https://katayamaclinic.com/medicaldiet",
+      "walkInChecked": "2026-12-10",
+      "walkInQuote": "予約は不要です。営業時間中はいつでも受診可能です。",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "No reservation is needed. You can be seen any time during opening hours."
+    },
+    {
+      "id": "higashiosaka-mb-clinic",
+      "name": "M&B Beauty Dermatology Clinic",
+      "nameJa": "M＆B美容皮フ科クリニック",
+      "nameKo": "M&B 미용피부과 클리닉",
+      "city": "Osaka",
+      "area": "Higashi-Osaka (Fuse)",
+      "address": "5F A+FUSE Bldg, 1-2-1 Nagado, Higashi-Osaka, Osaka 577-0056",
+      "addressJa": "〒577-0056 大阪府東大阪市長堂1-2-1 A+FUSEビル5F",
+      "phone": "06-6747-9395",
+      "website": "https://mb-clinic.jp/fee/",
+      "lat": 34.664379,
+      "lng": 135.561981,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (大阪府東大阪市長堂一丁目２番１号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://mb-clinic.jp/fee/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 3980
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14400
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 8,
+            "jpy": 27840
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 39000
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 6980
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 25200
+          },
+          {
+            "doseMg": "5",
+            "pens": 8,
+            "jpy": 47840
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 66000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 8980
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 33200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 8,
+            "jpy": 63840
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 87000
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 12980
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 48000
+          },
+          {
+            "doseMg": "10",
+            "pens": 8,
+            "jpy": 91840
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 126000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 15980
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 59200
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 8,
+            "jpy": 111840
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 156000
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 18980
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 70400
+          },
+          {
+            "doseMg": "15",
+            "pens": 8,
+            "jpy": 131840
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 186000
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://mb-clinic.jp/fee/",
+        "clinic": "https://mb-clinic.jp/"
+      },
+      "importantInfoSource": "https://mb-clinic.jp/fee/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥3,980 / ¥14,400 / ¥27,840 / ¥39,000; 5 mg ¥6,980 / ¥25,200 / ¥47,840 / ¥66,000; 7.5 mg ¥8,980 / ¥33,200 / ¥63,840 / ¥87,000; 10 mg ¥12,980 / ¥48,000 / ¥91,840 / ¥126,000; 12.5 mg ¥15,980 / ¥59,200 / ¥111,840 / ¥156,000; 15 mg ¥18,980 / ¥70,400 / ¥131,840 / ¥186,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥3,980 / ¥14,400 / ¥27,840 / ¥39,000; 5 mg ¥6,980 / ¥25,200 / ¥47,840 / ¥66,000; 7.5 mg ¥8,980 / ¥33,200 / ¥63,840 / ¥87,000; 10 mg ¥12,980 / ¥48,000 / ¥91,840 / ¥126,000; 12.5 mg ¥15,980 / ¥59,200 / ¥111,840 / ¥156,000; 15 mg ¥18,980 / ¥70,400 / ¥131,840 / ¥186,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+          "ko": "마운자로 가격, 세금 포함. 1펜 / 4펜 / 8펜 / 12펜: 2.5mg 3,980엔 / 14,400엔 / 27,840엔 / 39,000엔; 5mg 6,980엔 / 25,200엔 / 47,840엔 / 66,000엔; 7.5mg 8,980엔 / 33,200엔 / 63,840엔 / 87,000엔; 10mg 12,980엔 / 48,000엔 / 91,840엔 / 126,000엔; 12.5mg 15,980엔 / 59,200엔 / 111,840엔 / 156,000엔; 15mg 18,980엔 / 70,400엔 / 131,840엔 / 186,000엔. 초진료 3,300엔(시술을 함께 받으면 무료). 스스로 주사하기 어려운 분을 위한 직원 주사 2,200엔.",
+          "es": "Precio de Mounjaro, impuestos incluidos. 1 pluma / 4 / 8 / 12 plumas: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Primera visita ¥3.300 (gratis si también se hace un tratamiento). Inyección por el personal para quien no pueda inyectarse: ¥2.200.",
+          "de": "Mounjaro-Preis, inkl. Steuern. 1 Pen / 4 / 8 / 12 Pens: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Erstbesuch ¥3.300 (kostenlos, wenn auch eine Behandlung erfolgt). Injektion durch das Personal für Personen, die sich nicht selbst spritzen können: ¥2.200."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://mb-clinic.jp/fee/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "osaka-arizumi",
+      "name": "Arizumi Gastroenterology Clinic",
+      "nameJa": "ありずみ消化器内科",
+      "nameKo": "아리즈미 소화기내과",
+      "city": "Osaka",
+      "area": "Minami-Horie (Nishi-ku)",
+      "address": "3F Hanasaki Bldg, 2-4-1 Minami-Horie, Nishi-ku, Osaka 550-0015",
+      "addressJa": "〒550-0015 大阪府大阪市西区南堀江2-4-1 はなさきビル3階",
+      "phone": "06-6648-8554",
+      "website": "https://arizumi-clinic.com/treatment/diet/",
+      "lat": 34.671085,
+      "lng": 135.49231,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (大阪府大阪市西区南堀江二丁目４番１号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://arizumi-clinic.com/treatment/diet/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14800
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 29800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 39800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 55000
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://arizumi-clinic.com/treatment/diet/"
+      },
+      "importantInfoSource": "https://arizumi-clinic.com/treatment/diet/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Mounjaro for 4 pens (about 1 month), tax included, consultation and InBody measurement included: 2.5 mg ¥14,800, 5 mg ¥29,800, 7.5 mg ¥39,800, 10 mg ¥55,000. Optional tests: CT visceral fat measurement ¥4,000, blood test ¥3,000–5,000. Not prescribed to people who are pregnant, breastfeeding or planning pregnancy, with severe stomach or bowel disorders, a history of pancreatitis, thyroid or other endocrine disease, BMI under 18.5, or an allergy to the ingredients.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro for 4 pens (about 1 month), tax included, consultation and InBody measurement included: 2.5 mg ¥14,800, 5 mg ¥29,800, 7.5 mg ¥39,800, 10 mg ¥55,000. Optional tests: CT visceral fat measurement ¥4,000, blood test ¥3,000–5,000. Not prescribed to people who are pregnant, breastfeeding or planning pregnancy, with severe stomach or bowel disorders, a history of pancreatitis, thyroid or other endocrine disease, BMI under 18.5, or an allergy to the ingredients.",
+          "ko": "마운자로 4펜(약 1개월분) 가격, 세금 포함, 진찰료와 InBody 측정 포함: 2.5mg 14,800엔, 5mg 29,800엔, 7.5mg 39,800엔, 10mg 55,000엔. 선택 검사: CT 내장지방 측정 4,000엔, 혈액검사 3,000~5,000엔. 임신 중·수유 중·임신 준비 중인 분, 심한 위장 장애가 있는 분, 췌장염 병력이 있는 분, 갑상선 등 내분비 질환이 있는 분, BMI 18.5 미만인 분, 성분에 알레르기가 있는 분에게는 처방하지 않습니다.",
+          "es": "Mounjaro por 4 plumas (aprox. 1 mes), impuestos incluidos, con consulta y medición InBody incluidas: 2,5 mg ¥14.800, 5 mg ¥29.800, 7,5 mg ¥39.800, 10 mg ¥55.000. Pruebas opcionales: medición de grasa visceral por TC ¥4.000, análisis de sangre ¥3.000–5.000. No se receta a embarazadas, madres lactantes ni mujeres que planean quedarse embarazadas, ni a personas con trastornos digestivos graves, antecedentes de pancreatitis, enfermedad tiroidea u otra endocrina, IMC inferior a 18,5 o alergia a los componentes.",
+          "de": "Mounjaro für 4 Pens (ca. 1 Monat), inkl. Steuern, Beratung und InBody-Messung inbegriffen: 2,5 mg ¥14.800, 5 mg ¥29.800, 7,5 mg ¥39.800, 10 mg ¥55.000. Optionale Untersuchungen: CT-Messung des Viszeralfetts ¥4.000, Bluttest ¥3.000–5.000. Keine Verschreibung bei Schwangerschaft, Stillzeit oder Kinderwunsch, schweren Magen-Darm-Störungen, Pankreatitis in der Vorgeschichte, Schilddrüsen- oder anderen Hormonerkrankungen, BMI unter 18,5 oder Allergie gegen die Inhaltsstoffe."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://arizumi-clinic.com/treatment/diet/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "osaka-one-clinic-umeda",
+      "name": "ONE CLINIC Umeda",
+      "nameJa": "ONE CLINIC 梅田",
+      "nameKo": "원 클리닉 우메다",
+      "city": "Osaka",
+      "area": "Umeda (Doyama-cho)",
+      "address": "Wakasugi Higashi-Umeda Bldg, 18-2 Doyama-cho, Kita-ku, Osaka 530-0027",
+      "addressJa": "〒530-0027 大阪市北区堂山町18-2 若杉東梅田ビル",
+      "website": "https://one-clinic-umeda.com/manjaro/",
+      "lat": 34.704723,
+      "lng": 135.50235,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (大阪府大阪市北区堂山町１８番２号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://one-clinic-umeda.com/price-page/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 2,
+            "jpy": 8000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 16000
+          },
+          {
+            "doseMg": "5",
+            "pens": 2,
+            "jpy": 14000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 28000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 2,
+            "jpy": 20000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 40000
+          },
+          {
+            "doseMg": "10",
+            "pens": 2,
+            "jpy": 26000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 52000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 2,
+            "jpy": 32000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 64000
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "in-person",
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://one-clinic-umeda.com/price-page/",
+        "mounjaro": "https://one-clinic-umeda.com/manjaro/"
+      },
+      "importantInfoSource": "https://one-clinic-umeda.com/price-page/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Mounjaro price, tax included, 2 pens / 4 pens (1 month): 2.5 mg ¥8,000 / ¥16,000; 5 mg ¥14,000 / ¥28,000; 7.5 mg ¥20,000 / ¥40,000; 10 mg ¥26,000 / ¥52,000; 12.5 mg ¥32,000 / ¥64,000. Video (online) consultations are also offered.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro price, tax included, 2 pens / 4 pens (1 month): 2.5 mg ¥8,000 / ¥16,000; 5 mg ¥14,000 / ¥28,000; 7.5 mg ¥20,000 / ¥40,000; 10 mg ¥26,000 / ¥52,000; 12.5 mg ¥32,000 / ¥64,000. Video (online) consultations are also offered.",
+          "ko": "마운자로 가격, 세금 포함, 2펜 / 4펜(1개월분): 2.5mg 8,000엔 / 16,000엔; 5mg 14,000엔 / 28,000엔; 7.5mg 20,000엔 / 40,000엔; 10mg 26,000엔 / 52,000엔; 12.5mg 32,000엔 / 64,000엔. 화상(온라인) 진료도 가능합니다.",
+          "es": "Precio de Mounjaro, impuestos incluidos, 2 plumas / 4 plumas (1 mes): 2,5 mg ¥8.000 / ¥16.000; 5 mg ¥14.000 / ¥28.000; 7,5 mg ¥20.000 / ¥40.000; 10 mg ¥26.000 / ¥52.000; 12,5 mg ¥32.000 / ¥64.000. También hay consultas por vídeo (online).",
+          "de": "Mounjaro-Preis, inkl. Steuern, 2 Pens / 4 Pens (1 Monat): 2,5 mg ¥8.000 / ¥16.000; 5 mg ¥14.000 / ¥28.000; 7,5 mg ¥20.000 / ¥40.000; 10 mg ¥26.000 / ¥52.000; 12,5 mg ¥32.000 / ¥64.000. Videoberatungen (online) werden ebenfalls angeboten."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://one-clinic-umeda.com/manjaro/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "fukuoka-abeshun",
+      "name": "Abeshun Internal Medicine & Endoscopy IBD Clinic",
+      "nameJa": "あべしゅん内科・内視鏡IBDクリニック",
+      "nameKo": "아베슌 내과·내시경 IBD 클리닉",
+      "city": "Fukuoka",
+      "area": "Teratsuka (Minami-ku)",
+      "address": "1-2-11 Teratsuka, Minami-ku, Fukuoka, Fukuoka 815-0074",
+      "addressJa": "〒815-0074 福岡県福岡市南区寺塚1-2-11",
+      "phone": "092-557-1177",
+      "website": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
+      "lat": 33.556137,
+      "lng": 130.40506,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (福岡県福岡市南区寺塚一丁目２番１１号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 3500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14000
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 7000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 28000
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
+        "clinic": "https://abecl-ibd.com/"
+      },
+      "importantInfoSource": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Mounjaro price, tax included: 2.5 mg 1 pen ¥3,500, 1 month (4 pens) ¥14,000; 5 mg 1 pen ¥7,000, 1 month (4 pens) ¥28,000. A separate self-injection guidance fee applies.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro price, tax included: 2.5 mg 1 pen ¥3,500, 1 month (4 pens) ¥14,000; 5 mg 1 pen ¥7,000, 1 month (4 pens) ¥28,000. A separate self-injection guidance fee applies.",
+          "ko": "마운자로 가격, 세금 포함: 2.5mg 1펜 3,500엔, 1개월분(4펜) 14,000엔; 5mg 1펜 7,000엔, 1개월분(4펜) 28,000엔. 자가주사 지도료가 별도로 부과됩니다.",
+          "es": "Precio de Mounjaro, impuestos incluidos: 2,5 mg 1 pluma ¥3.500, 1 mes (4 plumas) ¥14.000; 5 mg 1 pluma ¥7.000, 1 mes (4 plumas) ¥28.000. Se cobra aparte una tarifa por la instrucción de autoinyección.",
+          "de": "Mounjaro-Preis, inkl. Steuern: 2,5 mg 1 Pen ¥3.500, 1 Monat (4 Pens) ¥14.000; 5 mg 1 Pen ¥7.000, 1 Monat (4 Pens) ¥28.000. Für die Anleitung zur Selbstinjektion wird eine separate Gebühr berechnet."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "sapporo-odori-park-mens",
+      "name": "Odori Park Men's Clinic",
+      "nameJa": "大通公園メンズクリニック",
+      "nameKo": "오도리 파크 멘즈 클리닉",
+      "city": "Sapporo",
+      "area": "Odori",
+      "address": "B1F Keiwa Odori Bldg 50, Odori-nishi 1-14-2, Chuo-ku, Sapporo, Hokkaido 060-0042",
+      "addressJa": "〒060-0042 札幌市中央区大通西1丁目14-2 桂和大通ビル50 地下１階",
+      "phone": "011-211-6590",
+      "nearestStation": {
+        "name": "Odori Station (Sapporo Municipal Subway)",
+        "nameJa": "大通駅",
+        "exit": "Exit 26",
+        "walk": "0 minutes on foot (directly connected)",
+        "source": "https://www.odoripark-mensclinic.com/mounjaro/"
+      },
+      "website": "https://www.odoripark-mensclinic.com/mounjaro/",
+      "lat": 43.060989,
+      "lng": 141.355545,
+      "pinAccuracy": "block",
+      "pinSource": "GSI address search for official address (北海道札幌市中央区大通西一丁目１４番地)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://www.odoripark-mensclinic.com/mounjaro/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 13000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 24000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 35000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 46000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 64000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 92000
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 124000
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "english",
+          "label": "English"
+        },
+        {
+          "id": "chinese",
+          "label": "Chinese"
+        },
+        {
+          "id": "korean",
+          "label": "Korean"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://www.odoripark-mensclinic.com/mounjaro/"
+      },
+      "importantInfoSource": "https://www.odoripark-mensclinic.com/mounjaro/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Mounjaro price, tax included, 1 month (4 pens): 2.5 mg ¥13,000, 5 mg ¥24,000, 7.5 mg ¥35,000, 10 mg ¥46,000. 3 months (12 pens): 2.5 mg ¥33,000, 5 mg ¥64,000, 7.5 mg ¥92,000, 10 mg ¥124,000. First-month set: 2.5 mg 4 pens ¥12,000. First visit, consultation and prescription fees are ¥0, and an English medical certificate is free. English, Chinese and Korean are all OK. Tax-free purchase is not possible. Closed Mondays and Tuesdays. Directly connected to Odori Station, exit 26 (0 minutes on foot).",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro price, tax included, 1 month (4 pens): 2.5 mg ¥13,000, 5 mg ¥24,000, 7.5 mg ¥35,000, 10 mg ¥46,000. 3 months (12 pens): 2.5 mg ¥33,000, 5 mg ¥64,000, 7.5 mg ¥92,000, 10 mg ¥124,000. First-month set: 2.5 mg 4 pens ¥12,000. First visit, consultation and prescription fees are ¥0, and an English medical certificate is free. English, Chinese and Korean are all OK. Tax-free purchase is not possible. Closed Mondays and Tuesdays. Directly connected to Odori Station, exit 26 (0 minutes on foot).",
+          "ko": "마운자로 가격, 세금 포함, 1개월분(4펜): 2.5mg 13,000엔, 5mg 24,000엔, 7.5mg 35,000엔, 10mg 46,000엔. 3개월분(12펜): 2.5mg 33,000엔, 5mg 64,000엔, 7.5mg 92,000엔, 10mg 124,000엔. 첫 달 한정 세트: 2.5mg 4펜 12,000엔. 초진료·진찰료·처방료는 0엔이며 영문 진단서는 무료입니다. 영어·중국어·한국어 모두 가능합니다. 면세 구매는 할 수 없습니다. 휴진일은 월요일과 화요일입니다. 오도리역 26번 출구와 바로 연결(도보 0분)됩니다.",
+          "es": "Precio de Mounjaro, impuestos incluidos, 1 mes (4 plumas): 2,5 mg ¥13.000, 5 mg ¥24.000, 7,5 mg ¥35.000, 10 mg ¥46.000. 3 meses (12 plumas): 2,5 mg ¥33.000, 5 mg ¥64.000, 7,5 mg ¥92.000, 10 mg ¥124.000. Set del primer mes: 2,5 mg 4 plumas ¥12.000. La primera visita, la consulta y la receta cuestan ¥0, y el certificado médico en inglés es gratuito. Se atiende en inglés, chino y coreano. No es posible la compra libre de impuestos. Cerrado lunes y martes. Conectada directamente con la estación Odori, salida 26 (0 minutos a pie).",
+          "de": "Mounjaro-Preis, inkl. Steuern, 1 Monat (4 Pens): 2,5 mg ¥13.000, 5 mg ¥24.000, 7,5 mg ¥35.000, 10 mg ¥46.000. 3 Monate (12 Pens): 2,5 mg ¥33.000, 5 mg ¥64.000, 7,5 mg ¥92.000, 10 mg ¥124.000. Set für den ersten Monat: 2,5 mg 4 Pens ¥12.000. Erstbesuch, Beratung und Verschreibung kosten ¥0, ein englisches ärztliches Attest ist kostenlos. Englisch, Chinesisch und Koreanisch sind möglich. Steuerfreier Einkauf ist nicht möglich. Montags und dienstags geschlossen. Direkt an der Station Odori, Ausgang 26 (0 Gehminuten)."
+        }
+      },
+      "walkIn": "unknown",
+      "reservationOnly": false,
+      "walkInSource": "https://www.odoripark-mensclinic.com/mounjaro/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "sapporo-lab-clinic",
+      "name": "Lab.clinic Sapporo Odori",
+      "nameJa": "Lab.clinic札幌",
+      "nameKo": "Lab.clinic 삿포로 오도리",
+      "city": "Sapporo",
+      "area": "Odori",
+      "address": "9F Create Bldg, Minami 1-jo Nishi 4-chome 7-1, Chuo-ku, Sapporo, Hokkaido 060-0061",
+      "addressJa": "〒060-0061 北海道札幌市中央区南1条西4丁目7-1 クリエイトビル9階",
+      "phone": "+81-11-206-9030",
+      "website": "https://lab-cl.com/ko/mounjaro/",
+      "lat": 43.058609,
+      "lng": 141.351791,
+      "pinAccuracy": "block",
+      "pinSource": "GSI address search for official address (北海道札幌市中央区南一条西四丁目７番地)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://lab-cl.com/ko/mounjaro/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 1,
+            "jpy": 4000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 16000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 8,
+            "jpy": 32000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 48000
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 8000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 32000
+          },
+          {
+            "doseMg": "5",
+            "pens": 8,
+            "jpy": 64000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 96000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 13200
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": false,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://lab-cl.com/ko/mounjaro/"
+      },
+      "importantInfoSource": "https://lab-cl.com/ko/mounjaro/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Same prices for people living in Japan and abroad, tax included: 2.5 mg ¥4,000 per pen, 5 mg ¥8,000, 7.5 mg ¥13,200. 4 pens: 2.5 mg ¥16,000, 5 mg ¥32,000; 8 pens: ¥32,000 / ¥64,000; 12 pens: ¥48,000 / ¥96,000. Consultation fee ¥0. English prescription certificate ¥2,000. Walk-ins are accepted during opening hours; booking is faster. Open Mon–Fri 10:00–13:00 and 14:00–21:00; Sat, Sun and holidays 10:00–13:00 and 14:00–19:00 (irregular closing days, check the clinic page).",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Same prices for people living in Japan and abroad, tax included: 2.5 mg ¥4,000 per pen, 5 mg ¥8,000, 7.5 mg ¥13,200. 4 pens: 2.5 mg ¥16,000, 5 mg ¥32,000; 8 pens: ¥32,000 / ¥64,000; 12 pens: ¥48,000 / ¥96,000. Consultation fee ¥0. English prescription certificate ¥2,000. Walk-ins are accepted during opening hours; booking is faster. Open Mon–Fri 10:00–13:00 and 14:00–21:00; Sat, Sun and holidays 10:00–13:00 and 14:00–19:00 (irregular closing days, check the clinic page).",
+          "ko": "일본 거주자와 해외 거주자 모두 같은 요금이며 세금 포함입니다. 마운자로 1펜당 2.5mg 4,000엔, 5mg 8,000엔, 7.5mg 13,200엔. 4펜: 2.5mg 16,000엔, 5mg 32,000엔; 8펜: 32,000엔 / 64,000엔; 12펜: 48,000엔 / 96,000엔. 진찰료 0엔. 영문 처방 증명서 2,000엔. 예약 없이 진료 시간 안에 방문할 수 있으며, 예약하면 더 빠릅니다. 진료 시간 월~금 10:00–13:00, 14:00–21:00; 토·일·공휴일 10:00–13:00, 14:00–19:00(휴진일은 부정기이므로 클리닉 페이지를 확인하세요).",
+          "es": "Mismos precios para residentes en Japón y en el extranjero, impuestos incluidos: Mounjaro 2,5 mg ¥4.000 por pluma, 5 mg ¥8.000, 7,5 mg ¥13.200. 4 plumas: 2,5 mg ¥16.000, 5 mg ¥32.000; 8 plumas: ¥32.000 / ¥64.000; 12 plumas: ¥48.000 / ¥96.000. Consulta ¥0. Certificado de receta en inglés ¥2.000. Se atiende sin cita en horario de apertura; con reserva es más rápido. Horario: lun–vie 10:00–13:00 y 14:00–21:00; sáb, dom y festivos 10:00–13:00 y 14:00–19:00 (los días de cierre son irregulares; consulta la página de la clínica).",
+          "de": "Gleiche Preise für Personen in Japan und im Ausland, inkl. Steuern: Mounjaro 2,5 mg ¥4.000 pro Pen, 5 mg ¥8.000, 7,5 mg ¥13.200. 4 Pens: 2,5 mg ¥16.000, 5 mg ¥32.000; 8 Pens: ¥32.000 / ¥64.000; 12 Pens: ¥48.000 / ¥96.000. Beratung ¥0. Englisches Rezeptzertifikat ¥2.000. Ohne Termin zu den Öffnungszeiten möglich; mit Termin geht es schneller. Öffnungszeiten: Mo–Fr 10:00–13:00 und 14:00–21:00; Sa, So und Feiertage 10:00–13:00 und 14:00–19:00 (unregelmäßige Schließtage, bitte auf der Klinikseite prüfen)."
+        }
+      },
+      "walkIn": "yes-reserve-recommended",
+      "walkInSource": "https://lab-cl.com/ko/mounjaro/",
+      "walkInChecked": "2026-12-10",
+      "walkInQuote": "예약 없이 진료 시간 안에 바로 오셔도 됩니다. 예약하시면 더 빠르게 진료받으실 수 있습니다.",
+      "walkInQuoteLang": "ko",
+      "walkInQuoteEn": "You can come straight in during opening hours without a reservation. Booking gets you seen faster."
+    },
+    {
+      "id": "sapporo-kosei-stress-care",
+      "name": "Sapporo Kosei Stress Care Clinic",
+      "nameJa": "札幌光星ストレスケアクリニック",
+      "nameKo": "삿포로 고세이 스트레스케어 클리닉",
+      "city": "Sapporo",
+      "area": "Higashi-ku (Kita 12-jo)",
+      "address": "3F Medical Center Kosei, Kita 12-jo Higashi 7-chome 1-35, Higashi-ku, Sapporo, Hokkaido 065-0012",
+      "addressJa": "〒065-0012 札幌市東区北12条東7丁目1-35 メディカルセンター光星3F",
+      "phone": "011-776-7071",
+      "nearestStation": {
+        "name": "Higashi-kuyakusho-mae Station (Toho Line)",
+        "nameJa": "東区役所前駅（東豊線）",
+        "exit": "Exit 4",
+        "walk": "2 minutes on foot toward the ward office",
+        "source": "https://sapporo-stress.com/"
+      },
+      "website": "https://sapporo-stress.com/",
+      "lat": 43.076908,
+      "lng": 141.363846,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (北海道札幌市東区北十二条東七丁目１番３５号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://sapporo-stress.com/wp-content/uploads/2026/07/%E5%8C%BB%E7%99%82%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 14000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 26400
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "price": "https://sapporo-stress.com/wp-content/uploads/2026/07/%E5%8C%BB%E7%99%82%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf",
+        "clinic": "https://sapporo-stress.com/"
+      },
+      "importantInfoSource": "https://sapporo-stress.com/wp-content/uploads/2026/07/%E5%8C%BB%E7%99%82%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88%E3%83%AA%E3%83%BC%E3%83%95%E3%83%AC%E3%83%83%E3%83%88.pdf",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": false,
+      "priceNote": "Medical diet clinic run by a psychosomatic and psychiatric clinic. Mounjaro price for 4 weeks (4 pens): 2.5 mg ¥3,500 × 4 = ¥14,000, 5 mg ¥6,600 × 4 = ¥26,400. No first-visit or revisit fee. Booking is by phone only: 011-776-7071. 2 minutes on foot from exit 4 of Higashi-kuyakusho-mae Station (Toho Line).",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Medical diet clinic run by a psychosomatic and psychiatric clinic. Mounjaro price for 4 weeks (4 pens): 2.5 mg ¥3,500 × 4 = ¥14,000, 5 mg ¥6,600 × 4 = ¥26,400. No first-visit or revisit fee. Booking is by phone only: 011-776-7071. 2 minutes on foot from exit 4 of Higashi-kuyakusho-mae Station (Toho Line).",
+          "ko": "심료내과·정신과 클리닉이 운영하는 의료 다이어트 외래입니다. 마운자로 4주분(4펜) 가격: 2.5mg 3,500엔 × 4 = 14,000엔, 5mg 6,600엔 × 4 = 26,400엔. 초진료·재진료는 없습니다. 예약은 전화로만 받습니다: 011-776-7071. 도호선 히가시쿠야쿠쇼마에역 4번 출구에서 도보 2분.",
+          "es": "Consulta de dieta médica dentro de una clínica de psicosomática y psiquiatría. Precio de Mounjaro para 4 semanas (4 plumas): 2,5 mg ¥3.500 × 4 = ¥14.000, 5 mg ¥6.600 × 4 = ¥26.400. Sin tarifa de primera visita ni de revisita. Solo se reserva por teléfono: 011-776-7071. A 2 minutos a pie de la salida 4 de la estación Higashi-kuyakusho-mae (línea Toho).",
+          "de": "Medizinische Diätsprechstunde einer psychosomatischen und psychiatrischen Klinik. Mounjaro-Preis für 4 Wochen (4 Pens): 2,5 mg ¥3.500 × 4 = ¥14.000, 5 mg ¥6.600 × 4 = ¥26.400. Keine Gebühr für Erst- oder Folgebesuch. Termine nur telefonisch: 011-776-7071. 2 Gehminuten vom Ausgang 4 der Station Higashi-kuyakusho-mae (Toho-Linie)."
+        }
+      },
+      "walkIn": "unknown",
+      "walkInSource": "https://sapporo-stress.com/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "koyomi-online",
+      "name": "Koyomi Clinic (online)",
+      "nameJa": "こよみクリニック",
+      "nameKo": "코요미 클리닉 (온라인)",
+      "city": "Online",
+      "website": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": "month",
+            "jpy": 7500
+          },
+          {
+            "doseMg": "5",
+            "pens": "month",
+            "jpy": 16500
+          },
+          {
+            "doseMg": "7.5",
+            "pens": "month",
+            "jpy": 25000
+          },
+          {
+            "doseMg": "10",
+            "pens": "month",
+            "jpy": 41000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": "month",
+            "jpy": 51000
+          },
+          {
+            "doseMg": "15",
+            "pens": "month",
+            "jpy": 59000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 21000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 48000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 73500
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 121500
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 151500
+          }
+        ],
+        "tax": true,
+        "consult": null
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "hotel",
+          "label": "Hotel delivery"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "yes",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
+        "visitorsGuide": "https://koyomi-clinic.com/blogs/news/%e9%9f%93%e5%9b%bd%e3%81%8b%e3%82%89%e6%9d%a5%e6%97%a5%e3%81%97-%e3%81%94%e8%b3%bc%e5%85%a5%e3%82%92%e6%a4%9c%e8%a8%8e%e3%81%95%e3%82%8c%e3%82%8b%e6%96%b9%e3%81%b8%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85"
+      },
+      "importantInfoSource": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": true,
+      "priceNote": "Online consultation only. Mounjaro price, tax included: 1 month: 2.5 mg ¥7,500, 5 mg ¥16,500, 7.5 mg ¥25,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥21,000, 5 mg ¥48,000, 7.5 mg ¥73,500, 10 mg ¥121,500, 12.5 mg ¥151,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Online consultation only. Mounjaro price, tax included: 1 month: 2.5 mg ¥7,500, 5 mg ¥16,500, 7.5 mg ¥25,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥21,000, 5 mg ¥48,000, 7.5 mg ¥73,500, 10 mg ¥121,500, 12.5 mg ¥151,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
+          "ko": "온라인 진료만 가능합니다. 마운자로 가격, 세금 포함: 1개월분: 2.5mg 7,500엔, 5mg 16,500엔, 7.5mg 25,000엔, 10mg 41,000엔, 12.5mg 51,000엔, 15mg 59,000엔. 3개월분: 2.5mg 21,000엔, 5mg 48,000엔, 7.5mg 73,500엔, 10mg 121,500엔, 12.5mg 151,500엔. 진료는 일본어, 영어, 중국어로 합니다. 일본 내 호텔이나 야마토 영업소로 받을 수 있으며, 진료 후 영업일 기준 약 3일 뒤 도쿄에서 발송합니다. 휴진일은 수요일·일요일·공휴일입니다.",
+          "es": "Solo consulta online. Precio de Mounjaro, impuestos incluidos: 1 mes: 2,5 mg ¥7.500, 5 mg ¥16.500, 7,5 mg ¥25.000, 10 mg ¥41.000, 12,5 mg ¥51.000, 15 mg ¥59.000. 3 meses: 2,5 mg ¥21.000, 5 mg ¥48.000, 7,5 mg ¥73.500, 10 mg ¥121.500, 12,5 mg ¥151.500. Las consultas son en japonés, inglés o chino. Se puede enviar a un hotel en Japón o a una oficina de Yamato; se envía desde Tokio unos 3 días hábiles después de la consulta. Cerrado miércoles, domingos y festivos.",
+          "de": "Nur Online-Beratung. Mounjaro-Preis, inkl. Steuern: 1 Monat: 2,5 mg ¥7.500, 5 mg ¥16.500, 7,5 mg ¥25.000, 10 mg ¥41.000, 12,5 mg ¥51.000, 15 mg ¥59.000. 3 Monate: 2,5 mg ¥21.000, 5 mg ¥48.000, 7,5 mg ¥73.500, 10 mg ¥121.500, 12,5 mg ¥151.500. Beratung auf Japanisch, Englisch oder Chinesisch. Lieferung an ein Hotel in Japan oder an eine Yamato-Filiale möglich; Versand aus Tokio etwa 3 Werktage nach der Beratung. Mittwochs, sonntags und an Feiertagen geschlossen."
+        }
+      },
+      "walkIn": "online-only",
+      "reservationOnly": true,
+      "walkInSource": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "megakuri-online",
+      "name": "Megakuri Online Clinic",
+      "nameJa": "メガクリ",
+      "nameKo": "메가쿠리 온라인 클리닉",
+      "city": "Online",
+      "website": "https://megacli.jp/",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://megacli.jp/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": "month",
+            "jpy": 7550
+          },
+          {
+            "doseMg": "5",
+            "pens": "month",
+            "jpy": 16300
+          },
+          {
+            "doseMg": "7.5",
+            "pens": "month",
+            "jpy": 28280
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "online",
+          "label": "Online consult"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://megacli.jp/"
+      },
+      "importantInfoSource": "https://megacli.jp/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": true,
+      "priceNote": "Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
+          "ko": "온라인 진료 전문으로 전국에서 이용할 수 있으며 밤 12시까지 진료합니다. 마운자로 30일분 가격, 세금·진찰료 포함: 2.5mg 7,550엔, 5mg 16,300엔, 7.5mg 28,280엔. 냉장 배송비 2,200엔은 별도입니다(섬 지역은 추가 요금이 있을 수 있음).",
+          "es": "Solo consulta online, disponible en todo el país y hasta medianoche. Precio de Mounjaro para 30 días, impuestos y consulta incluidos: 2,5 mg ¥7.550, 5 mg ¥16.300, 7,5 mg ¥28.280. El envío refrigerado (¥2.200) se cobra aparte (las islas pueden costar más).",
+          "de": "Nur Online-Beratung, landesweit und bis Mitternacht verfügbar. Mounjaro-Preis für 30 Tage, inkl. Steuern und Beratung: 2,5 mg ¥7.550, 5 mg ¥16.300, 7,5 mg ¥28.280. Kühlversand (¥2.200) wird separat berechnet (Inseln können mehr kosten)."
+        }
+      },
+      "walkIn": "online-only",
+      "reservationOnly": true,
+      "walkInSource": "https://megacli.jp/",
+      "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "mankuri-online",
+      "name": "Mankuri Online Clinic",
+      "nameJa": "マンクリ",
+      "nameKo": "만크리 온라인 클리닉",
+      "city": "Online",
+      "website": "https://mankuri.com/",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-10",
+        "source": "https://mankuri.com/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 11980
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 20880
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 30640
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 39390
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 47790
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 55790
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 31620
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 54980
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 79470
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 102040
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 123710
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 144350
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "online",
+          "label": "Online consult"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "price": "https://mankuri.com/"
+      },
+      "importantInfoSource": "https://mankuri.com/",
+      "lastChecked": "2026-12-10",
+      "onlineOnly": true,
+      "priceNote": "Online consultation only, open 8:00–24:00. Mounjaro price, tax included, consultation and shipping ¥0: 30 days (4 pens) 2.5 mg ¥11,980, 5 mg ¥20,880, 7.5 mg ¥30,640, 10 mg ¥39,390, 12.5 mg ¥47,790, 15 mg ¥55,790; 90 days (12 pens) 2.5 mg ¥31,620, 5 mg ¥54,980, 7.5 mg ¥79,470, 10 mg ¥102,040, 12.5 mg ¥123,710, 15 mg ¥144,350. Longer plans and a first-time coupon (up to ¥3,000 off, via the official LINE account) are also offered.",
+      "notes": {
+        "checked": "2026-12-10",
+        "lang": "en",
+        "gloss": {
+          "en": "Online consultation only, open 8:00–24:00. Mounjaro price, tax included, consultation and shipping ¥0: 30 days (4 pens) 2.5 mg ¥11,980, 5 mg ¥20,880, 7.5 mg ¥30,640, 10 mg ¥39,390, 12.5 mg ¥47,790, 15 mg ¥55,790; 90 days (12 pens) 2.5 mg ¥31,620, 5 mg ¥54,980, 7.5 mg ¥79,470, 10 mg ¥102,040, 12.5 mg ¥123,710, 15 mg ¥144,350. Longer plans and a first-time coupon (up to ¥3,000 off, via the official LINE account) are also offered.",
+          "ko": "온라인 진료 전문이며 8:00~24:00에 진료합니다. 마운자로 가격, 세금 포함, 진찰료·배송비 0엔: 30일분(4펜) 2.5mg 11,980엔, 5mg 20,880엔, 7.5mg 30,640엔, 10mg 39,390엔, 12.5mg 47,790엔, 15mg 55,790엔; 90일분(12펜) 2.5mg 31,620엔, 5mg 54,980엔, 7.5mg 79,470엔, 10mg 102,040엔, 12.5mg 123,710엔, 15mg 144,350엔. 더 긴 플랜과 첫 이용 쿠폰(공식 LINE에서 최대 3,000엔 할인)도 있습니다.",
+          "es": "Solo consulta online, de 8:00 a 24:00. Precio de Mounjaro, impuestos incluidos, consulta y envío ¥0: 30 días (4 plumas) 2,5 mg ¥11.980, 5 mg ¥20.880, 7,5 mg ¥30.640, 10 mg ¥39.390, 12,5 mg ¥47.790, 15 mg ¥55.790; 90 días (12 plumas) 2,5 mg ¥31.620, 5 mg ¥54.980, 7,5 mg ¥79.470, 10 mg ¥102.040, 12,5 mg ¥123.710, 15 mg ¥144.350. También hay planes más largos y un cupón para la primera vez (hasta ¥3.000 de descuento, por la cuenta oficial de LINE).",
+          "de": "Nur Online-Beratung, 8:00–24:00 Uhr. Mounjaro-Preis, inkl. Steuern, Beratung und Versand ¥0: 30 Tage (4 Pens) 2,5 mg ¥11.980, 5 mg ¥20.880, 7,5 mg ¥30.640, 10 mg ¥39.390, 12,5 mg ¥47.790, 15 mg ¥55.790; 90 Tage (12 Pens) 2,5 mg ¥31.620, 5 mg ¥54.980, 7,5 mg ¥79.470, 10 mg ¥102.040, 12,5 mg ¥123.710, 15 mg ¥144.350. Längere Pläne und ein Gutschein für Erstnutzer (bis zu ¥3.000 Rabatt über das offizielle LINE-Konto) gibt es ebenfalls."
+        }
+      },
+      "walkIn": "online-only",
+      "reservationOnly": true,
+      "walkInSource": "https://mankuri.com/",
+      "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2026-12-25",
-  "dataVersion": 10,
+  "pricesCheckedOn": "2026-12-26",
+  "dataVersion": 11,
   "checkedOn": "2026-12-08",
   "schemaVersion": 2
 }
