@@ -12164,16 +12164,16 @@
       "walkIn": "yes",
       "walkInSource": "https://shibuya-hifuka.jp/faq.html",
       "walkInChecked": "2026-12-02",
-      "priceNote": "Checked 4 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. Because of low stock, each person can get up to 1 month for now, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
+      "priceNote": "Checked 11 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. For all doses, the clinic can provide the number of pens you want, but bookings are limited to up to 3 months of Mounjaro. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
       "walkInQuote": "初診の診察はご予約不要です",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "First-visit consultations do not require a reservation.",
       "notes": {
-        "checked": "2026-12-04",
+        "checked": "2026-12-11",
         "lang": "en",
         "gloss": {
-          "en": "Checked 4 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. Because of low stock, each person can get up to 1 month for now, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
-          "ko": "2026년 12월 4일 확인. 1개월(4펜) 기준, 세금 포함. 진찰료 1,100엔 별도, 온라인 처방은 냉장 배송비 2,200엔 추가. 재고 사정으로 당분간 모든 용량 1인 1개월분까지만 처방합니다. 같은 성분(티르제파타이드)의 젭바운드로 순차 전환 중입니다.",
+          "en": "Checked 11 Dec 2026. Price per month (4 pens), tax included. Consultation ¥1,100 extra; online orders add ¥2,200 cold shipping. For all doses, the clinic can provide the number of pens you want, but bookings are limited to up to 3 months of Mounjaro. The clinic is gradually switching to Zepbound (same medicine, tirzepatide).",
+          "ko": "2026년 12월 11일 확인. 1개월(4펜) 기준, 세금 포함. 진찰료 1,100엔 별도, 온라인 처방은 냉장 배송비 2,200엔 추가. 모든 용량에서 원하는 개수를 낼 수 있지만, 예약 시 마운자로는 최대 3개월분까지입니다. 같은 성분(티르제파타이드)의 젭바운드로 순차 전환 중입니다.",
           "es": "Comprobado el 4 dic 2026. Precio por mes (4 plumas), impuestos incluidos. Consulta ¥1.100 extra; los pedidos online añaden ¥2.200 de envío en frío. Por falta de existencias, de momento cada persona puede obtener hasta 1 mes, en cualquier dosis. La clínica está pasando poco a poco a Zepbound (mismo medicamento, tirzepatida).",
           "de": "Geprüft am 4. Dez. 2026. Preis pro Monat (4 Pens), inkl. Steuer. Beratung ¥1.100 extra; bei Online-Bestellungen kommen ¥2.200 für den Kühlversand hinzu. Wegen knapper Bestände kann jede Person vorerst nur 1 Monat erhalten, in jeder Dosis. Die Klinik stellt schrittweise auf Zepbound um (dasselbe Arzneimittel, Tirzepatid)."
         }
@@ -27428,8 +27428,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2026-12-29",
-  "dataVersion": 14,
+  "pricesCheckedOn": "2026-12-30",
+  "dataVersion": 15,
   "checkedOn": "2026-12-11",
   "schemaVersion": 2
 }

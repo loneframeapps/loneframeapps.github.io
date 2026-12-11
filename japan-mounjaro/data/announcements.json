@@ -799,6 +799,23 @@
           "body": "CKK Online Clinic nimmt vorübergehend keine neuen Buchungen mit Beratungsfragebogen mehr an. Personen, die bereits einen Fragebogen eingereicht haben, werden der Reihe nach kontaktiert. Nachbestellungen werden weiterhin wie gewohnt angenommen."
         }
       }
+    },
+    {
+      "id": "2026-12-11-shibuya-oshima-3months",
+      "date": "2026-12-11",
+      "at": "2026-12-11T19:37:00+09:00",
+      "type": "stock",
+      "clinicId": "oshima-shibuya",
+      "text": {
+        "en": {
+          "title": "Shibuya Ekimae Oshima Dermatology: Mounjaro bookings are limited to up to 3 months",
+          "body": "Shibuya Ekimae Oshima Dermatology can provide the number of Mounjaro pens you want, for all doses. When you book, the prescription is limited to up to 3 months."
+        },
+        "ko": {
+          "title": "시부야역앞 오시마 피부과: 예약 시 마운자로는 최대 3개월분까지",
+          "body": "시부야역앞 오시마 피부과는 모든 용량에서 원하는 개수의 마운자로를 낼 수 있습니다. 예약할 때는 최대 3개월분까지 처방합니다."
+        }
+      }
     }
   ]
 }
