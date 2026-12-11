@@ -7645,7 +7645,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "（完全予約制）",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "(Completely by reservation)"
+      "walkInQuoteEn": "(Completely by reservation)",
+      "notes": {
+        "checked": "2026-12-01",
+        "lang": "en",
+        "gloss": {
+          "en": "Inbound price: 1 box = 2 pens (5 mg 11,000 per box, so 22,000 for 4 pens; 6 boxes/12 pens 64,000). The cheaper subscription plan is for Japan residents only. Shipping from 2,200. The clinic says Sunday and Japanese-holiday afternoons are especially likely to be out of stock (clinic page, checked 2 Dec 2026).",
+          "ko": "방문객 가격: 1상자 = 2펜(5mg 1상자 11,000, 따라서 4펜 22,000; 6상자/12펜 64,000). 더 저렴한 정기 구독 플랜은 일본 거주자 전용입니다. 배송비는 2,200부터입니다. 클리닉은 일요일과 일본 공휴일 오후에 특히 재고가 소진되기 쉽다고 안내합니다(클리닉 페이지, 2026년 12월 2일 확인)."
+        }
+      }
     },
     {
       "id": "osaka-saclinic",
@@ -20654,7 +20662,15 @@
       "walkInSource": "https://www.kajiyama-clinic.com/?page_id=3301",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "Walk-in visits during reception hours are accepted",
-      "walkInQuoteLang": "en"
+      "walkInQuoteLang": "en",
+      "notes": {
+        "checked": "2026-12-01",
+        "lang": "en",
+        "gloss": {
+          "en": "Visitor price: 5 mg 4 pens 30,000 (two 2-pen boxes at 15,000 each; 16,000 for a single box, 14,000 per box for 4-5 boxes, 13,500 for 6 or more). Notes: BMI 33 or higher (measured at the clinic) 5 mg 4 weeks 20,000; BMI 30-32.9 24,000. First-visit special 5 mg 4 weeks 22,000 (up to 2 boxes). First consultation 2,200.",
+          "ko": "방문객 가격: 5mg 4펜 30,000(2펜 상자 2개, 각 15,000; 1상자는 16,000, 4~5상자는 상자당 14,000, 6상자 이상은 13,500). 참고: BMI 33 이상(클리닉에서 측정) 5mg 4주분 20,000; BMI 30~32.9는 24,000. 첫 방문 특가 5mg 4주분 22,000(최대 2상자). 초진료 2,200."
+        }
+      }
     },
     {
       "id": "pococli-online",
@@ -20777,7 +20793,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "マンジャロ専門オンラインクリニック",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Mounjaro-specialist online clinic."
+      "walkInQuoteEn": "Mounjaro-specialist online clinic.",
+      "notes": {
+        "checked": "2026-11-24",
+        "lang": "en",
+        "gloss": {
+          "en": "Online service (operator Zuiyoin Co., Ltd.) with partner clinic Liv Clinic, which prescribes and ships. 5 mg 4 pens 20,300 single purchase (subscription 19,700). Shipping included per the legal notice.",
+          "ko": "온라인 서비스(운영사 즈이요인 주식회사)로, 제휴 클리닉인 리브 클리닉이 처방하고 배송합니다. 5mg 4펜 단품 구매 20,300(정기 구독 19,700). 법적 고지(특정상거래법 표기)에 따르면 배송비 포함."
+        }
+      }
     },
     {
       "id": "sapporo-yuushin",
@@ -20977,7 +21001,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "平日：予約優先（予約なしでも受診できますが、ご予約が埋まっている日は数時間お待ちいただくことがあります）",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Weekdays: reservation priority (you can be seen without one, but on fully booked days you may wait several hours)."
+      "walkInQuoteEn": "Weekdays: reservation priority (you can be seen without one, but on fully booked days you may wait several hours).",
+      "notes": {
+        "checked": "2026-12-02",
+        "lang": "en",
+        "gloss": {
+          "en": "Online orders add shipping: ¥2,500 (¥3,300 to Kansai, Chugoku, Shikoku, Kyushu and Okinawa); ¥3,500 / ¥5,000 when the order is 13 pens or more. No shipping for in-clinic pickup. If you only want 4 pens of Mounjaro, visit the clinic in person. Consultation ¥0 if your medicine and dose are already decided, ¥5,500 if you want advice.",
+          "ko": "온라인 주문은 배송비가 추가됩니다: ¥2,500(간사이·주고쿠·시코쿠·규슈·오키나와는 ¥3,300). 주문이 13펜 이상이면 ¥3,500 / ¥5,000입니다. 클리닉 수령은 배송비가 없습니다. 마운자로 4펜만 원하면 클리닉을 직접 방문하세요. 약과 용량이 이미 정해져 있으면 진찰료 ¥0, 상담을 원하면 ¥5,500입니다."
+        }
+      }
     },
     {
       "id": "shime-nakagawa",
@@ -21129,7 +21161,15 @@
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://koyama-naika.com/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "checked": "2026-12-01",
+        "lang": "en",
+        "gloss": {
+          "en": "Official per-pen prices, tax included. The previous 5 mg × 4 pens total of ¥17,200 is no longer listed as a pack (it was 4 × ¥4,300). First-visit consult ¥3,000 is extra (return visit ¥1,000).",
+          "ko": "공식 1펜 가격, 세금 포함. 이전의 5mg × 4펜 합계 ¥17,200은 더 이상 묶음으로 표시되지 않습니다(4 × ¥4,300이었음). 초진 진찰료 ¥3,000은 별도입니다(재진 ¥1,000)."
+        }
+      }
     },
     {
       "id": "yonago-tominaga-otani",
@@ -21314,7 +21354,15 @@
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://shinjyuku-clinic.jp/feveroutpatient",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "checked": "2026-12-01",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro is no longer mentioned on the official self-pay page or the clinic homepage as of 2026-12-01, so the previously listed 5 mg prices have been removed.",
+          "ko": "2026년 12월 1일 기준 공식 자유진료 페이지와 클리닉 홈페이지에서 마운자로가 더 이상 언급되지 않아, 이전에 표시되던 5mg 가격을 삭제했습니다."
+        }
+      }
     },
     {
       "id": "tokyo-okachi",
@@ -21756,7 +21804,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "予約制ではありませんので、診療時間内に、直接ご来院ください",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "It is not by reservation, so please come directly during consultation hours."
+      "walkInQuoteEn": "It is not by reservation, so please come directly during consultation hours.",
+      "notes": {
+        "checked": "2026-12-01",
+        "lang": "en",
+        "gloss": {
+          "en": "Official prices are per pen, tax included. A monthly estimate on the same page for the introductory 2.5 mg dose is first-visit fee + ¥12,000 and up (4 weekly injections); the first-visit fee amount is not stated. The previous 4-pen totals matched 4 × these per-pen prices.",
+          "ko": "공식 가격은 1펜 기준이며 세금 포함입니다. 같은 페이지에 있는 입문 용량 2.5mg의 월 예상액은 초진료 + ¥12,000 이상입니다(주 1회 주사 4회). 초진료 금액은 나와 있지 않습니다. 이전의 4펜 합계는 이 1펜 가격의 4배와 같았습니다."
+        }
+      }
     },
     {
       "id": "shime-mirai-stc",
@@ -22146,7 +22202,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-higashi-shinsaibashi",
@@ -22254,7 +22318,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The official site says this second Shinsaibashi location is not separately selectable in the booking form yet; from 2026-12-03, Shinsaibashi bookings may be assigned here.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다. 공식 사이트에 따르면 이 두 번째 신사이바시 지점은 아직 예약 양식에서 따로 선택할 수 없으며, 2026년 12월 3일부터 신사이바시 예약이 이곳으로 배정될 수 있습니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-umeda",
@@ -22362,7 +22434,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-tennoji",
@@ -22470,7 +22550,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kyoto",
@@ -22578,7 +22666,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kobe-sannomiya",
@@ -22686,7 +22782,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-tenjin",
@@ -22795,7 +22899,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kokura",
@@ -22903,7 +23015,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-shibuya",
@@ -23011,7 +23131,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-ikebukuro",
@@ -23119,7 +23247,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-ikebukuro-west",
@@ -23227,7 +23363,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-ueno",
@@ -23335,7 +23479,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-ginza",
@@ -23443,7 +23595,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kawasaki",
@@ -23551,7 +23711,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-yokohama",
@@ -23659,7 +23827,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app. The partner clinic is on the 6th floor of the same building as Yokohama TA Clinic (9th floor); they are different clinics.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다. 제휴 클리닉은 요코하마 TA 클리닉(9층)과 같은 건물의 6층에 있으며, 서로 다른 클리닉입니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-chiba",
@@ -23767,7 +23943,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-nagoya",
@@ -23875,7 +24059,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-sapporo",
@@ -23983,7 +24175,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-naha",
@@ -24091,7 +24291,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-sendai",
@@ -24199,7 +24407,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-aomori",
@@ -24307,7 +24523,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-takasaki",
@@ -24415,7 +24639,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kanazawa",
@@ -24523,7 +24755,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-shizuoka",
@@ -24631,7 +24871,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-hiroshima",
@@ -24739,7 +24987,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kumamoto",
@@ -24847,7 +25103,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-kagoshima",
@@ -24955,7 +25219,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-takamatsu",
@@ -25063,7 +25335,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-matsuyama",
@@ -25171,7 +25451,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "slim-clinic-nagasaki",
@@ -25318,7 +25606,15 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "예약제로 운영하고 있어서, 방문 전에 홈페이지에서 예약해 주세요",
       "walkInQuoteLang": "ko",
-      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult."
+      "walkInQuoteEn": "We run by reservation, so please book on the website before visiting. Without a reservation, prescribing is difficult.",
+      "notes": {
+        "checked": "2026-12-08",
+        "lang": "en",
+        "gloss": {
+          "en": "Official Slim Clinic booking prices for visits from 2026-12-11, tax included. Already booked visits are charged by the visit date. 1 month = 4 pens (once weekly). A lower monthly rate applies for 2–5 month and 6 month bookings (see the official price table). If a prescription is issued, the consult fee is ¥0; if not, the consult fee is ¥5,500. Dose and duration are decided by the doctor. An optional prescription certificate is ¥3,300 (English available). These prices apply to bookings made through Slim Clinic; the clinic sign shows the partner clinic name. Korean booking, questionnaire and chat; Korean customers are seen in person only (no online consult). In the exam room, the official site says guidance is given with a translation app.",
+          "ko": "슬림클리닉 공식 예약 가격이며, 2026년 12월 11일 방문분부터 적용됩니다(세금 포함). 이미 예약한 방문은 방문일에 따라 요금이 적용됩니다. 1개월 = 4펜(주 1회). 2–5개월 및 6개월 예약에는 더 낮은 월 요금이 적용됩니다(공식 가격표 참고). 처방이 나오면 진찰료는 ¥0이고, 처방이 나오지 않으면 진찰료는 ¥5,500입니다. 용량과 기간은 의사가 결정합니다. 선택 사항인 처방 증명서는 ¥3,300입니다(영문 가능). 이 가격은 슬림클리닉을 통해 예약한 경우에 적용되며, 클리닉 간판에는 제휴 클리닉 이름이 표시됩니다. 예약·문진·채팅은 한국어로 진행되며, 한국 고객은 대면 진료만 가능합니다(온라인 진료 없음). 공식 사이트에 따르면 진료실에서는 번역 앱으로 안내합니다."
+        }
+      }
     },
     {
       "id": "ekimae-fujita-ama",
@@ -27428,8 +27724,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2026-12-30",
-  "dataVersion": 15,
+  "pricesCheckedOn": "2026-12-31",
+  "dataVersion": 16,
   "checkedOn": "2026-12-11",
   "schemaVersion": 2
 }
