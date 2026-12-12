@@ -9972,7 +9972,7 @@
           ]
         ],
         "notes": [],
-        "source": "https://clinic-ginza.com/ja/clinic/"
+        "source": "https://japannetclinic.com/"
       },
       "price": {
         "listed": true,
@@ -27751,8 +27751,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-02",
-  "dataVersion": 18,
+  "pricesCheckedOn": "2027-01-03",
+  "dataVersion": 19,
   "checkedOn": "2026-12-12",
   "schemaVersion": 2
 }
