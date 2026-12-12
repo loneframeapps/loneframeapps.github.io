@@ -816,6 +816,23 @@
           "body": "시부야역앞 오시마 피부과는 모든 용량에서 원하는 개수의 마운자로를 낼 수 있습니다. 예약할 때는 최대 3개월분까지 처방합니다."
         }
       }
+    },
+    {
+      "id": "2026-12-12-beauty-on-ginza-reopen",
+      "date": "2026-12-12",
+      "at": "2026-12-12T15:50:00+09:00",
+      "type": "stock",
+      "clinicId": "beauty-on-ginza",
+      "text": {
+        "en": {
+          "title": "Beauty On Clinic Ginza: Mounjaro bookings reopen for Dec 25 pickups, up to 3 months per person",
+          "body": "Beauty On Clinic Ginza (Japan Net Clinic) takes new Mounjaro bookings again for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg, while each dose lasts). Walk-ins start Dec 24. Each person can get up to 3 months (12 pens) at a time. New 3-month price: 2.5 mg ¥46,688 for the medicine, plus consultation ¥7,260 and English prescription ¥7,370. Shipping to Tsushima is still paused. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "뷰티온 클리닉 긴자: 12월 25일 수령분부터 마운자로 예약 재개, 1인당 최대 3개월분까지",
+          "body": "뷰티온 클리닉 긴자(재팬넷클리닉)는 12월 25일 수령분부터 마운자로 신규 예약을 다시 받습니다(2.5mg, 5mg, 7.5mg, 10mg, 15mg. 각 용량은 재고가 있는 동안). 예약 없이 방문하는 것은 12월 24일부터입니다. 1인당 한 번에 최대 3개월분(12펜)까지 받을 수 있습니다. 새 3개월 가격: 2.5mg 약값 46,688엔, 진찰료 7,260엔과 영문 처방전 7,370엔 별도. 대마도 발송은 계속 일시 중단입니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }

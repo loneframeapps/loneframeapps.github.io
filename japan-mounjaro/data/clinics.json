@@ -9975,18 +9975,43 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-12",
         "source": "https://japannetclinic.com/ja/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
-            "pens": 1,
-            "jpy": 2882
+            "pens": 12,
+            "jpy": 46688
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 99333
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 115830
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 127710
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 163350
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 184140
           }
         ],
         "tax": true,
-        "consult": 3630,
-        "bulk": 12
+        "consult": 7260,
+        "shipping": 3300
       },
       "reservationOnly": false,
       "visitModes": [
@@ -10032,20 +10057,20 @@
         "howItWorks": "https://japannetclinic.com/ja/mounjaro/"
       },
       "importantInfoSource": "https://japannetclinic.com/ja/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-12",
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://japannetclinic.com/ja/mounjaro/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "ご予約なしのご来院も可能です",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "Visits without a reservation are also possible.",
-      "priceNote": "New bookings for 2.5 mg, 5 mg and 7.5 mg Mounjaro are temporarily paused. 10 mg, 12.5 mg and 15 mg can still be booked. New in-person bookings and shipping to Tsushima are also temporarily paused. Restock of the paused doses is expected around the end of December, but the date is not confirmed. Stock will be refilled. Please check the clinic's website for updates.",
+      "priceNote": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima is temporarily paused.",
       "notes": {
-        "checked": "2026-12-09",
+        "checked": "2026-12-12",
         "lang": "en",
         "gloss": {
-          "en": "New bookings for 2.5 mg, 5 mg and 7.5 mg Mounjaro are temporarily paused. 10 mg, 12.5 mg and 15 mg can still be booked. New in-person bookings and shipping to Tsushima are also temporarily paused. Restock of the paused doses is expected around the end of December, but the date is not confirmed. Stock will be refilled. Please check the clinic's website for updates.",
-          "ko": "마운자로 2.5mg·5mg·7.5mg 신규 예약이 일시 중단되었습니다. 10mg·12.5mg·15mg은 계속 예약할 수 있습니다. 대면 진료 신규 예약과 대마도 발송도 일시 중단입니다. 중단된 용량은 12월 말 재입고 예정이지만 날짜는 확정되지 않았습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
+          "en": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima is temporarily paused.",
+          "ko": "12월 25일 수령분부터 마운자로 신규 예약을 다시 받습니다(2.5mg, 5mg, 7.5mg, 10mg, 15mg. 각 용량은 재고가 소진되면 마감됩니다). 12월 24일부터 예약 없이 방문할 수 있으며, 연말연시에도 진료합니다. 예약 없이 방문하는 경우 용량은 그날의 재고에 따라 달라집니다. 1인당 1회 최대 3개월분(12펜)까지입니다. 대마도 발송은 일시 중단입니다.",
           "es": "Las nuevas reservas de Mounjaro de 2,5 mg, 5 mg y 7,5 mg están temporalmente suspendidas. Las de 10 mg, 12,5 mg y 15 mg se pueden seguir reservando. Las nuevas reservas de consulta presencial y el envío a Tsushima también están temporalmente suspendidos. Se espera que las dosis suspendidas se repongan hacia finales de diciembre, pero la fecha no está confirmada. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
           "de": "Neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg sind vorübergehend pausiert. 10 mg, 12,5 mg und 15 mg können weiterhin gebucht werden. Neue Buchungen für die persönliche Beratung und der Versand nach Tsushima sind ebenfalls vorübergehend pausiert. Die Wiederauffüllung der pausierten Dosierungen wird gegen Ende Dezember erwartet, das Datum ist jedoch nicht bestätigt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
@@ -27724,8 +27749,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2026-12-31",
-  "dataVersion": 16,
-  "checkedOn": "2026-12-11",
+  "pricesCheckedOn": "2027-01-01",
+  "dataVersion": 17,
+  "checkedOn": "2026-12-12",
   "schemaVersion": 2
 }
