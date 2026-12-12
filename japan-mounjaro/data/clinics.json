@@ -9932,44 +9932,46 @@
         "mon": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
         "tue": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
-        "wed": "closed",
+        "wed": [
+          [
+            "10:00",
+            "20:40"
+          ]
+        ],
         "thu": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
         "fri": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
         "sat": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
         "sun": [
           [
             "10:00",
-            "22:00"
+            "20:40"
           ]
         ],
-        "notes": [
-          "lastReception2130",
-          "beautyWedChange"
-        ],
+        "notes": [],
         "source": "https://clinic-ginza.com/ja/clinic/"
       },
       "price": {
@@ -27749,8 +27751,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-01",
-  "dataVersion": 17,
+  "pricesCheckedOn": "2027-01-02",
+  "dataVersion": 18,
   "checkedOn": "2026-12-12",
   "schemaVersion": 2
 }
