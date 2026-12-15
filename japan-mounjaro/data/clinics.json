@@ -1161,7 +1161,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-09",
+        "checked": "2026-12-15",
         "source": "https://ckk-onlineclinic.tokyo/?page_id=16",
         "lines": [
           {
@@ -1266,7 +1266,8 @@
           }
         ],
         "tax": true,
-        "consult": 0
+        "consult": 0,
+        "shipping": 2000
       },
       "reservationOnly": true,
       "visitModes": [
@@ -1300,7 +1301,7 @@
         "clinic": "https://ckk-onlineclinic.tokyo/?page_id=13"
       },
       "importantInfoSource": "https://ckk-onlineclinic.tokyo/?page_id=16",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "priceNote": "CKK Online Clinic has temporarily stopped accepting new consultation-questionnaire bookings. People who already submitted a questionnaire are being contacted in order. Repurchases are still accepted as usual. Supply from January onward is not confirmed yet, so please check the clinic's website for updates. Online-only clinic run by Emi Clinic Todaimae (Bunkyo, Tokyo); the website is in Japanese and Korean. Consults are booked through the clinic's official LINE: you fill in a questionnaire and staff propose a consult date. The consult is by video call with a doctor, one person at a time. Consultation is free. People who don't speak Japanese, and foreign nationals, can use it; a foreign passport is accepted as ID, and a translation app is allowed during the consult. Mounjaro price per pen / 1 month (4 pens), tax included: 2.5 mg ¥1,500 / ¥10,500, 5 mg ¥3,000 / ¥16,000, 7.5 mg ¥4,500 / ¥21,500, 10 mg ¥6,000 / ¥27,500, 12.5 mg ¥7,500 / ¥33,000. 2-month (8 pens) and 3-month (12 pens) plans are also listed. Prices are estimates; the final amount is given on LINE after the consult. Chilled shipping for Mounjaro is ¥2,000 for up to 3 months (¥3,500 to Hokkaido, Okinawa and remote islands, Tsushima excluded), and ¥4,000 for 4–6 months. Optional priority shipping +¥2,000. Delivery to a hotel in Japan is possible; check in advance that the hotel can receive it. Payment is by credit card. The clinic recommends having the consult about 7 days before the day you want to receive the medicine. Orders paid by 12:00 are usually shipped the same day, and delivery is usually the next day or the day after.",
       "notes": {
@@ -5696,7 +5697,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://nagoya-joy-clinic.com/menu/mounjaro",
         "lines": [
           {
@@ -5713,16 +5714,6 @@
             "doseMg": "5",
             "pens": 4,
             "jpy": 22480
-          },
-          {
-            "doseMg": "5",
-            "pens": 8,
-            "jpy": 43580
-          },
-          {
-            "doseMg": "5",
-            "pens": 12,
-            "jpy": 62880
           },
           {
             "doseMg": "7.5",
@@ -5770,7 +5761,7 @@
         "price": "https://nagoya-joy-clinic.com/ko/faq-ko/"
       },
       "importantInfoSource": "https://nagoya-joy-clinic.com/news/mounjaro-korea-travelers/",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "priceNote": "Stopped Mounjaro prescriptions for travelers from Korea. Only bookings and payments completed by Dec 3 are still being delivered. All-in price: consultation, prescription, refrigerated delivery and tax included; English prescription certificate free. Online consultation only after arriving in Japan (passport ID check; no residence card or Japan address needed). Delivery to your hotel or a Yamato office.",
       "walkIn": "online-only",
@@ -6183,7 +6174,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://grand-clinic.com/price02",
         "lines": [
           {
@@ -6218,7 +6209,8 @@
           }
         ],
         "tax": true,
-        "consult": 0
+        "consult": 0,
+        "shipping": 1215
       },
       "reservationOnly": true,
       "visitModes": [
@@ -6242,7 +6234,7 @@
         "access": "https://grand-clinic.com/price02"
       },
       "importantInfoSource": "https://grand-clinic.com/price02",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://grand-clinic.com/about",
@@ -6286,7 +6278,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://tnf-clinic.com/diet-glp/",
         "lines": [
           {
@@ -6298,6 +6290,26 @@
             "doseMg": "5",
             "pens": 4,
             "jpy": 30000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 40000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 50000
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 60000
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 70000
           }
         ],
         "tax": true,
@@ -6325,7 +6337,7 @@
         "access": "https://tnf-clinic.com/diet-glp/"
       },
       "importantInfoSource": "https://tnf-clinic.com/diet-glp/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://tnf-clinic.com/diet-glp/",
@@ -8432,7 +8444,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
         "lines": [
           {
@@ -8471,6 +8483,11 @@
             "jpy": 34980
           },
           {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 94578
+          },
+          {
             "doseMg": "10",
             "pens": 4,
             "jpy": 45980
@@ -8479,6 +8496,26 @@
             "doseMg": "10",
             "pens": 12,
             "jpy": 124278
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 56980
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 153978
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 67980
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 184778
           }
         ],
         "tax": true,
@@ -8511,7 +8548,7 @@
         "access": "https://clarabeautyclinic.jp/sapporo/access/"
       },
       "importantInfoSource": "https://clarabeautyclinic.jp/sapporo/menu/medicine/manjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressJa": "〒060-0806 北海道札幌市北区北6条西4丁目2-7 J1札幌北口ビル 2階",
       "address": "2F J1 Sapporo Kitaguchi Bldg, Kita 6-jo Nishi 4-chome 2-7, Kita-ku, Sapporo",
@@ -8710,7 +8747,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://kisui-clinic.co.jp/",
         "lines": [
           {
@@ -8737,8 +8774,34 @@
             "doseMg": "5",
             "pens": 12,
             "jpy": 67320
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 9900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 100980
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 13200
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 16500
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 19800
           }
-        ]
+        ],
+        "consult": 0
       },
       "reservationOnly": true,
       "visitModes": [
@@ -8761,7 +8824,7 @@
         "mounjaro": "https://kisui-clinic.co.jp/"
       },
       "importantInfoSource": "https://kisui-clinic.co.jp/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -8802,7 +8865,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://revoclinic.jp/plus/menu/medical-diet/",
         "lines": [
           {
@@ -8814,6 +8877,26 @@
             "doseMg": "5",
             "pens": 1,
             "jpy": 14300
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 1,
+            "jpy": 19800
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 27500
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 1,
+            "jpy": 35200
+          },
+          {
+            "doseMg": "15",
+            "pens": 1,
+            "jpy": 42900
           }
         ],
         "tax": true
@@ -8840,7 +8923,7 @@
         "access": "https://revoclinic.jp/plus/menu/medical-diet/"
       },
       "importantInfoSource": "https://revoclinic.jp/plus/menu/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://revoclinic.jp/faq/",
@@ -8986,7 +9069,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://asteria-clinic.jp/price",
         "lines": [
           {
@@ -8998,6 +9081,26 @@
             "doseMg": "5",
             "pens": 4,
             "jpy": 36300
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 48400
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 60500
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 4,
+            "jpy": 72600
+          },
+          {
+            "doseMg": "15",
+            "pens": 4,
+            "jpy": 85400
           }
         ]
       },
@@ -9023,7 +9126,7 @@
         "access": "https://asteria-clinic.jp/price"
       },
       "importantInfoSource": "https://asteria-clinic.jp/price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://asteria-clinic.jp/faq",
@@ -22178,23 +22281,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22202,14 +22335,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22249,7 +22412,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22294,23 +22457,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22318,14 +22511,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22365,7 +22588,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22410,23 +22633,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22434,14 +22687,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22481,7 +22764,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22526,23 +22809,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22550,14 +22863,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22597,7 +22940,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22642,23 +22985,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22666,14 +23039,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22713,7 +23116,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22758,23 +23161,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22782,14 +23215,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22829,7 +23292,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22874,23 +23337,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -22898,14 +23391,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -22946,7 +23469,7 @@
         "map": "https://maps.app.goo.gl/n5xjUrFkMZUjnmNx8"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -22991,23 +23514,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23015,14 +23568,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23062,7 +23645,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23107,23 +23690,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23131,14 +23744,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23178,7 +23821,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23223,23 +23866,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23247,14 +23920,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23294,7 +23997,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23339,23 +24042,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23363,14 +24096,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23410,7 +24173,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23455,23 +24218,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23479,14 +24272,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23526,7 +24349,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23571,23 +24394,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23595,14 +24448,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23642,7 +24525,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23687,23 +24570,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23711,14 +24624,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23758,7 +24701,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23803,23 +24746,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23827,14 +24800,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23874,7 +24877,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -23919,23 +24922,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -23943,14 +24976,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -23990,7 +25053,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24035,23 +25098,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24059,14 +25152,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24106,7 +25229,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24151,23 +25274,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24175,14 +25328,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24222,7 +25405,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24267,23 +25450,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24291,14 +25504,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24338,7 +25581,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24383,23 +25626,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24407,14 +25680,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24454,7 +25757,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24499,23 +25802,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24523,14 +25856,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24570,7 +25933,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24615,23 +25978,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24639,14 +26032,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24686,7 +26109,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24731,23 +26154,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24755,14 +26208,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24802,7 +26285,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24847,23 +26330,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24871,14 +26384,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -24918,7 +26461,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -24963,23 +26506,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -24987,14 +26560,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25034,7 +26637,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -25079,23 +26682,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -25103,14 +26736,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25150,7 +26813,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -25195,23 +26858,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -25219,14 +26912,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25266,7 +26989,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -25311,23 +27034,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -25335,14 +27088,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25382,7 +27165,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -25427,23 +27210,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -25451,14 +27264,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25498,7 +27341,7 @@
         "japaneseHome": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": null,
       "walkIn": "reservation-required",
@@ -25581,23 +27424,53 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://kr.slim-clinic.beauty/#price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 13000
+            "jpy": 11500
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 33600
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 64800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26000
+            "jpy": 23000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 68100
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 133800
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33800
+            "jpy": 32800
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 97200
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 192000
           },
           {
             "doseMg": "10",
@@ -25605,14 +27478,44 @@
             "jpy": 37500
           },
           {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 111600
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 221400
+          },
+          {
             "doseMg": "12.5",
             "pens": 4,
             "jpy": 52000
           },
           {
+            "doseMg": "12.5",
+            "pens": 12,
+            "jpy": 155100
+          },
+          {
+            "doseMg": "12.5",
+            "pens": 24,
+            "jpy": 307800
+          },
+          {
             "doseMg": "15",
             "pens": 4,
             "jpy": 63000
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 188100
+          },
+          {
+            "doseMg": "15",
+            "pens": 24,
+            "jpy": 373800
           }
         ],
         "tax": true,
@@ -25653,7 +27556,7 @@
         "accessJa": "https://slim-clinic.beauty/"
       },
       "importantInfoSource": "https://kr.slim-clinic.beauty/#price",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "phone": "050-2030-6782",
       "walkIn": "reservation-required",
@@ -27608,7 +29511,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://megacli.jp/",
         "lines": [
           {
@@ -27628,7 +29531,8 @@
           }
         ],
         "tax": true,
-        "consult": 0
+        "consult": 0,
+        "shipping": 2200
       },
       "visitModes": [
         "online"
@@ -27643,22 +29547,22 @@
         "prescriptionRequired": "yes",
         "hotelDelivery": "not_stated",
         "refrigerationGuidance": "not_stated",
-        "visitorsAccepted": "not_stated",
+        "visitorsAccepted": "no",
         "onlineConsult": "yes"
       },
       "sources": {
         "price": "https://megacli.jp/"
       },
       "importantInfoSource": "https://megacli.jp/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
-      "priceNote": "Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
+      "priceNote": "From Dec 14, new reception for people living outside Japan is temporarily suspended; people living in Japan can still use the clinic. Overseas residents who finished their consultation by Dec 13 and paid are still shipped; cash-on-delivery orders are shipped only if the consultation was finished by Dec 13 and the parcel is received by Dec 20. Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
-          "ko": "온라인 진료 전문으로 전국에서 이용할 수 있으며 밤 12시까지 진료합니다. 마운자로 30일분 가격, 세금·진찰료 포함: 2.5mg 7,550엔, 5mg 16,300엔, 7.5mg 28,280엔. 냉장 배송비 2,200엔은 별도입니다(섬 지역은 추가 요금이 있을 수 있음).",
+          "en": "From Dec 14, new reception for people living outside Japan is temporarily suspended; people living in Japan can still use the clinic. Overseas residents who finished their consultation by Dec 13 and paid are still shipped; cash-on-delivery orders are shipped only if the consultation was finished by Dec 13 and the parcel is received by Dec 20. Online consultation only, available nationwide, open until midnight. Mounjaro price for 30 days, tax and consultation included: 2.5 mg ¥7,550, 5 mg ¥16,300, 7.5 mg ¥28,280. Chilled delivery ¥2,200 is charged separately (islands may cost more).",
+          "ko": "12월 14일부터 일본 국외에 사는 분의 신규 접수가 일시 중단됩니다. 일본 국내에 사는 분은 계속 이용할 수 있습니다. 12월 13일까지 진료를 마치고 결제한 해외 거주자는 예정대로 발송됩니다. 대금 상환(착불) 주문은 12월 13일까지 진료를 마치고 12월 20일까지 직접 수령하는 경우에만 배송됩니다. 온라인 진료 전문으로 전국에서 이용할 수 있으며 밤 12시까지 진료합니다. 마운자로 30일분 가격, 세금·진찰료 포함: 2.5mg 7,550엔, 5mg 16,300엔, 7.5mg 28,280엔. 냉장 배송비 2,200엔은 별도입니다(섬 지역은 추가 요금이 있을 수 있음).",
           "es": "Solo consulta online, disponible en todo el país y hasta medianoche. Precio de Mounjaro para 30 días, impuestos y consulta incluidos: 2,5 mg ¥7.550, 5 mg ¥16.300, 7,5 mg ¥28.280. El envío refrigerado (¥2.200) se cobra aparte (las islas pueden costar más).",
           "de": "Nur Online-Beratung, landesweit und bis Mitternacht verfügbar. Mounjaro-Preis für 30 Tage, inkl. Steuern und Beratung: 2,5 mg ¥7.550, 5 mg ¥16.300, 7,5 mg ¥28.280. Kühlversand (¥2.200) wird separat berechnet (Inseln können mehr kosten)."
         }
@@ -27784,8 +29688,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-05",
-  "dataVersion": 21,
+  "pricesCheckedOn": "2027-01-06",
+  "dataVersion": 22,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }
