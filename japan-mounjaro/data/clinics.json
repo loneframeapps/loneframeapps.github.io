@@ -17527,7 +17527,7 @@
         "tax": true,
         "consult": 0
       },
-      "reservationOnly": false,
+      "reservationOnly": true,
       "visitModes": [
         "in-person",
         "online"
@@ -17555,15 +17555,23 @@
         "languages": "https://machinoma-naika.com/first.html"
       },
       "importantInfoSource": "https://machinoma-naika.com/medical/mounjaro.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
-      "priceNote": "Official: consult fee 0; in-clinic pickup no shipping; online adds 2,000 yen cool delivery.",
-      "walkIn": "yes-reserve-recommended",
-      "walkInSource": "https://machinoma-naika.com/first.html",
-      "walkInChecked": "2026-12-02",
-      "walkInQuote": "ご予約なしでも受診可能ですが、混雑時はお待ちいただく場合があります。事前予約をおすすめしています",
+      "priceNote": "Mounjaro at CLINIC UP Omori is by appointment only. Booking slots for each week open around 6 PM the day before the week starts and can fill up right away. Stock is limited. Official: consult fee 0; in-clinic pickup no shipping; online adds 2,000 yen cool delivery.",
+      "walkIn": "reservation-required",
+      "walkInSource": "https://x.com/CLINICUP1201/status/2129501101565374487",
+      "walkInChecked": "2026-12-15",
+      "walkInQuote": "マンジャロは完全予約制です",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Possible without a reservation, but you may wait when crowded; advance booking is recommended."
+      "walkInQuoteEn": "Mounjaro is by appointment only.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro at CLINIC UP Omori is by appointment only. Booking slots for each week open around 6 PM the day before the week starts and can fill up right away. Stock is limited.",
+          "ko": "CLINIC UP 오모리의 마운자로는 완전 예약제입니다. 매주 예약 가능 시간은 해당 주가 시작되기 전날 오후 6시쯤 열리며, 열리자마자 마감될 수 있습니다. 재고가 한정되어 있습니다."
+        }
+      }
     },
     {
       "id": "lightmental-shibuya",
@@ -27776,8 +27784,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-04",
-  "dataVersion": 20,
+  "pricesCheckedOn": "2027-01-05",
+  "dataVersion": 21,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }
