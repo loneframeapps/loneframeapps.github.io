@@ -1010,48 +1010,68 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://mirai-medical.clinic/ko/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10000
+            "jpy": 11500
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 18000
+            "jpy": 20000
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 24000
+            "jpy": 28000
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 30000
+            "jpy": 36500
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 27000
+            "jpy": 30000
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 51000
+            "jpy": 55500
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 69000
+            "jpy": 81000
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 87000
+            "jpy": 105000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 24,
+            "jpy": 57000
+          },
+          {
+            "doseMg": "5",
+            "pens": 24,
+            "jpy": 108000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 24,
+            "jpy": 159000
+          },
+          {
+            "doseMg": "10",
+            "pens": 24,
+            "jpy": 207000
           }
         ],
         "tax": null,
@@ -1093,12 +1113,12 @@
         "packages": "https://mirai-medical.clinic/ko/mounjaro-comparison/"
       },
       "importantInfoSource": "https://mirai-medical.clinic/ko/mounjaro/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
-      "priceNote": "Korean-language online clinic for travelers in Japan. Medicine price per 4 pens (1 month): 2.5 mg ¥10,000, 5 mg ¥18,000, 7.5 mg ¥24,000, 10 mg ¥30,000. Cheaper per month on 3-month plans (per 4 pens: ¥9,000 / ¥17,000 / ¥23,000 / ¥29,000; 12 pens of 2.5 mg = ¥27,000) and 6-month plans (¥7,500 / ¥15,500 / ¥21,500 / ¥27,500). Step-up packages: 3-month starter (2.5 mg x 4 + 5 mg x 8) ¥40,000; 6-month (2.5 mg x 4 + 5 mg x 8 + 7.5 mg x 12) ¥105,000. No consultation fee, but a ¥3,000 booking deposit is paid when booking and is not refunded after the consult. Chilled delivery is free by default; some options cost extra. English medical/prescription certificate ¥5,000 if wanted. Pay by credit card in yen. Book via the official KakaoTalk channel.",
+      "priceNote": "Korean-language online clinic for travelers in Japan. New prices apply to bookings from Dec 14. Medicine price per 4 pens (1 month): 2.5 mg ¥11,500, 5 mg ¥20,000, 7.5 mg ¥28,000, 10 mg ¥36,500. Cheaper per month on 3-month plans (per 4 pens: ¥10,000 / ¥18,500 / ¥27,000 / ¥35,000; 12 pens of 2.5 mg = ¥30,000) and 6-month plans (¥9,500 / ¥18,000 / ¥26,500 / ¥34,500; 24 pens of 2.5 mg = ¥57,000). Step-up packages: 3-month starter (2.5 mg x 4 + 5 mg x 8) ¥46,500; 6-month (2.5 mg x 4 + 5 mg x 8 + 7.5 mg x 12) ¥126,000. No consultation fee, but a ¥3,000 booking deposit is paid when booking and is not refunded after the consult. Chilled delivery is free by default; some options cost extra. English medical/prescription certificate is free if wanted. Pay by credit card in yen. Book via the official KakaoTalk channel.",
       "notes": {
         "source": "https://mirai-medical.clinic/ko/mounjaro/",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "lang": "ko",
         "quote": "진료·결제 완료 후 배송까지 약 3일이 걸립니다.",
         "gloss": {
@@ -27456,23 +27476,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 7500
+            "jpy": 9900
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 16500
+            "jpy": 18000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 25000
+            "jpy": 27000
           },
           {
             "doseMg": "10",
@@ -27492,17 +27512,17 @@
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 21000
+            "jpy": 28500
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 48000
+            "jpy": 52500
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 73500
+            "jpy": 79500
           },
           {
             "doseMg": "10",
@@ -27513,6 +27533,11 @@
             "doseMg": "12.5",
             "pens": 12,
             "jpy": 151500
+          },
+          {
+            "doseMg": "15",
+            "pens": 12,
+            "jpy": 175500
           }
         ],
         "tax": true,
@@ -27547,15 +27572,15 @@
         "visitorsGuide": "https://koyomi-clinic.com/blogs/news/%e9%9f%93%e5%9b%bd%e3%81%8b%e3%82%89%e6%9d%a5%e6%97%a5%e3%81%97-%e3%81%94%e8%b3%bc%e5%85%a5%e3%82%92%e6%a4%9c%e8%a8%8e%e3%81%95%e3%82%8c%e3%82%8b%e6%96%b9%e3%81%b8%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85"
       },
       "importantInfoSource": "https://koyomi-clinic.com/collections/mounjaro-zepbound",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
-      "priceNote": "Online consultation only. Mounjaro price, tax included: 1 month: 2.5 mg ¥7,500, 5 mg ¥16,500, 7.5 mg ¥25,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥21,000, 5 mg ¥48,000, 7.5 mg ¥73,500, 10 mg ¥121,500, 12.5 mg ¥151,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
+      "priceNote": "Online consultation only. New orders are open with a daily limit on the number of prescriptions, and orders may pause temporarily when demand is high. Mounjaro price, tax included: 1 month: 2.5 mg ¥9,900, 5 mg ¥18,000, 7.5 mg ¥27,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥28,500, 5 mg ¥52,500, 7.5 mg ¥79,500, 10 mg ¥121,500, 12.5 mg ¥151,500, 15 mg ¥175,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "Online consultation only. Mounjaro price, tax included: 1 month: 2.5 mg ¥7,500, 5 mg ¥16,500, 7.5 mg ¥25,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥21,000, 5 mg ¥48,000, 7.5 mg ¥73,500, 10 mg ¥121,500, 12.5 mg ¥151,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
-          "ko": "온라인 진료만 가능합니다. 마운자로 가격, 세금 포함: 1개월분: 2.5mg 7,500엔, 5mg 16,500엔, 7.5mg 25,000엔, 10mg 41,000엔, 12.5mg 51,000엔, 15mg 59,000엔. 3개월분: 2.5mg 21,000엔, 5mg 48,000엔, 7.5mg 73,500엔, 10mg 121,500엔, 12.5mg 151,500엔. 진료는 일본어, 영어, 중국어로 합니다. 일본 내 호텔이나 야마토 영업소로 받을 수 있으며, 진료 후 영업일 기준 약 3일 뒤 도쿄에서 발송합니다. 휴진일은 수요일·일요일·공휴일입니다.",
+          "en": "Online consultation only. New orders are open with a daily limit on the number of prescriptions, and orders may pause temporarily when demand is high. Mounjaro price, tax included: 1 month: 2.5 mg ¥9,900, 5 mg ¥18,000, 7.5 mg ¥27,000, 10 mg ¥41,000, 12.5 mg ¥51,000, 15 mg ¥59,000. 3 months: 2.5 mg ¥28,500, 5 mg ¥52,500, 7.5 mg ¥79,500, 10 mg ¥121,500, 12.5 mg ¥151,500, 15 mg ¥175,500. Consultations are in Japanese, English or Chinese. Delivery to a hotel in Japan or to a Yamato office is possible; shipped from Tokyo about 3 business days after the consultation. Closed Wednesdays, Sundays and holidays.",
+          "ko": "온라인 진료만 가능합니다. 신규 주문은 하루 처방 수량에 상한을 두고 받으며, 주문이 몰리면 일시적으로 접수가 중단될 수 있습니다. 마운자로 가격, 세금 포함: 1개월분: 2.5mg 9,900엔, 5mg 18,000엔, 7.5mg 27,000엔, 10mg 41,000엔, 12.5mg 51,000엔, 15mg 59,000엔. 3개월분: 2.5mg 28,500엔, 5mg 52,500엔, 7.5mg 79,500엔, 10mg 121,500엔, 12.5mg 151,500엔, 15mg 175,500엔. 진료는 일본어, 영어, 중국어로 합니다. 일본 내 호텔이나 야마토 영업소로 받을 수 있으며, 진료 후 영업일 기준 약 3일 뒤 도쿄에서 발송합니다. 휴진일은 수요일·일요일·공휴일입니다.",
           "es": "Solo consulta online. Precio de Mounjaro, impuestos incluidos: 1 mes: 2,5 mg ¥7.500, 5 mg ¥16.500, 7,5 mg ¥25.000, 10 mg ¥41.000, 12,5 mg ¥51.000, 15 mg ¥59.000. 3 meses: 2,5 mg ¥21.000, 5 mg ¥48.000, 7,5 mg ¥73.500, 10 mg ¥121.500, 12,5 mg ¥151.500. Las consultas son en japonés, inglés o chino. Se puede enviar a un hotel en Japón o a una oficina de Yamato; se envía desde Tokio unos 3 días hábiles después de la consulta. Cerrado miércoles, domingos y festivos.",
           "de": "Nur Online-Beratung. Mounjaro-Preis, inkl. Steuern: 1 Monat: 2,5 mg ¥7.500, 5 mg ¥16.500, 7,5 mg ¥25.000, 10 mg ¥41.000, 12,5 mg ¥51.000, 15 mg ¥59.000. 3 Monate: 2,5 mg ¥21.000, 5 mg ¥48.000, 7,5 mg ¥73.500, 10 mg ¥121.500, 12,5 mg ¥151.500. Beratung auf Japanisch, Englisch oder Chinesisch. Lieferung an ein Hotel in Japan oder an eine Yamato-Filiale möglich; Versand aus Tokio etwa 3 Werktage nach der Beratung. Mittwochs, sonntags und an Feiertagen geschlossen."
         }
@@ -27751,8 +27776,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-03",
-  "dataVersion": 19,
-  "checkedOn": "2026-12-12",
+  "pricesCheckedOn": "2027-01-04",
+  "dataVersion": 20,
+  "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }

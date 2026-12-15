@@ -833,6 +833,23 @@
           "body": "뷰티온 클리닉 긴자(재팬넷클리닉)는 12월 25일 수령분부터 마운자로 신규 예약을 다시 받습니다(2.5mg, 5mg, 7.5mg, 10mg, 15mg. 각 용량은 재고가 있는 동안). 예약 없이 방문하는 것은 12월 24일부터입니다. 1인당 한 번에 최대 3개월분(12펜)까지 받을 수 있습니다. 새 3개월 가격: 2.5mg 약값 46,688엔, 진찰료 7,260엔과 영문 처방전 7,370엔 별도. 대마도 발송은 계속 일시 중단입니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-15-koyomi-price-reopen",
+      "date": "2026-12-15",
+      "at": "2026-12-15T09:37:00+09:00",
+      "type": "stock",
+      "clinicId": "koyomi-online",
+      "text": {
+        "en": {
+          "title": "Koyomi Clinic raises Mounjaro 2.5, 5 and 7.5 mg prices; new orders reopen with a daily limit",
+          "body": "Koyomi Clinic's Mounjaro prices for 2.5, 5 and 7.5 mg have gone up (tax included). 1 month: 2.5 mg ¥9,900, 5 mg ¥18,000, 7.5 mg ¥27,000. 3 months: 2.5 mg ¥28,500, 5 mg ¥52,500, 7.5 mg ¥79,500. The other doses are unchanged. New orders have reopened with a daily limit on the number of prescriptions, and orders may pause temporarily when demand is high. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "코요미 클리닉, 마운자로 2.5·5·7.5mg 가격 인상… 신규 주문은 하루 수량 제한으로 재개",
+          "body": "코요미 클리닉의 마운자로 2.5mg·5mg·7.5mg 가격이 올랐습니다(세금 포함). 1개월분: 2.5mg 9,900엔, 5mg 18,000엔, 7.5mg 27,000엔. 3개월분: 2.5mg 28,500엔, 5mg 52,500엔, 7.5mg 79,500엔. 나머지 용량은 가격이 그대로입니다. 신규 주문은 하루 처방 수량에 상한을 두고 다시 받으며, 주문이 몰리면 일시적으로 접수가 중단될 수 있습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
