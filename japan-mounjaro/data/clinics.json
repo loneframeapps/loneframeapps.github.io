@@ -12575,10 +12575,18 @@
       "lastChecked": "2026-12-02",
       "onlineOnly": false,
       "addressToConfirm": true,
-      "priceNote": "Official homepage (checked 2 Dec 2026): the 3-month Mounjaro plans are marked as prescribing suspended, so only the 1-month plans are listed here. The shop page also shows most Mounjaro and Zepbound items out of stock. Consult fee ¥0. Ships to your home after an online consult. Tax included is not stated.",
+      "priceNote": "As of Dec 15, 2026, every Mounjaro plan on ORIGAMI CLINIC's homepage, including the 1-month plans, is marked as prescribing suspended. Please check the clinic's website for updates.",
       "walkIn": "unknown",
       "walkInSource": "https://origami-clinic.com/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "lang": "en",
+        "checked": "2026-12-15",
+        "gloss": {
+          "en": "As of Dec 15, 2026, every Mounjaro plan on ORIGAMI CLINIC's homepage, including the 1-month plans, is marked as prescribing suspended. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 오리가미 클리닉 홈페이지의 모든 마운자로 플랜(1개월 플랜 포함)이 '처방 정지 중'으로 표시되어 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "oshima-shibuya",
@@ -21704,7 +21712,7 @@
         "tax": true,
         "consult": 3000
       },
-      "priceNote": "Official per-pen prices, tax included. The previous 5 mg × 4 pens total of ¥17,200 is no longer listed as a pack (it was 4 × ¥4,300). First-visit consult ¥3,000 is extra (return visit ¥1,000).",
+      "priceNote": "Official per-pen prices, tax included: 2.5 mg ¥4,720, 5 mg ¥7,460, 7.5 mg ¥9,350, 10 mg ¥10,600, 12.5 mg ¥11,900, 15 mg ¥12,900. No pack prices are listed. First-visit consult ¥3,000 is extra (return visit ¥1,000).",
       "reservationOnly": false,
       "visitModes": [
         "in-person"
@@ -21736,8 +21744,8 @@
         "checked": "2026-12-01",
         "lang": "en",
         "gloss": {
-          "en": "Official per-pen prices, tax included. The previous 5 mg × 4 pens total of ¥17,200 is no longer listed as a pack (it was 4 × ¥4,300). First-visit consult ¥3,000 is extra (return visit ¥1,000).",
-          "ko": "공식 1펜 가격, 세금 포함. 이전의 5mg × 4펜 합계 ¥17,200은 더 이상 묶음으로 표시되지 않습니다(4 × ¥4,300이었음). 초진 진찰료 ¥3,000은 별도입니다(재진 ¥1,000)."
+          "en": "Official per-pen prices, tax included: 2.5 mg ¥4,720, 5 mg ¥7,460, 7.5 mg ¥9,350, 10 mg ¥10,600, 12.5 mg ¥11,900, 15 mg ¥12,900. No pack prices are listed. First-visit consult ¥3,000 is extra (return visit ¥1,000).",
+          "ko": "공식 1펜 가격(세금 포함): 2.5mg 4,720엔, 5mg 7,460엔, 7.5mg 9,350엔, 10mg 10,600엔, 12.5mg 11,900엔, 15mg 12,900엔. 묶음 가격은 따로 표시되지 않습니다. 초진 진찰료 3,000엔이 별도입니다(재진 1,000엔)."
         }
       }
     },
@@ -30095,8 +30103,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-11",
-  "dataVersion": 27,
+  "pricesCheckedOn": "2027-01-12",
+  "dataVersion": 28,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }
