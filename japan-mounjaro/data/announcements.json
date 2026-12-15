@@ -901,6 +901,176 @@
           "body": "나고야 조이 클리닉(온라인): 재고 사정으로 마운자로 2개월분(8펜)과 3개월분(12펜) 묶음 판매를 당분간 중단합니다. 1개월분(4펜) 가격은 그대로입니다: 2.5mg 11,980엔, 5mg 22,480엔, 7.5mg 31,980엔, 10mg 42,280엔(세금·진찰료·배송비 포함). 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-15-mb-higashiosaka-price",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:00+09:00",
+      "type": "price",
+      "clinicId": "higashiosaka-mb-clinic",
+      "text": {
+        "en": {
+          "title": "M&B Beauty Dermatology Clinic (Higashiosaka) raises Mounjaro prices",
+          "body": "M&B Beauty Dermatology Clinic in Higashiosaka has raised its Mounjaro prices (tax included). For 4 pens: 2.5 mg ¥18,000 (was ¥14,400), 5 mg ¥34,000 (was ¥25,200), 7.5 mg ¥44,000 (was ¥33,200), 10 mg ¥52,000 (was ¥48,000), 12.5 mg ¥64,000 (was ¥59,200) and 15 mg ¥74,000 (was ¥70,400). Single pens and the 8- and 12-pen bundles also cost more, and 15 mg is no longer sold as a single pen."
+        },
+        "ko": {
+          "title": "M&B 미용피부과 클리닉(히가시오사카), 마운자로 가격 인상",
+          "body": "히가시오사카의 M&B 미용피부과 클리닉이 마운자로 가격을 인상했습니다(세금 포함). 4펜 기준: 2.5mg 18,000엔(기존 14,400엔), 5mg 34,000엔(기존 25,200엔), 7.5mg 44,000엔(기존 33,200엔), 10mg 52,000엔(기존 48,000엔), 12.5mg 64,000엔(기존 59,200엔), 15mg 74,000엔(기존 70,400엔). 1펜과 8펜·12펜 묶음도 올랐고, 15mg은 더 이상 1펜 단위로 판매하지 않습니다."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-tokyo-abclinic-price-2",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:10+09:00",
+      "type": "price",
+      "clinicId": "tokyo-abclinic",
+      "text": {
+        "en": {
+          "title": "AB Beauty Clinic Shinjuku raises Mounjaro prices; blood test now ¥5,500",
+          "body": "AB Beauty Clinic Shinjuku now lists Mounjaro at 2.5 mg ¥15,400 for 2 pens or ¥22,000 for 4 pens, and 5 mg ¥20,600 for 2 pens or ¥35,200 for 4 pens (tax included). Before, 4 pens were 2.5 mg ¥12,000 and 5 mg ¥24,000. The blood test at the clinic is now ¥5,500 (was ¥1,000). The page now lists only 2.5 mg and 5 mg."
+        },
+        "ko": {
+          "title": "AB 미용 클리닉 신주쿠, 마운자로 가격 인상… 혈액검사 5,500엔으로",
+          "body": "AB 미용 클리닉 신주쿠의 마운자로 가격은 이제 2.5mg 2펜 15,400엔 또는 4펜 22,000엔, 5mg 2펜 20,600엔 또는 4펜 35,200엔입니다(세금 포함). 이전 4펜 가격은 2.5mg 12,000엔, 5mg 24,000엔이었습니다. 원내 혈액검사는 이제 5,500엔입니다(기존 1,000엔). 현재 페이지에는 2.5mg와 5mg만 나와 있습니다."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-umi-koyama-price",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:20+09:00",
+      "type": "price",
+      "clinicId": "umi-koyama",
+      "text": {
+        "en": {
+          "title": "Koyama Internal Medicine Clinic (Fukuoka) raises per-pen Mounjaro prices",
+          "body": "Koyama Internal Medicine Clinic in Fukuoka has raised its per-pen Mounjaro prices (tax included): 2.5 mg ¥4,720 (was ¥3,120), 5 mg ¥7,460 (was ¥4,300), 7.5 mg ¥9,350 (was ¥5,800), 10 mg ¥10,600 (was ¥7,400), 12.5 mg ¥11,900 (was ¥8,900) and 15 mg ¥12,900 (was ¥9,900). The first-visit consultation fee is ¥3,000."
+        },
+        "ko": {
+          "title": "고야마 내과 클리닉(후쿠오카), 마운자로 1펜 가격 인상",
+          "body": "후쿠오카의 고야마 내과 클리닉이 마운자로 1펜 가격을 인상했습니다(세금 포함): 2.5mg 4,720엔(기존 3,120엔), 5mg 7,460엔(기존 4,300엔), 7.5mg 9,350엔(기존 5,800엔), 10mg 10,600엔(기존 7,400엔), 12.5mg 11,900엔(기존 8,900엔), 15mg 12,900엔(기존 9,900엔). 초진 진찰료는 3,000엔입니다."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-tokyo-origami-stopped",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:30+09:00",
+      "type": "stock",
+      "clinicId": "tokyo-origami-clinic",
+      "text": {
+        "en": {
+          "title": "ORIGAMI CLINIC: all Mounjaro plans now marked as prescribing suspended",
+          "body": "ORIGAMI CLINIC (online): Every Mounjaro plan on the clinic's homepage, including the 1-month plans, is now marked as prescribing suspended. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "오리가미 클리닉: 모든 마운자로 플랜이 '처방 정지 중'으로 표시",
+          "body": "오리가미 클리닉(온라인): 클리닉 홈페이지의 모든 마운자로 플랜(1개월 플랜 포함)이 이제 '처방 정지 중'으로 표시되어 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-chiba-fukurou-stopped",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:40+09:00",
+      "type": "stock",
+      "clinicId": "chiba-fukurou",
+      "text": {
+        "en": {
+          "title": "Fukurou Eye Clinic (Chiba) suspends Mounjaro prescriptions",
+          "body": "Fukurou Eye Clinic: From Dec 9, 2026, the clinic has suspended Mounjaro prescriptions because it became difficult to get Mounjaro from the maker. It now offers Zepbound instead. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "후쿠로우 아이 클리닉(지바), 마운자로 처방 중단",
+          "body": "후쿠로우 아이 클리닉: 2026년 12월 9일부터 제조사 사정으로 마운자로 입고가 어려워져 마운자로 처방을 중단했습니다. 현재는 대신 젭바운드를 안내하고 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-atoll-stopped",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:33:50+09:00",
+      "type": "stock",
+      "clinicId": "atoll-hakata",
+      "text": {
+        "en": {
+          "title": "Atoll Clinic (Hakata, Kagoshima, Kumamoto, Kokura): Mounjaro no longer listed",
+          "body": "Atoll Clinic: The Hakata, Kagoshima, Kumamoto and Kokura branches no longer list Mounjaro on their websites. Their medical diet pages now list oral medicines such as Rybelsus. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "아톨 클리닉(하카타·가고시마·구마모토·고쿠라): 마운자로 안내 없음",
+          "body": "아톨 클리닉: 하카타점, 가고시마점, 구마모토점, 고쿠라점 홈페이지에 마운자로가 더 이상 나와 있지 않습니다. 의료 다이어트 페이지에는 리벨서스 같은 먹는 약만 나와 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-shimbashi-day-stopped",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:34:00+09:00",
+      "type": "stock",
+      "clinicId": "shimbashi-day",
+      "text": {
+        "en": {
+          "title": "Shimbashi DAY Clinic: Mounjaro no longer shown on its page",
+          "body": "Shimbashi DAY Clinic: The clinic's Mounjaro page no longer shows Mounjaro and now opens the clinic's hernia surgery homepage. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "신바시 DAY 클리닉: 페이지에 마운자로가 더 이상 없음",
+          "body": "신바시 DAY 클리닉: 클리닉의 마운자로 페이지에 마운자로가 더 이상 나오지 않고, 지금은 클리닉의 탈장 수술 홈페이지로 연결됩니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-wakamatsukawada-stopped",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:34:10+09:00",
+      "type": "stock",
+      "clinicId": "wakamatsukawada",
+      "text": {
+        "en": {
+          "title": "Wakamatsu-Kawada Clinic: Mounjaro no longer on its self-pay price page",
+          "body": "Wakamatsu-Kawada Clinic: The clinic's self-pay price page no longer lists Mounjaro. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "와카마쓰카와다 클리닉: 자비 진료 가격 페이지에 마운자로가 더 이상 없음",
+          "body": "와카마쓰카와다 클리닉: 클리닉의 자비 진료 가격 페이지에 마운자로가 더 이상 나와 있지 않습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-shinjuku-ekimae-paused",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:34:20+09:00",
+      "type": "stock",
+      "clinicId": "shinjuku-ekimae",
+      "text": {
+        "en": {
+          "title": "Shinjuku Ekimae Clinic pauses online Mounjaro for new patients",
+          "body": "Shinjuku Ekimae Clinic: While supply is unstable, online Mounjaro consultations are paused for new patients, meaning people who have not been prescribed Mounjaro at this clinic before. Patients who have been prescribed Mounjaro at the clinic before can still be prescribed. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "신주쿠역앞 클리닉, 신규 환자 온라인 마운자로 진료 일시 중단",
+          "body": "신주쿠역앞 클리닉: 공급이 불안정한 동안, 이 클리닉에서 마운자로를 처방받은 적이 없는 신규 환자의 온라인 마운자로 진료를 일시 중단합니다. 이전에 이 클리닉에서 마운자로를 처방받은 환자는 계속 처방받을 수 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-15-clara-fukuoka-paused",
+      "date": "2026-12-15",
+      "at": "2026-12-15T10:34:30+09:00",
+      "type": "stock",
+      "clinicId": "clara-fukuoka",
+      "text": {
+        "en": {
+          "title": "Clara Beauty Clinic Fukuoka Tenjin: Mounjaro reservations paused for pickup through Dec 21",
+          "body": "Clara Beauty Clinic Fukuoka Tenjin: Mounjaro reservations for 2.5 mg, 5 mg, 7.5 mg and 10 mg are paused for pickup through Dec 21, for both in-person and online visits. Reservations for pickup from Dec 22 are open. Reservation status is updated according to stock and supply. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "클라라 미용피부과 후쿠오카 텐진점: 12월 21일까지 수령하는 마운자로 예약 일시 중단",
+          "body": "클라라 미용피부과 후쿠오카 텐진점: 12월 21일까지 수령하는 마운자로 2.5mg·5mg·7.5mg·10mg 예약이 일시 중단되었습니다(대면·온라인 진료 모두). 12월 22일 이후 수령하는 예약은 받고 있습니다. 예약 가능 여부는 입고·공급 상황에 따라 바뀝니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }

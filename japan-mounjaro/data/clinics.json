@@ -155,13 +155,13 @@
       "walkIn": "unknown",
       "walkInSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
       "walkInChecked": "2026-12-02",
-      "priceNote": "Clara Beauty Clinic Fukuoka Tenjin is accepting Mounjaro bookings for 2.5 mg and 5 mg again, for both in-person and online visits. Bookings for 7.5 mg and 10 mg are temporarily paused. Stock will be refilled. Please check the clinic's website for updates.",
+      "priceNote": "Clara Beauty Clinic Fukuoka Tenjin has paused Mounjaro reservations for 2.5 mg, 5 mg, 7.5 mg and 10 mg for pickup through Dec 21, for both in-person and online visits. Reservations for pickup from Dec 22 are open. Reservation status is updated according to stock and supply. Stock will be refilled. Please check the clinic's website for updates.",
       "notes": {
-        "checked": "2026-12-11",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "Clara Beauty Clinic Fukuoka Tenjin is accepting Mounjaro bookings for 2.5 mg and 5 mg again, for both in-person and online visits. Bookings for 7.5 mg and 10 mg are temporarily paused. Stock will be refilled. Please check the clinic's website for updates.",
-          "ko": "클라라 미용피부과 후쿠오카 텐진점은 마운자로 2.5mg·5mg 예약을 다시 받고 있습니다(대면·온라인 진료 모두). 7.5mg·10mg 예약은 일시 중단 중입니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
+          "en": "Clara Beauty Clinic Fukuoka Tenjin has paused Mounjaro reservations for 2.5 mg, 5 mg, 7.5 mg and 10 mg for pickup through Dec 21, for both in-person and online visits. Reservations for pickup from Dec 22 are open. Reservation status is updated according to stock and supply. Stock will be refilled. Please check the clinic's website for updates.",
+          "ko": "클라라 미용피부과 후쿠오카 텐진점은 12월 21일까지 수령하는 마운자로 2.5mg·5mg·7.5mg·10mg 예약을 일시 중단했습니다(대면·온라인 진료 모두). 12월 22일 이후 수령하는 예약은 받고 있습니다. 예약 가능 여부는 입고·공급 상황에 따라 바뀝니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
           "es": "Clara Beauty Clinic Fukuoka Tenjin vuelve a aceptar reservas de Mounjaro de 2,5 mg y 5 mg, tanto para consultas presenciales como online. Las reservas de 7,5 mg y 10 mg están temporalmente suspendidas. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
           "de": "Clara Beauty Clinic Fukuoka Tenjin nimmt wieder Mounjaro-Buchungen für 2,5 mg und 5 mg an, sowohl für persönliche als auch für Online-Besuche. Buchungen für 7,5 mg und 10 mg sind vorübergehend pausiert. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
@@ -1831,11 +1831,20 @@
         "access": "https://atoll.co.jp/hakata/medical/diet/"
       },
       "importantInfoSource": "https://atoll.co.jp/hakata/medical/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://atoll.co.jp/hakata/medical/diet/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "As of Dec 15, 2026, Atoll Clinic Hakata no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Atoll Clinic Hakata no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 아톨 클리닉 하카타점 홈페이지에 마운자로가 더 이상 나와 있지 않습니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "fukuoka-gracia-clinic",
@@ -3464,14 +3473,23 @@
         "access": "https://atoll.co.jp/kagoshima/"
       },
       "importantInfoSource": "https://atoll.co.jp/kagoshima/medical/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://atoll.co.jp/kagoshima/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "完全予約制を採用しております",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "We use a completely reservation-based system."
+      "walkInQuoteEn": "We use a completely reservation-based system.",
+      "priceNote": "As of Dec 15, 2026, Atoll Clinic Kagoshima no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Atoll Clinic Kagoshima no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 아톨 클리닉 가고시마점 홈페이지에 마운자로가 더 이상 나와 있지 않습니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "baba-kasuga",
@@ -3826,11 +3844,20 @@
         "access": "https://atoll.co.jp/kokura/fee/"
       },
       "importantInfoSource": "https://atoll.co.jp/kokura/fee/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://atoll.co.jp/kokura/fee/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "As of Dec 15, 2026, Atoll Clinic Kokura no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Atoll Clinic Kokura no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 아톨 클리닉 고쿠라점 홈페이지에 마운자로가 더 이상 나와 있지 않습니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "kitakyushu-kokura",
@@ -4677,11 +4704,20 @@
         "access": "https://atoll.co.jp/kumamoto/"
       },
       "importantInfoSource": "https://atoll.co.jp/kumamoto/medical/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://atoll.co.jp/kumamoto/medical/diet/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "As of Dec 15, 2026, Atoll Clinic Kumamoto no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Atoll Clinic Kumamoto no longer lists Mounjaro on its website. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 아톨 클리닉 구마모토점 홈페이지에 마운자로가 더 이상 나와 있지 않습니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "eastcl-kumamoto",
@@ -12892,13 +12928,13 @@
       "walkInQuote": "当院は予約制ではありません",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "This clinic is not reservation-based (\"No reservation needed\").",
-      "priceNote": "The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
+      "priceNote": "Online Mounjaro consultations for new patients (people who have not been prescribed Mounjaro at this clinic before) are paused while supply is unstable. Patients who have been prescribed Mounjaro at the clinic before can still be prescribed. Please check the clinic's website for updates. The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
-          "ko": "이 클리닉은 외국인 여행자에게는 마운자로를 처방하지 않습니다(클리닉의 마운자로 안내 페이지에 명시). 일본어가 필요합니다: 일본어를 쓰고 말할 수 있는 분이거나 통역할 수 있는 사람과 함께 와야 합니다. 1개월분(4펜) 가격, 세금 포함, 방문·온라인 동일: 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 30,000엔, 10mg 36,000엔. 1펜당: 2.5mg 3,500엔, 5mg 6,000엔, 7.5mg 7,500엔, 10mg 9,000엔(7.5mg와 10mg은 BMI 22 이상만). 온라인 진료는 마운자로 사용 경험이 있는 분만 가능하며, 진찰료·시스템 이용료·우편 요금은 없고 일본 국내 배송만 됩니다.",
+          "en": "Online Mounjaro consultations for new patients (people who have not been prescribed Mounjaro at this clinic before) are paused while supply is unstable. Patients who have been prescribed Mounjaro at the clinic before can still be prescribed. Please check the clinic's website for updates. The clinic does not prescribe Mounjaro to foreign travelers (its Mounjaro pages say so). Japanese is required: the clinic asks for people who can write and speak Japanese, or who come with someone who can interpret. Price for 1 month (4 pens), tax included, same in person and online: 2.5 mg ¥14,000, 5 mg ¥24,000, 7.5 mg ¥30,000, 10 mg ¥36,000. Per pen: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥7,500 and 10 mg ¥9,000 (7.5 mg and 10 mg only for BMI 22 and over). Online consultations are only for people who have used Mounjaro before, with no consultation, system or postage fee, and delivery within Japan only.",
+          "ko": "공급이 불안정한 동안, 이 클리닉에서 마운자로를 처방받은 적이 없는 신규 환자의 온라인 마운자로 진료를 일시 중단합니다. 이전에 이 클리닉에서 마운자로를 처방받은 환자는 계속 처방받을 수 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요. 이 클리닉은 외국인 여행자에게는 마운자로를 처방하지 않습니다(클리닉의 마운자로 안내 페이지에 명시). 일본어가 필요합니다: 일본어를 쓰고 말할 수 있는 분이거나 통역할 수 있는 사람과 함께 와야 합니다. 1개월분(4펜) 가격, 세금 포함, 방문·온라인 동일: 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 30,000엔, 10mg 36,000엔. 1펜당: 2.5mg 3,500엔, 5mg 6,000엔, 7.5mg 7,500엔, 10mg 9,000엔(7.5mg와 10mg은 BMI 22 이상만). 온라인 진료는 마운자로 사용 경험이 있는 분만 가능하며, 진찰료·시스템 이용료·우편 요금은 없고 일본 국내 배송만 됩니다.",
           "es": "La clínica no receta Mounjaro a viajeros extranjeros (sus páginas de Mounjaro lo indican). Se requiere japonés: la clínica pide que se pueda escribir y hablar japonés, o acudir con alguien que pueda interpretar. Precio para 1 mes (4 plumas), impuestos incluidos, igual presencial y online: 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥30.000, 10 mg ¥36.000. Por pluma: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥7.500 y 10 mg ¥9.000 (7,5 mg y 10 mg solo con IMC de 22 o más). Las consultas online son solo para quien ya ha usado Mounjaro, sin tarifa de consulta, de sistema ni de envío, y solo con entrega dentro de Japón.",
           "de": "Die Klinik verschreibt Mounjaro nicht an ausländische Reisende (so steht es auf ihren Mounjaro-Seiten). Japanisch ist erforderlich: Die Klinik verlangt, dass man Japanisch schreiben und sprechen kann oder mit einem Dolmetscher kommt. Preis für 1 Monat (4 Pens), inkl. Steuern, vor Ort und online gleich: 2,5 mg ¥14.000, 5 mg ¥24.000, 7,5 mg ¥30.000, 10 mg ¥36.000. Pro Pen: 2,5 mg ¥3.500, 5 mg ¥6.000, 7,5 mg ¥7.500 und 10 mg ¥9.000 (7,5 mg und 10 mg nur bei BMI ab 22). Online-Beratungen nur für Personen, die Mounjaro schon angewendet haben; keine Beratungs-, System- oder Portogebühr; Lieferung nur innerhalb Japans."
         }
@@ -16015,14 +16051,23 @@
         "access": "https://1dc.jp/"
       },
       "importantInfoSource": "https://1dc.jp/me/sinryonaiyo/dietgairai/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://1dc.jp/me/service_booking/online_sinryo_yoyaku/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "＜完全予約制＞",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "<Completely by reservation>"
+      "walkInQuoteEn": "<Completely by reservation>",
+      "priceNote": "As of Dec 15, 2026, Shimbashi DAY Clinic's Mounjaro page no longer shows Mounjaro and opens the clinic's hernia surgery homepage instead. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Shimbashi DAY Clinic's Mounjaro page no longer shows Mounjaro and opens the clinic's hernia surgery homepage instead. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 15일 기준, 신바시 DAY 클리닉의 마운자로 페이지에 마운자로가 더 이상 나오지 않고 클리닉의 탈장 수술 홈페이지로 연결됩니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "shinjuku-naika-dm",
@@ -18939,15 +18984,23 @@
         "visitors": "https://wakamatsukawada-clinic.jp/%e8%87%aa%e7%94%b1%e8%a8%ba%e7%99%82/"
       },
       "importantInfoSource": "https://wakamatsukawada-clinic.jp/%e8%87%aa%e7%94%b1%e8%a8%ba%e7%99%82/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
-      "priceNote": "Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers.",
+      "priceNote": "As of Dec 15, 2026, Wakamatsu-Kawada Clinic's self-pay price page no longer lists Mounjaro. Please check the clinic's website for updates. Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers.",
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://wakamatsukawada-clinic.jp/%e4%ba%88%e7%b4%84%e6%96%b9%e6%b3%95/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "予約なしでの受診も可能ですが、予約優先",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Visits without a reservation are possible, but reservations take priority."
+      "walkInQuoteEn": "Visits without a reservation are possible, but reservations take priority.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 15, 2026, Wakamatsu-Kawada Clinic's self-pay price page no longer lists Mounjaro. Please check the clinic's website for updates. Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers.",
+          "ko": "2026년 12월 15일 기준, 와카마쓰카와다 클리닉의 자비 진료 가격 페이지에 마운자로가 더 이상 나와 있지 않습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요. Official self-pay list: Mounjaro 5 mg '4週分' 19,000 yen (price cut Aug 2026). BMI 25+ only. Official page sets a 3,800 yen consult fee for patients without Japanese health insurance, such as overseas travelers."
+        }
+      }
     },
     {
       "id": "shibuya-kimura",
@@ -20417,7 +20470,7 @@
       "pinAccuracy": "building",
       "reservationOnly": true,
       "onlineOnly": false,
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "id": "chiba-fukurou",
       "name": "Fukurou Eye Clinic",
       "nameJa": "ふくろうアイクリニック",
@@ -20521,10 +20574,18 @@
         "chinese": "https://ggclinic.jp/medical-diet/zh/"
       },
       "importantInfoSource": "https://ggclinic.jp/",
-      "priceNote": "Official price: 4-pen set, tax included; consultation 0 yen (medicine only). Mainly online consults (nationwide); for an in-person visit, contact the clinic in advance. Reception until 18:00.",
+      "priceNote": "As of Dec 9, 2026, Fukurou Eye Clinic has suspended Mounjaro prescriptions because it became difficult to get Mounjaro from the maker. It now offers Zepbound instead. Please check the clinic's website for updates.",
       "walkIn": "unknown",
       "walkInSource": "https://ggclinic.jp/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 9, 2026, Fukurou Eye Clinic has suspended Mounjaro prescriptions because it became difficult to get Mounjaro from the maker. It now offers Zepbound instead. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 9일부터 후쿠로우 아이 클리닉은 제조사 사정으로 마운자로 입고가 어려워져 마운자로 처방을 중단했습니다. 현재는 대신 젭바운드를 안내하고 있습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     },
     {
       "id": "ta-kawagoe",
@@ -30034,8 +30095,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-09",
-  "dataVersion": 25,
+  "pricesCheckedOn": "2027-01-10",
+  "dataVersion": 26,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }
