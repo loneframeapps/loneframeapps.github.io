@@ -70,7 +70,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
         "lines": [
           {
@@ -144,7 +144,7 @@
         "access": "https://clarabeautyclinic.jp/fukuoka/"
       },
       "importantInfoSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressJa": "〒810-0001 福岡県福岡市中央区天神3丁目4-10 天神西茂ビル 3階",
       "address": "3F Tenjin Nishishige Bldg, 3-4-10 Tenjin, Chuo-ku, Fukuoka",
@@ -543,7 +543,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://fukuoka.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -593,7 +593,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://fukuoka.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price: 5 mg '1ヵ月' 24,000 yen (12,000 yen per box). Pen count per month not printed.",
       "walkIn": "unknown",
@@ -679,7 +679,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://tenjin.lapis-clinic.com/news/3665/",
         "lines": [
           {
@@ -719,7 +719,7 @@
         "access": "https://tenjin.lapis-clinic.com/access/"
       },
       "importantInfoSource": "https://tenjin.lapis-clinic.com/news/3665/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://tenjin.lapis-clinic.com/faq/",
@@ -1550,7 +1550,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-06",
+        "checked": "2026-12-15",
         "source": "https://modena-clinic.com/menu/4430/",
         "lines": [
           {
@@ -1660,7 +1660,7 @@
         "price": "https://modena-clinic.com/menu/4430/"
       },
       "importantInfoSource": "https://modena-clinic.com/menu/4430/",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese.",
       "walkIn": "reservation-required",
@@ -1715,7 +1715,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://m-fukuoka.com/treatment/detail/20241213114429/",
         "lines": [
           {
@@ -1753,7 +1753,7 @@
         "access": "https://m-fukuoka.com/treatment/detail/20241213114429/"
       },
       "importantInfoSource": "https://m-fukuoka.com/treatment/detail/20241213114429/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "walkIn": "reservation-required",
       "walkInSource": "https://m-fukuoka.com/for-first-time-users/",
@@ -1959,7 +1959,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.saishin-sp.com/menu-all/glp-1/",
         "lines": [
           {
@@ -2003,7 +2003,7 @@
         "access": "https://www.saishin-sp.com/menu-all/glp-1/"
       },
       "importantInfoSource": "https://www.saishin-sp.com/menu-all/glp-1/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.saishin-sp.com/about/access/",
@@ -2047,7 +2047,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://villa-clinic.com/menu_post/mounjaro/",
         "lines": [
           {
@@ -2084,7 +2084,7 @@
         "access": "https://villa-clinic.com/menu_post/mounjaro/"
       },
       "importantInfoSource": "https://villa-clinic.com/menu_post/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://villa-clinic.com/menu_post/mounjaro/",
@@ -2125,7 +2125,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://fukuoka-fujino.com/medicine/diet",
         "lines": [
           {
@@ -2169,7 +2169,7 @@
         "access": "https://fukuoka-fujino.com/medicine/diet"
       },
       "importantInfoSource": "https://fukuoka-fujino.com/medicine/diet",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://fukuoka-fujino.com/medicine/diet",
@@ -2205,7 +2205,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-09",
+        "checked": "2026-12-15",
         "source": "https://www.mbcf.jp/pricemenu/",
         "lines": [
           {
@@ -2258,7 +2258,7 @@
         "access": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/"
       },
       "importantInfoSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.mbcf.jp/treatmentmenu/glp-1-%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%80%e3%80%80%ef%bc%9c%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e8%a8%ba%e7%99%82%e5%af%be/",
@@ -2475,7 +2475,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.fukuoka-chuoh-biyo.com/menu/mounjaro/",
         "lines": [
           {
@@ -2514,7 +2514,7 @@
         "access": "https://www.fukuoka-chuoh-biyo.com/menu/mounjaro/"
       },
       "importantInfoSource": "https://www.fukuoka-chuoh-biyo.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.fukuoka-chuoh-biyo.com/contact/",
@@ -2558,7 +2558,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html",
         "lines": [
           {
@@ -2596,7 +2596,7 @@
         "access": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html"
       },
       "importantInfoSource": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "walkIn": "unknown",
       "walkInSource": "https://clinique-fukuoka-tenjin.com/guide/diet/saxenda.html",
@@ -2675,7 +2675,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://arcrish.com/treatment/mounjaro/",
         "lines": [
           {
@@ -2719,7 +2719,7 @@
         "access": "https://arcrish.com/access/"
       },
       "importantInfoSource": "https://arcrish.com/treatment/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://arcrish.com/faq/",
@@ -2931,7 +2931,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://kypros.jp/price/",
         "lines": [
           {
@@ -2968,7 +2968,7 @@
         "access": "https://kypros.jp/price/"
       },
       "importantInfoSource": "https://kypros.jp/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://kypros.jp/first/",
@@ -3012,7 +3012,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://hiroshima-wellness.com/information/manjaro/",
         "lines": [
           {
@@ -3055,7 +3055,7 @@
         "access": "https://hiroshima-wellness.com/information/manjaro/"
       },
       "importantInfoSource": "https://hiroshima-wellness.com/information/manjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://hiroshima-wellness.com/contact/",
@@ -3342,7 +3342,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://fukumoto-clinic.jp/self",
         "lines": [
           {
@@ -3386,7 +3386,7 @@
         "mounjaroAndVisitors": "https://fukumoto-clinic.jp/self"
       },
       "importantInfoSource": "https://fukumoto-clinic.jp/self",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://fukumoto-clinic.jp/contact",
@@ -3550,7 +3550,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://baba-totalcareclinic.com/private-practice/",
         "lines": [
           {
@@ -3609,7 +3609,7 @@
         "mounjaroAndVisitors": "https://baba-totalcareclinic.com/private-practice/"
       },
       "importantInfoSource": "https://baba-totalcareclinic.com/private-practice/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Per 2-pen box, tax included. In-person only. Up to 7.5 mg can be taken home the same day. Notice of 2026-11-12: foreign patients limited to 16 per day, up to 3 months each; stock may run out.",
       "walkIn": "unknown",
@@ -3867,7 +3867,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://kokura.saishin-sp.com/all-menu/mounjaro/",
         "lines": [
           {
@@ -3921,7 +3921,7 @@
         "access": "https://kokura.saishin-sp.com/all-menu/mounjaro/"
       },
       "importantInfoSource": "https://kokura.saishin-sp.com/all-menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://kokura.saishin-sp.com/all-menu/mounjaro/",
@@ -3975,7 +3975,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://villa-clinic.com/menu_post/mounjaro/",
         "lines": [
           {
@@ -4012,7 +4012,7 @@
         "access": "https://villa-clinic.com/menu_post/mounjaro/"
       },
       "importantInfoSource": "https://villa-clinic.com/menu_post/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://villa-clinic.com/menu_post/mounjaro/",
@@ -4053,7 +4053,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka-bc.com/menu/mounjaro/",
         "lines": [
           {
@@ -4092,7 +4092,7 @@
         "access": "https://osaka-bc.com/clinic/kobe/"
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://osaka-bc.com/faq/",
@@ -4304,7 +4304,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://loopclinic.jp/glp1",
         "lines": [
           {
@@ -4348,7 +4348,7 @@
         "access": "https://loopclinic.jp/glp1"
       },
       "importantInfoSource": "https://loopclinic.jp/glp1",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://loopclinic.jp/glp1",
@@ -4461,7 +4461,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.kobe-beauty.jp/subject/mounjaro/",
         "lines": [
           {
@@ -4519,7 +4519,7 @@
         "mounjaro": "https://www.kobe-beauty.jp/subject/mounjaro/"
       },
       "importantInfoSource": "https://www.kobe-beauty.jp/subject/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "areaInferred": true,
       "priceNote": "One-month prices are a campaign on the official page.",
@@ -4556,7 +4556,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.kobe-academia.com/price/",
         "lines": [
           {
@@ -4598,7 +4598,7 @@
         "mounjaro": "https://www.kobe-academia.com/price/"
       },
       "importantInfoSource": "https://www.kobe-academia.com/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressToConfirm": true,
       "areaInferred": true,
@@ -4859,7 +4859,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka-bc.com/menu/mounjaro/",
         "lines": [
           {
@@ -4898,7 +4898,7 @@
         "access": "https://osaka-bc.com/clinic/kyoto-karasuma/"
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://osaka-bc.com/faq/",
@@ -5141,7 +5141,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.kirei-clinic.com/mounjaro/",
         "lines": [
           {
@@ -5184,7 +5184,7 @@
         "mounjaroAndVisitors": "https://www.kirei-clinic.com/mounjaro/"
       },
       "importantInfoSource": "https://www.kirei-clinic.com/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.kirei-clinic.com/time-access",
@@ -5228,7 +5228,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://clinique-kyoto.com/guide/saxenda.html",
         "lines": [
           {
@@ -5276,7 +5276,7 @@
         "access": "https://clinique-kyoto.com/guide/saxenda.html"
       },
       "importantInfoSource": "https://clinique-kyoto.com/guide/saxenda.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -5318,7 +5318,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://nebula-clinic.jp/menu/diet/",
         "lines": [
           {
@@ -5356,7 +5356,7 @@
         "access": "https://nebula-clinic.jp/menu/diet/"
       },
       "importantInfoSource": "https://nebula-clinic.jp/menu/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "reservation-required",
@@ -5387,7 +5387,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://kawai-biyou.net/diet",
         "lines": [
           {
@@ -5425,7 +5425,7 @@
         "mounjaro": "https://kawai-biyou.net/diet"
       },
       "importantInfoSource": "https://kawai-biyou.net/diet",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressToConfirm": true,
       "walkIn": "reservation-required",
@@ -5470,7 +5470,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.hondanaika.jp/medical_diet/",
         "lines": [
           {
@@ -5508,7 +5508,7 @@
         "access": "https://www.hondanaika.jp/medical_diet/"
       },
       "importantInfoSource": "https://www.hondanaika.jp/medical_diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "reservation-required",
@@ -5713,7 +5713,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://nagoya-maruclinic.com/ownexpense/",
         "lines": [
           {
@@ -5807,7 +5807,7 @@
         "mounjaroAndVisitors": "https://nagoya-maruclinic.com/ownexpense/"
       },
       "importantInfoSource": "https://nagoya-maruclinic.com/ownexpense/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://nagoya-maruclinic.com/ownexpense/",
@@ -6008,7 +6008,7 @@
       },
       "price": {
         "listed": true,
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "checkedPage": "https://wclinic-osaka.jp/medicine/mounjaro/",
         "currency": "JPY",
         "source": "https://wclinic-osaka.jp/medicine/mounjaro/",
@@ -6064,7 +6064,7 @@
         "access": "https://wclinic-osaka.jp/"
       },
       "importantInfoSource": "https://wclinic-osaka.jp/medicine/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "nearestStation": {
         "name": "Shinsaibashi Station (Exit 2)",
@@ -6140,7 +6140,7 @@
       },
       "price": {
         "listed": true,
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "checkedPage": "https://wclinic-osaka.jp/medicine/mounjaro/",
         "currency": "JPY",
         "source": "https://wclinic-osaka.jp/medicine/mounjaro/",
@@ -6196,7 +6196,7 @@
         "access": "https://wclinic-osaka.jp/"
       },
       "importantInfoSource": "https://wclinic-osaka.jp/medicine/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "nearestStation": {
         "name": "Nishi-Umeda Station (Exit 10)",
@@ -6553,7 +6553,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://velvaere-clinic.com/menu/2281-2/",
         "lines": [
           {
@@ -6617,7 +6617,7 @@
         "access": "https://velvaere-clinic.com/menu/2281-2/"
       },
       "importantInfoSource": "https://velvaere-clinic.com/menu/2281-2/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -6859,7 +6859,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://clarabeautyclinic.jp/nahain/price",
         "lines": [
           {
@@ -6903,7 +6903,7 @@
         "access": "https://clarabeautyclinic.jp/nahain/"
       },
       "importantInfoSource": "https://clarabeautyclinic.jp/nahain/price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressJa": "沖縄県那覇市三原1丁目26-1",
       "address": "1-26-1 Mihara, Naha, Okinawa",
@@ -6943,7 +6943,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://hiro-osp.com/cosme/glp/",
         "lines": [
           {
@@ -7000,7 +7000,7 @@
         "access": "https://hiro-osp.com/cosme/glp/"
       },
       "importantInfoSource": "https://hiro-osp.com/cosme/glp/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://hiro-osp.com/cosme/glp/",
@@ -7041,7 +7041,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://okinawa-skincare.com/price/",
         "lines": [
           {
@@ -7093,7 +7093,7 @@
         "access": "https://okinawa-skincare.com/price/"
       },
       "importantInfoSource": "https://okinawa-skincare.com/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://okinawa-skincare.com/about/",
@@ -7477,7 +7477,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka-bc.com/menu/mounjaro/",
         "lines": [
           {
@@ -7516,7 +7516,7 @@
         "access": "https://osaka-bc.com/clinic/shinsaibashi/"
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://osaka-bc.com/faq/",
@@ -7560,7 +7560,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka-bc.com/menu/mounjaro/",
         "lines": [
           {
@@ -7599,7 +7599,7 @@
         "access": "https://osaka-bc.com/clinic/tennoji/"
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://osaka-bc.com/faq/",
@@ -7643,7 +7643,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka-bc.com/menu/mounjaro/",
         "lines": [
           {
@@ -7682,7 +7682,7 @@
         "access": "https://osaka-bc.com/clinic/umeda/"
       },
       "importantInfoSource": "https://osaka-bc.com/menu/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://osaka-bc.com/faq/",
@@ -7765,7 +7765,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://milc.info/mnj/inbmnj/inbmnj-ja.html",
         "lines": [
           {
@@ -7847,7 +7847,7 @@
         "howItWorks": "https://milc.info/mnj/inbmnj/inbmnj-ja.html"
       },
       "importantInfoSource": "https://mil-clinic.com/clinic/access",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "priceNote": "Inbound price: 1 box = 2 pens (5 mg 11,000 per box, so 22,000 for 4 pens; 6 boxes/12 pens 64,000). The cheaper subscription plan is for Japan residents only. Shipping from 2,200. The clinic says Sunday and Japanese-holiday afternoons are especially likely to be out of stock (clinic page, checked 2 Dec 2026).",
       "walkIn": "reservation-required",
       "walkInSource": "https://mil-clinic.com/clinic/access",
@@ -7899,7 +7899,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://saclinic.net/glp-1/",
         "lines": [
           {
@@ -7953,7 +7953,7 @@
         "access": "https://saclinic.net/glp-1/"
       },
       "importantInfoSource": "https://saclinic.net/glp-1/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://saclinic.net/contact/",
@@ -7997,7 +7997,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.metro-c.or.jp/meddiet/",
         "lines": [
           {
@@ -8036,7 +8036,7 @@
         "access": "https://www.metro-c.or.jp/meddiet/"
       },
       "importantInfoSource": "https://www.metro-c.or.jp/meddiet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "yes",
@@ -8081,7 +8081,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.uesugiclinic.com/price.html",
         "lines": [
           {
@@ -8118,7 +8118,7 @@
         "access": "https://www.uesugiclinic.com/price.html"
       },
       "importantInfoSource": "https://www.uesugiclinic.com/price.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "reservation-required",
@@ -8163,7 +8163,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://osaka.ace-clinic.com/shinryo/mounjaro/",
         "lines": [
           {
@@ -8216,7 +8216,7 @@
         "access": "https://osaka.ace-clinic.com/shinryo/mounjaro/"
       },
       "importantInfoSource": "https://osaka.ace-clinic.com/shinryo/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "priceNote": "Sold in 4-week units.",
@@ -8262,7 +8262,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.komuro-biyou.com/medical/reduction/glp1/",
         "lines": [
           {
@@ -8299,7 +8299,7 @@
         "access": "https://www.komuro-biyou.com/medical/reduction/glp1/"
       },
       "importantInfoSource": "https://www.komuro-biyou.com/medical/reduction/glp1/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.komuro-biyou.com/first/",
@@ -8376,7 +8376,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://goto-iin.com/news/2056/",
         "lines": [
           {
@@ -8465,7 +8465,7 @@
         "access": "https://goto-iin.com/clinic/"
       },
       "importantInfoSource": "https://goto-iin.com/news/2056/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -8507,7 +8507,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
         "lines": [
           {
@@ -8551,7 +8551,7 @@
         "access": "https://omotesando-skin.jp/menu/glp-1_mnjr/"
       },
       "importantInfoSource": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -9168,7 +9168,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://satsubi.jp/price/",
         "lines": [
           {
@@ -9226,7 +9226,7 @@
         "access": "https://satsubi.jp/price/"
       },
       "importantInfoSource": "https://satsubi.jp/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://satsubi.jp/about/",
@@ -9621,7 +9621,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/",
         "lines": [
           {
@@ -9668,7 +9668,7 @@
         "mounjaro": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/"
       },
       "importantInfoSource": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "walkIn": "reservation-required",
       "walkInSource": "https://woodland-farm.org/%e4%be%a1%e6%a0%bc%e8%a1%a8/",
@@ -9704,7 +9704,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.lula-beauty.jp/price/",
         "lines": [
           {
@@ -9756,7 +9756,7 @@
         "access": "https://www.lula-beauty.jp/price/"
       },
       "importantInfoSource": "https://www.lula-beauty.jp/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.lula-beauty.jp/guide/",
@@ -9879,7 +9879,7 @@
       },
       "price": {
         "listed": true,
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "checkedPage": "https://abclinic.jp/program/mounjaro/",
         "currency": "JPY",
         "source": "https://abclinic.jp/program/mounjaro/",
@@ -9892,7 +9892,7 @@
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 12000
+            "jpy": 22000
           },
           {
             "doseMg": "5",
@@ -9902,7 +9902,7 @@
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 24000
+            "jpy": 35200
           },
           {
             "doseMg": "7.5",
@@ -9949,18 +9949,18 @@
         "access": "https://abclinic.jp/program/mounjaro/"
       },
       "importantInfoSource": "https://abclinic.jp/program/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
-      "priceNote": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included.",
+      "priceNote": "AB Beauty Clinic Shinjuku Mounjaro prices, tax included: 2.5 mg ¥15,400 for 2 pens or ¥22,000 for 4 pens; 5 mg ¥20,600 for 2 pens or ¥35,200 for 4 pens. A blood test at the clinic is ¥5,500.",
       "walkIn": "unknown",
       "walkInSource": "https://abclinic.jp/program/mounjaro/",
       "walkInChecked": "2026-12-02",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included.",
-          "ko": "AB 미용 클리닉 신주쿠의 마운자로 1개월분(4펜) 가격은 세금 포함 2.5mg 12,000엔, 5mg 24,000엔, 7.5mg 28,800엔, 10mg 38,400엔, 12.5mg 41,600엔, 15mg 51,200엔입니다. 원내 혈액검사는 1,000엔입니다. 진료비, 보냉팩, 영문 처방전 비용은 따로 추가되지 않습니다.",
+          "en": "AB Beauty Clinic Shinjuku Mounjaro prices, tax included: 2.5 mg ¥15,400 for 2 pens or ¥22,000 for 4 pens; 5 mg ¥20,600 for 2 pens or ¥35,200 for 4 pens. A blood test at the clinic is ¥5,500.",
+          "ko": "AB 미용 클리닉 신주쿠의 마운자로 가격(세금 포함): 2.5mg 2펜 15,400엔 또는 4펜 22,000엔, 5mg 2펜 20,600엔 또는 4펜 35,200엔. 원내 혈액검사는 5,500엔입니다.",
           "es": "Los precios de Mounjaro de 1 mes (4 plumas) de AB Beauty Clinic Shinjuku, impuestos incluidos, son 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 y 15 mg ¥51.200. El análisis de sangre en la clínica cuesta ¥1.000. La consulta, el pack refrigerante y la receta en inglés están incluidos.",
           "de": "Die Mounjaro-Preise von AB Beauty Clinic Shinjuku für 1 Monat (4 Pens), inklusive Steuern, betragen 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 und 15 mg ¥51.200. Ein Bluttest in der Klinik kostet ¥1.000. Beratung, Kühlpack und englisches Rezept sind inbegriffen."
         }
@@ -10008,7 +10008,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://almond.clinic/mounjaro-en/",
         "lines": [
           {
@@ -10058,7 +10058,7 @@
         "mounjaroAndVisitors": "https://almond.clinic/mounjaro-en/"
       },
       "importantInfoSource": "https://almond.clinic/mounjaro-en/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "tsushima": {
         "source": "https://almond.clinic/mounjaro-en/",
@@ -10105,7 +10105,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://biancaclinic.jp/mounjaro/",
         "lines": [
           {
@@ -10147,7 +10147,7 @@
         "mounjaro": "https://biancaclinic.jp/mounjaro/"
       },
       "importantInfoSource": "https://biancaclinic.jp/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressToConfirm": true,
       "areaInferred": true,
@@ -10187,7 +10187,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://biancaclinic.jp/mounjaro/",
         "lines": [
           {
@@ -10229,7 +10229,7 @@
         "mounjaro": "https://biancaclinic.jp/mounjaro/"
       },
       "importantInfoSource": "https://biancaclinic.jp/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressToConfirm": true,
       "areaInferred": true,
@@ -10311,7 +10311,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-12",
+        "checked": "2026-12-15",
         "source": "https://japannetclinic.com/ja/mounjaro/",
         "lines": [
           {
@@ -10393,7 +10393,7 @@
         "howItWorks": "https://japannetclinic.com/ja/mounjaro/"
       },
       "importantInfoSource": "https://japannetclinic.com/ja/mounjaro/",
-      "lastChecked": "2026-12-12",
+      "lastChecked": "2026-12-15",
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://japannetclinic.com/ja/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -11665,7 +11665,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-15",
         "source": "https://www.womens.eastcl.com/price/",
         "lines": [
           {
@@ -11716,7 +11716,7 @@
         "subscriptionNotice": "https://www.womens.eastcl.com/news/%e5%ae%9a%e6%9c%9f%e9%85%8d%e9%80%81%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
       },
       "importantInfoSource": "https://www.womens.eastcl.com/diet/",
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.womens.eastcl.com/diet/",
@@ -11931,28 +11931,28 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://goyokikidoctor.com/prescription/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 39350
+            "jpy": 10522
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 66650
+            "jpy": 20744
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 105650
+            "jpy": 32764
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 138150
+            "jpy": 39686
           }
         ],
         "tax": true,
@@ -11988,7 +11988,7 @@
         "mounjaroAndVisitors": "https://goyokikidoctor.com/prescription/mounjaro/"
       },
       "importantInfoSource": "https://goyokikidoctor.com/prescription/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "walkIn": "online-only",
       "walkInSource": "https://goyokikidoctor.com/prescription/mounjaro/",
@@ -12032,7 +12032,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://hirosenaika-cl.com/menu/medical-diet/",
         "lines": [
           {
@@ -12081,7 +12081,7 @@
         "access": "https://hirosenaika-cl.com/menu/medical-diet/"
       },
       "importantInfoSource": "https://hirosenaika-cl.com/menu/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official: 5 mg 1ヶ月分（4本）21,000 yen tax included, swabs included.",
       "walkIn": "yes-reserve-recommended",
@@ -12392,7 +12392,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.nihonbashiclinic.jp/en/mounjaro/",
         "lines": [
           {
@@ -12445,7 +12445,7 @@
         "howItWorks": "https://www.nihonbashiclinic.jp/en/"
       },
       "importantInfoSource": "https://www.nihonbashiclinic.jp/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "walkIn": "online-only",
       "walkInSource": "https://www.nihonbashiclinic.jp/medicine-online/mounjaro/",
       "walkInChecked": "2026-12-02",
@@ -12580,7 +12580,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-04",
+        "checked": "2026-12-15",
         "source": "https://shibuya-hifuka.jp/mounjaro/",
         "lines": [
           {
@@ -12638,7 +12638,7 @@
         "mounjaroAndVisitors": "https://shibuya-hifuka.jp/wppage/?p=6017"
       },
       "importantInfoSource": "https://shibuya-hifuka.jp/",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://shibuya-hifuka.jp/faq.html",
@@ -12810,7 +12810,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro.html",
         "lines": [
           {
@@ -12885,7 +12885,7 @@
         "online": "https://www.shinjyuku-ekimae-clinic.info/naika/mounjaro_online.html"
       },
       "importantInfoSource": "https://www.shinjyuku-ekimae-clinic.info/access.html",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "walkIn": "yes",
       "walkInSource": "https://www.shinjyuku-ekimae-clinic.info/first.html",
       "walkInChecked": "2026-12-02",
@@ -12976,7 +12976,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://skinlabtokyo.com/en/mounjaro",
         "lines": [
           {
@@ -13087,7 +13087,7 @@
         "koreanPage": "https://skinlabtokyo.com/ko/mounjaro"
       },
       "importantInfoSource": "https://skinlabtokyo.com/en/mounjaro",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Prices for 1 month (4 pens) and 3 months (12 pens), tax and consultation included (consultation ¥0): 2.5 mg ¥14,980 / ¥44,940, 5 mg ¥27,800 / ¥83,400, 7.5 mg ¥36,800 / ¥110,400, 10 mg ¥42,800 / ¥128,400, 12.5 mg ¥47,800 / ¥143,400, 15 mg ¥52,800 / ¥158,400. The consultation is a video call. Pick up at the clinic for free, or have it delivered to your hotel: room temperature +¥2,000 or chilled +¥2,500 (Okinawa and outlying islands ¥1,000 more). Same-day courier to hotels in Tokyo's 23 wards +¥3,980. Full refund if the doctor does not prescribe. English prescription certificate is optional, at extra cost.",
       "walkIn": "reservation-required",
@@ -13134,7 +13134,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://diet.wellnest-clinic.jp/",
         "lines": [
           {
@@ -13213,7 +13213,7 @@
         "access": "https://diet.wellnest-clinic.jp/"
       },
       "importantInfoSource": "https://diet.wellnest-clinic.jp/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://diet.wellnest-clinic.jp/",
@@ -13247,7 +13247,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.zenclinic.jp/glp1-medical/",
         "lines": [
           {
@@ -13289,7 +13289,7 @@
         "access": "https://www.zenclinic.jp/glp1-medical/"
       },
       "importantInfoSource": "https://www.zenclinic.jp/glp1-medical/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -13395,7 +13395,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://diet.ehealthclinic.jp/en",
         "lines": [
           {
@@ -13461,7 +13461,7 @@
         "howItWorks": "https://diet.ehealthclinic.jp/en"
       },
       "importantInfoSource": "https://ehealthclinic.jp/access/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "walkIn": "reservation-required",
       "walkInSource": "https://ehealthclinic.jp/faq/",
       "walkInChecked": "2026-12-02",
@@ -13504,7 +13504,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.hiro-clinic.or.jp/beauty/troubles/diet/",
         "lines": [
           {
@@ -13553,7 +13553,7 @@
         "access": "https://www.hiro-clinic.or.jp/beauty/troubles/diet/"
       },
       "importantInfoSource": "https://www.hiro-clinic.or.jp/beauty/troubles/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Shipping 1,650 yen (Hokkaido/Okinawa 2,200 yen) when delivered.",
       "walkIn": "unknown",
@@ -13698,7 +13698,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://e-clinic.gr.jp/medical_diet/",
         "lines": [
           {
@@ -13766,7 +13766,7 @@
         "access": "https://e-clinic.gr.jp/medical_diet/"
       },
       "importantInfoSource": "https://e-clinic.gr.jp/medical_diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "reservation-required",
@@ -13880,7 +13880,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://shinjuku.clinic/private.html",
         "lines": [
           {
@@ -13927,7 +13927,7 @@
         "access": "https://shinjuku.clinic/private.html"
       },
       "importantInfoSource": "https://shinjuku.clinic/private.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://shinjuku.clinic/first.html",
@@ -13965,7 +13965,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://hinyouki-shokaki.jp/%e6%96%99%e9%87%91%e8%a1%a8",
         "lines": [
           {
@@ -14015,7 +14015,7 @@
         "mounjaro": "https://hinyouki-shokaki.jp/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%ef%bc%88%e6%9d%a5%e9%99%a2%e3%81%a7%e3%82%82%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%81%a7%e3%82%82"
       },
       "importantInfoSource": "https://hinyouki-shokaki.jp/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%ef%bc%88%e6%9d%a5%e9%99%a2%e3%81%a7%e3%82%82%e3%82%aa%e3%83%b3%e3%83%a9%e3%82%a4%e3%83%b3%e3%81%a7%e3%82%82",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "addressToConfirm": true,
       "areaInferred": true,
@@ -14061,7 +14061,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.shibuya-msc.jp/price-list/",
         "lines": [
           {
@@ -14119,7 +14119,7 @@
         "access": "https://www.shibuya-msc.jp/price-list/"
       },
       "importantInfoSource": "https://www.shibuya-msc.jp/price-list/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://www.shibuya-msc.jp/faq/",
@@ -14259,7 +14259,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://roppongi-skin.com/method/mounjaro/",
         "lines": [
           {
@@ -14302,7 +14302,7 @@
         "access": "https://roppongi-skin.com/method/mounjaro/"
       },
       "importantInfoSource": "https://roppongi-skin.com/method/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://roppongi-skin.com/aboutus/flow/",
@@ -14671,7 +14671,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://yokohama.tifaclinic.jp/menu/",
         "lines": [
           {
@@ -14723,7 +14723,7 @@
         "access": "https://yokohama.tifaclinic.jp/menu/"
       },
       "importantInfoSource": "https://yokohama.tifaclinic.jp/menu/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://yokohama.tifaclinic.jp/menu/",
@@ -14760,7 +14760,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.unmed-clinic.jp/mounjaro",
         "lines": [
           {
@@ -14812,7 +14812,7 @@
         "access": "https://www.unmed-clinic.jp/mounjaro"
       },
       "importantInfoSource": "https://www.unmed-clinic.jp/mounjaro",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.unmed-clinic.jp/mounjaro",
@@ -14856,7 +14856,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://yokohamafront-clinic.jp/diet.html",
         "lines": [
           {
@@ -14895,7 +14895,7 @@
         "access": "https://yokohamafront-clinic.jp/diet.html"
       },
       "importantInfoSource": "https://yokohamafront-clinic.jp/diet.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://yokohamafront-clinic.jp/first.html",
@@ -14939,7 +14939,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://hongodai-hc.com/%e8%82%a5%e6%ba%80%e7%97%87%e5%a4%96%e6%9d%a5%ef%bc%88%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e5%a4%96%e6%9d%a5%ef%bc%89",
         "lines": [
           {
@@ -14993,7 +14993,7 @@
         "access": "https://hongodai-hc.com/%e8%82%a5%e6%ba%80%e7%97%87%e5%a4%96%e6%9d%a5%ef%bc%88%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e5%a4%96%e6%9d%a5%ef%bc%89"
       },
       "importantInfoSource": "https://hongodai-hc.com/%e8%82%a5%e6%ba%80%e7%97%87%e5%a4%96%e6%9d%a5%ef%bc%88%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e5%a4%96%e6%9d%a5%ef%bc%89",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://hongodai-hc.com/?p=1442",
@@ -15081,7 +15081,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://dr-iryoubody-clinic.com/price/",
         "lines": [
           {
@@ -15131,7 +15131,7 @@
         "access": "https://dr-iryoubody-clinic.com/access/"
       },
       "importantInfoSource": "https://dr-iryoubody-clinic.com/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://dr-iryoubody-clinic.com/price/",
@@ -15336,7 +15336,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.healthmanagementclinic.com/obesity/",
         "lines": [
           {
@@ -15380,7 +15380,7 @@
         "access": "https://www.healthmanagementclinic.com/access/"
       },
       "importantInfoSource": "https://www.healthmanagementclinic.com/obesity/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://www.healthmanagementclinic.com/obesity/mounjaro_noweightloss/",
@@ -15497,7 +15497,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://beans-mc.jp/treatment/mounjaro/",
         "lines": [
           {
@@ -15546,7 +15546,7 @@
         "access": "https://beans-mc.jp/access/"
       },
       "importantInfoSource": "https://beans-mc.jp/treatment/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://beans-mc.jp/access/",
@@ -15732,7 +15732,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.kandacli.com/",
         "lines": [
           {
@@ -15771,7 +15771,7 @@
         "access": "https://www.kandacli.com/access"
       },
       "importantInfoSource": "https://www.kandacli.com/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.kandacli.com/",
@@ -15837,7 +15837,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://renex.roppongi.clinic/menu/medical-diet/",
         "lines": [
           {
@@ -15881,7 +15881,7 @@
         "access": "https://renex.roppongi.clinic/"
       },
       "importantInfoSource": "https://renex.roppongi.clinic/menu/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://renex.roppongi.clinic/faq/",
@@ -16095,7 +16095,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://shinjuku-naika.clinic/service/obesity",
         "lines": [
           {
@@ -16139,7 +16139,7 @@
         "access": "https://shinjuku-naika.clinic/access/"
       },
       "importantInfoSource": "https://shinjuku-naika.clinic/service/obesity",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://shinjuku-naika.clinic/access/",
@@ -16229,7 +16229,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-02",
+        "checked": "2026-12-15",
         "source": "https://naika.clinic/blog/mounjaro-continuation-price/",
         "lines": [
           {
@@ -16378,7 +16378,7 @@
         "access": "https://naika.clinic/"
       },
       "importantInfoSource": "https://naika.clinic/medical/mounjaro.html",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://naika.clinic/medical/mounjaro.html",
@@ -16478,7 +16478,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://tokyo-shinagawafront-clinic.nanshukai.jp/diet.html",
         "lines": [
           {
@@ -16522,7 +16522,7 @@
         "access": "https://tokyo-shinagawafront-clinic.nanshukai.jp/clinic.html"
       },
       "importantInfoSource": "https://tokyo-shinagawafront-clinic.nanshukai.jp/diet.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://tokyo-shinagawafront-clinic.nanshukai.jp/first.html",
@@ -16612,7 +16612,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://uonc.jp/medical/private_medicalcare/",
         "lines": [
           {
@@ -16656,7 +16656,7 @@
         "access": "https://uonc.jp/access/"
       },
       "importantInfoSource": "https://uonc.jp/medical/private_medicalcare/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://uonc.jp/first/",
@@ -16744,7 +16744,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://willbe-clinic.com/slimming/price/",
         "lines": [
           {
@@ -16789,7 +16789,7 @@
         "access": "https://willbe-clinic.com/epilation/clinic/ginza/"
       },
       "importantInfoSource": "https://willbe-clinic.com/slimming/menu/glp1/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://willbe-clinic.com/slimming/menu/glp1/",
@@ -16865,7 +16865,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://willbe-clinic.com/slimming/price/",
         "lines": [
           {
@@ -16910,7 +16910,7 @@
         "access": "https://willbe-clinic.com/epilation/clinic/shinjuku/"
       },
       "importantInfoSource": "https://willbe-clinic.com/slimming/menu/glp1/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://willbe-clinic.com/slimming/menu/glp1/",
@@ -17459,7 +17459,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://light-clinic.co.jp/clinic/osaka/",
         "lines": [
           {
@@ -17536,7 +17536,7 @@
         "mounjaroAndVisitors": "https://light-clinic.co.jp/faq/"
       },
       "importantInfoSource": "https://light-clinic.co.jp/clinic/osaka/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://light-clinic.co.jp/faq/",
@@ -17614,7 +17614,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://private-skin.clinic/price/",
         "lines": [
           {
@@ -17684,7 +17684,7 @@
         "priceRevision": "https://private-skin.clinic/magazine/manjaro-price-revision/"
       },
       "importantInfoSource": "https://private-skin.clinic/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://private-skin.clinic/faq/",
@@ -17763,7 +17763,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://light-clinic.co.jp/price-nagoya/",
         "lines": [
           {
@@ -17841,7 +17841,7 @@
         "mounjaroAndVisitors": "https://light-clinic.co.jp/faq/"
       },
       "importantInfoSource": "https://light-clinic.co.jp/price-nagoya/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://light-clinic.co.jp/faq/",
@@ -18122,7 +18122,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
         "lines": [
           {
@@ -18186,7 +18186,7 @@
         "access": "https://light-clinic.com/clinic-shibuya/"
       },
       "importantInfoSource": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Hours shown are the clinic's general hours.",
       "walkIn": "reservation-required",
@@ -18309,7 +18309,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
         "lines": [
           {
@@ -18373,7 +18373,7 @@
         "access": "https://light-clinic.com/clinic-takadanobaba/"
       },
       "importantInfoSource": "https://light-clinic.com/beautyhealthy/medical-diet/mounjaro/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official: drug price plus consult 1,100 yen (in-clinic 5 mg 4 pens total 17,100). Online adds 1,100 yen shipping. Weekend evening slots marked ※ on the official table are not shown.",
       "walkIn": "reservation-required",
@@ -18494,7 +18494,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://face-skin-clinic.com/11-12/",
         "lines": [
           {
@@ -18539,7 +18539,7 @@
         "clinic": "https://face-skin-clinic.com/"
       },
       "importantInfoSource": "https://face-skin-clinic.com/11-12/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official Nov–Dec 2026 price list (tax included). Extra 1,000 yen off with Instagram follow + mention.",
       "walkIn": "unknown",
@@ -18590,7 +18590,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://apolloclinic.jp/price",
         "lines": [
           {
@@ -18629,7 +18629,7 @@
         "faq": "https://apolloclinic.jp/faq"
       },
       "importantInfoSource": "https://apolloclinic.jp/price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official price list shows 'マンジャロ（5mg）1ヶ月分 16,500' (tax included); pen count per month not printed. Counseling 3,300 yen unless a treatment is done the same day (official FAQ). Irregular holidays.",
       "walkIn": "yes-reserve-recommended",
@@ -19047,7 +19047,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://shibuyakimuraclinic.com/price/",
         "lines": [
           {
@@ -19130,7 +19130,7 @@
         "visitors": "https://shibuyakimuraclinic.com/faq/"
       },
       "importantInfoSource": "https://shibuyakimuraclinic.com/price/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official price from 2026-08-03. Official site says English and Chinese support available.",
       "walkIn": "reservation-required",
@@ -19244,7 +19244,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-04",
+        "checked": "2026-12-15",
         "source": "https://landg.or.jp/price/",
         "lines": [
           {
@@ -19313,7 +19313,7 @@
         "menu": "https://landg.or.jp/menu/oral-medicine/"
       },
       "importantInfoSource": "https://landg.or.jp/price/",
-      "lastChecked": "2026-12-04",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Checked 4 Dec 2026. New prices from Dec 4, tax included. Supply is unstable, so the dose or number of pens you want may not be available. Blood test ¥5,500 and prescription certificate ¥5,500 are extra.",
       "notes": {
@@ -19365,7 +19365,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://ubomote.net/price",
         "lines": [
           {
@@ -19409,7 +19409,7 @@
         "access": "https://ubomote.net/access"
       },
       "importantInfoSource": "https://ubomote.net/price",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official price list; tax treatment and consult fee not stated.",
       "walkIn": "reservation-required",
@@ -19492,7 +19492,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://ginza.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -19537,7 +19537,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://ginza.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
@@ -19617,7 +19617,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://shinjuku.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -19662,7 +19662,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://shinjuku.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
@@ -19711,7 +19711,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://yokohama.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -19756,7 +19756,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://yokohama.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
@@ -19835,7 +19835,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://osaka.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -19880,7 +19880,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://osaka.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
@@ -19929,7 +19929,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://sapporo.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -19974,7 +19974,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://sapporo.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "A user reported Mounjaro was out of stock (Dec 2026). Check by LINE before visiting. Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "notes": {
@@ -20033,7 +20033,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://sendai.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -20078,7 +20078,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://sendai.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (all branches): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. 10 mg is Fukuoka only. Pen count per month not printed (Mounjaro boxes hold 2 pens).",
       "walkIn": "unknown",
@@ -20166,7 +20166,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.hosoge.com/news_detail?actual_object_id=1533",
         "lines": [
           {
@@ -20241,7 +20241,7 @@
         "clinic": "https://www.hosoge.com/"
       },
       "importantInfoSource": "https://www.hosoge.com/news_detail?actual_object_id=1533",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official price from 2026-06-01. In-clinic: drug price only. Online adds 1,000 yen shipping. No appointment needed. The clinic's site has a Mounjaro price-change notice (date not captured). The prices shown here were checked on 1 Dec 2026, so please check with the clinic for the current price.",
       "walkIn": "yes",
@@ -20255,7 +20255,7 @@
       "pinAccuracy": "building",
       "reservationOnly": false,
       "onlineOnly": false,
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "id": "yonago-yamamoto",
       "name": "Yamamoto Clinic",
       "nameJa": "山本クリニック",
@@ -20334,7 +20334,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://yamamotoclinic.or.jp/beauty/m-diet/",
         "lines": [
           {
@@ -20571,7 +20571,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://kawagoe.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -20616,7 +20616,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://kawagoe.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (Kawagoe TA Clinic listed): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
       "walkIn": "unknown",
@@ -20668,7 +20668,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://takasaki.taclinic.jp/price/surgery_other/",
         "lines": [
           {
@@ -20713,7 +20713,7 @@
         "chinese": "https://china.taclinic.jp/"
       },
       "importantInfoSource": "https://takasaki.taclinic.jp/price/surgery_other/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official TA Clinic group price (Takasaki TA Clinic listed): 5 mg '1ヵ月' 24,000 yen, shown as 12,000 yen per box; 2.5 mg 14,000 and 7.5 mg 35,000 per month. Pen count per month not printed (Mounjaro boxes hold 2 pens). Irregular closed days are listed on the access page.",
       "walkIn": "unknown",
@@ -20724,7 +20724,7 @@
       "pinAccuracy": "building",
       "reservationOnly": false,
       "onlineOnly": false,
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "id": "hiroshima-funairi",
       "name": "Funairi Otona Kodomo General Clinic",
       "nameJa": "舟入おとなこども総合診療クリニック",
@@ -20806,7 +20806,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.funairi-otona-kodomo.com/treatment/private-medical-care.html",
         "lines": [
           {
@@ -20866,7 +20866,7 @@
       "pinAccuracy": "building",
       "reservationOnly": false,
       "onlineOnly": false,
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "id": "sakai-kume",
       "name": "Kume Clinic (Dermatology & Ophthalmology)",
       "nameJa": "皮ふ科眼科くめクリニック",
@@ -20963,7 +20963,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://kume-clinic-cosme.com/product/%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad5-0%ef%bd%8d%ef%bd%87-4%e6%9c%ac/",
         "lines": [
           {
@@ -21105,7 +21105,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://www.kajiyama-clinic.com/news/1434",
         "lines": [
           {
@@ -21165,7 +21165,7 @@
         "access": "https://www.kajiyama-clinic.com/access"
       },
       "importantInfoSource": "https://www.kajiyama-clinic.com/news/1434",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://www.kajiyama-clinic.com/?page_id=3301",
@@ -21395,7 +21395,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-02",
+        "checked": "2026-12-15",
         "source": "https://www.ys-med.com/diet/ja/mounjaro/",
         "lines": [
           {
@@ -21503,7 +21503,7 @@
         "access": "https://www.ys-med.com/"
       },
       "importantInfoSource": "https://www.ys-med.com/diet/ja/mounjaro/",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://www.ys-med.com/zepbound-jp/",
@@ -21544,7 +21544,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://n-naika.net/examination/examination06/",
         "lines": [
           {
@@ -21579,7 +21579,7 @@
         "access": "https://n-naika.net/"
       },
       "importantInfoSource": "https://n-naika.net/examination/examination06/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://n-naika.net/reservation/",
@@ -21606,38 +21606,38 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://koyama-naika.com/medical/medical13.html",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 3120
+            "jpy": 4720
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 4300
+            "jpy": 7460
           },
           {
             "doseMg": "7.5",
             "pens": 1,
-            "jpy": 5800
+            "jpy": 9350
           },
           {
             "doseMg": "10",
             "pens": 1,
-            "jpy": 7400
+            "jpy": 10600
           },
           {
             "doseMg": "12.5",
             "pens": 1,
-            "jpy": 8900
+            "jpy": 11900
           },
           {
             "doseMg": "15",
             "pens": 1,
-            "jpy": 9900
+            "jpy": 12900
           }
         ],
         "tax": true,
@@ -21666,7 +21666,7 @@
         "access": "https://koyama-naika.com/"
       },
       "importantInfoSource": "https://koyama-naika.com/medical/medical13.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://koyama-naika.com/",
@@ -21698,7 +21698,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-03",
+        "checked": "2026-12-15",
         "source": "https://www.tomy1014.com/beauty/diet/",
         "lines": [
           {
@@ -21743,7 +21743,7 @@
         "access": "https://www.tomy1014.com/"
       },
       "importantInfoSource": "https://www.tomy1014.com/beauty/diet/",
-      "lastChecked": "2026-12-03",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://www.tomy1014.com/",
@@ -21940,7 +21940,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://okachi-clinic.jp/en/medical-diet/",
         "lines": [
           {
@@ -21999,7 +21999,7 @@
         "access": "https://okachi-clinic.jp/"
       },
       "importantInfoSource": "https://okachi-clinic.jp/en/medical-diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://okachi-clinic.jp/faq/",
@@ -22030,7 +22030,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://thefastclinic.com/diet/",
         "lines": [
           {
@@ -22079,7 +22079,7 @@
         "access": "https://thefastclinic.com/"
       },
       "importantInfoSource": "https://thefastclinic.com/diet/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://thefastclinic.com/",
@@ -22246,7 +22246,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://yamamoto-naika-clinic.com/menu/diet.html",
         "lines": [
           {
@@ -22305,7 +22305,7 @@
         "access": "https://yamamoto-naika-clinic.com/access/index.html"
       },
       "importantInfoSource": "https://yamamoto-naika-clinic.com/menu/diet.html",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Official prices are per pen, tax included. A monthly estimate on the same page for the introductory 2.5 mg dose is first-visit fee + ¥12,000 and up (4 weekly injections); the first-visit fee amount is not stated. The previous 4-pen totals matched 4 × these per-pen prices.",
       "walkIn": "yes",
@@ -22400,7 +22400,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://miraistcclinic.com/treatment-menu/",
         "lines": [
           {
@@ -22454,7 +22454,7 @@
         "access": "https://miraistcclinic.com/access/"
       },
       "importantInfoSource": "https://miraistcclinic.com/treatment-menu/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://miraistcclinic.com/",
@@ -22546,7 +22546,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-15",
         "source": "https://aiwa-clinic.jp/self",
         "lines": [
           {
@@ -22596,7 +22596,7 @@
         "access": "https://aiwa-clinic.jp/"
       },
       "importantInfoSource": "https://aiwa-clinic.jp/self",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "yes",
       "walkInSource": "https://aiwa-clinic.jp/self",
@@ -28123,7 +28123,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-08",
+        "checked": "2026-12-15",
         "source": "https://x.com/pique_cilnic_mj/status/2129873300683972838",
         "lines": [
           {
@@ -28249,7 +28249,7 @@
         "firstVisit": "https://pique-clinic.com/first-visit/"
       },
       "importantInfoSource": "https://pique-clinic.com/",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "New prices for visits from 11 Dec 2026, tax included. 2.5 mg and 5 mg are not available on 8–10 Dec 2026. 10 mg can be bought for up to 6 months, and 12.5 mg and 15 mg for up to 3 months. If you're taking Mounjaro out of Japan, you need an English prescription certificate (¥5,500 incl. tax). Book by LINE; the clinic does not take phone bookings. Mounjaro arrived on Dec 9. Only people who booked 2.5 mg or 5 mg for Dec 8–10 before 18:20 on Dec 7, and cancelled after that time, can come without a reservation from Dec 9 to Dec 29, until 14:00, at the Dec 7 price. Please bring your booking and cancellation emails. The clinic takes a break from 14:30 to 15:30.",
       "notes": {
@@ -28343,7 +28343,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-05",
+        "checked": "2026-12-15",
         "source": "https://lipolab.tokyo/news/120702-2/",
         "lines": [
           {
@@ -28422,7 +28422,7 @@
         "access": "https://lipolab.tokyo/mounjaro/"
       },
       "importantInfoSource": "https://lipolab.tokyo/mounjaro/",
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://lipolab.tokyo/mounjaro/",
@@ -28467,7 +28467,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://ryogoku-yokozuna-clinic.jp/%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%8c%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%ef%bc%88mounjaro%ef%bc%89%e3%80%8d",
         "lines": [
           {
@@ -28505,7 +28505,7 @@
         "clinic": "https://ryogoku-yokozuna-clinic.jp/"
       },
       "importantInfoSource": "https://ryogoku-yokozuna-clinic.jp/%e3%83%a1%e3%83%87%e3%82%a3%e3%82%ab%e3%83%ab%e3%83%80%e3%82%a4%e3%82%a8%e3%83%83%e3%83%88%e3%80%8c%e3%83%9e%e3%83%b3%e3%82%b8%e3%83%a3%e3%83%ad%ef%bc%88mounjaro%ef%bc%89%e3%80%8d",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "In-person clinic at JR Ryogoku Station (0 minutes on foot from the east exit, 3 minutes from the west exit). Mounjaro for 1 month (4 pens), tax included: 2.5 mg ¥13,200, 5 mg ¥26,400. A first-visit fee of ¥3,300 and a revisit fee of ¥1,100 are charged separately.",
       "notes": {
@@ -28547,7 +28547,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://www.honenaika.com/ko/mounjaro/",
         "lines": [
           {
@@ -28590,7 +28590,7 @@
         "clinic": "https://www.honenaika.com/medical-subject/diet-outpatient/"
       },
       "importantInfoSource": "https://www.honenaika.com/ko/mounjaro/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro 2.5 mg, tax included: 1 pen ¥3,500, 4 pens ¥14,000. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
       "notes": {
@@ -28877,7 +28877,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://katayamaclinic.com/medicaldiet",
         "lines": [
           {
@@ -28921,7 +28921,7 @@
         "clinic": "https://katayamaclinic.com/"
       },
       "importantInfoSource": "https://katayamaclinic.com/medicaldiet",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "No reservation needed: you can be seen any time during opening hours. Mounjaro price per pen, tax included: 2.5 mg ¥3,500, 5 mg ¥6,000, 7.5 mg ¥8,000. First visit ¥1,000, revisit ¥500. A screening blood test (HbA1c) is required at the first visit only: ¥2,000.",
       "notes": {
@@ -28959,128 +28959,123 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://mb-clinic.jp/fee/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 3980
+            "jpy": 5000
           },
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 14400
+            "jpy": 18000
           },
           {
             "doseMg": "2.5",
             "pens": 8,
-            "jpy": 27840
+            "jpy": 35200
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 39000
+            "jpy": 51600
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 6980
+            "jpy": 8800
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 25200
+            "jpy": 34000
           },
           {
             "doseMg": "5",
             "pens": 8,
-            "jpy": 47840
+            "jpy": 67200
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 66000
+            "jpy": 99600
           },
           {
             "doseMg": "7.5",
             "pens": 1,
-            "jpy": 8980
+            "jpy": 11500
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 33200
+            "jpy": 44000
           },
           {
             "doseMg": "7.5",
             "pens": 8,
-            "jpy": 63840
+            "jpy": 86400
           },
           {
             "doseMg": "7.5",
-            "pens": 12,
-            "jpy": 87000
-          },
-          {
-            "doseMg": "10",
-            "pens": 1,
-            "jpy": 12980
-          },
-          {
-            "doseMg": "10",
-            "pens": 4,
-            "jpy": 48000
-          },
-          {
-            "doseMg": "10",
-            "pens": 8,
-            "jpy": 91840
-          },
-          {
-            "doseMg": "10",
             "pens": 12,
             "jpy": 126000
           },
           {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 14000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 52000
+          },
+          {
+            "doseMg": "10",
+            "pens": 8,
+            "jpy": 100000
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 144000
+          },
+          {
             "doseMg": "12.5",
             "pens": 1,
-            "jpy": 15980
+            "jpy": 17000
           },
           {
             "doseMg": "12.5",
             "pens": 4,
-            "jpy": 59200
+            "jpy": 64000
           },
           {
             "doseMg": "12.5",
             "pens": 8,
-            "jpy": 111840
+            "jpy": 124000
           },
           {
             "doseMg": "12.5",
             "pens": 12,
-            "jpy": 156000
-          },
-          {
-            "doseMg": "15",
-            "pens": 1,
-            "jpy": 18980
+            "jpy": 180000
           },
           {
             "doseMg": "15",
             "pens": 4,
-            "jpy": 70400
+            "jpy": 74000
           },
           {
             "doseMg": "15",
             "pens": 8,
-            "jpy": 131840
+            "jpy": 144000
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 186000
+            "jpy": 210000
           }
         ],
         "tax": true,
@@ -29107,15 +29102,15 @@
         "clinic": "https://mb-clinic.jp/"
       },
       "importantInfoSource": "https://mb-clinic.jp/fee/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
-      "priceNote": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥3,980 / ¥14,400 / ¥27,840 / ¥39,000; 5 mg ¥6,980 / ¥25,200 / ¥47,840 / ¥66,000; 7.5 mg ¥8,980 / ¥33,200 / ¥63,840 / ¥87,000; 10 mg ¥12,980 / ¥48,000 / ¥91,840 / ¥126,000; 12.5 mg ¥15,980 / ¥59,200 / ¥111,840 / ¥156,000; 15 mg ¥18,980 / ¥70,400 / ¥131,840 / ¥186,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+      "priceNote": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥35,200 / ¥51,600; 5 mg ¥8,800 / ¥34,000 / ¥67,200 / ¥99,600; 7.5 mg ¥11,500 / ¥44,000 / ¥86,400 / ¥126,000; 10 mg ¥14,000 / ¥52,000 / ¥100,000 / ¥144,000; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥144,000 / ¥210,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "lang": "en",
         "gloss": {
-          "en": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥3,980 / ¥14,400 / ¥27,840 / ¥39,000; 5 mg ¥6,980 / ¥25,200 / ¥47,840 / ¥66,000; 7.5 mg ¥8,980 / ¥33,200 / ¥63,840 / ¥87,000; 10 mg ¥12,980 / ¥48,000 / ¥91,840 / ¥126,000; 12.5 mg ¥15,980 / ¥59,200 / ¥111,840 / ¥156,000; 15 mg ¥18,980 / ¥70,400 / ¥131,840 / ¥186,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
-          "ko": "마운자로 가격, 세금 포함. 1펜 / 4펜 / 8펜 / 12펜: 2.5mg 3,980엔 / 14,400엔 / 27,840엔 / 39,000엔; 5mg 6,980엔 / 25,200엔 / 47,840엔 / 66,000엔; 7.5mg 8,980엔 / 33,200엔 / 63,840엔 / 87,000엔; 10mg 12,980엔 / 48,000엔 / 91,840엔 / 126,000엔; 12.5mg 15,980엔 / 59,200엔 / 111,840엔 / 156,000엔; 15mg 18,980엔 / 70,400엔 / 131,840엔 / 186,000엔. 초진료 3,300엔(시술을 함께 받으면 무료). 스스로 주사하기 어려운 분을 위한 직원 주사 2,200엔.",
+          "en": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥35,200 / ¥51,600; 5 mg ¥8,800 / ¥34,000 / ¥67,200 / ¥99,600; 7.5 mg ¥11,500 / ¥44,000 / ¥86,400 / ¥126,000; 10 mg ¥14,000 / ¥52,000 / ¥100,000 / ¥144,000; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥144,000 / ¥210,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+          "ko": "마운자로 가격, 세금 포함. 1펜 / 4펜 / 8펜 / 12펜: 2.5mg 5,000엔 / 18,000엔 / 35,200엔 / 51,600엔; 5mg 8,800엔 / 34,000엔 / 67,200엔 / 99,600엔; 7.5mg 11,500엔 / 44,000엔 / 86,400엔 / 126,000엔; 10mg 14,000엔 / 52,000엔 / 100,000엔 / 144,000엔; 12.5mg 17,000엔 / 64,000엔 / 124,000엔 / 180,000엔; 15mg(1펜 판매 없음) 74,000엔 / 144,000엔 / 210,000엔. 초진료 3,300엔(시술을 함께 받으면 무료). 스스로 주사하기 어려운 분을 위한 직원 주사 2,200엔.",
           "es": "Precio de Mounjaro, impuestos incluidos. 1 pluma / 4 / 8 / 12 plumas: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Primera visita ¥3.300 (gratis si también se hace un tratamiento). Inyección por el personal para quien no pueda inyectarse: ¥2.200.",
           "de": "Mounjaro-Preis, inkl. Steuern. 1 Pen / 4 / 8 / 12 Pens: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Erstbesuch ¥3.300 (kostenlos, wenn auch eine Behandlung erfolgt). Injektion durch das Personal für Personen, die sich nicht selbst spritzen können: ¥2.200."
         }
@@ -29143,7 +29138,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://arizumi-clinic.com/treatment/diet/",
         "lines": [
           {
@@ -29190,7 +29185,7 @@
         "price": "https://arizumi-clinic.com/treatment/diet/"
       },
       "importantInfoSource": "https://arizumi-clinic.com/treatment/diet/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Mounjaro for 4 pens (about 1 month), tax included, consultation and InBody measurement included: 2.5 mg ¥14,800, 5 mg ¥29,800, 7.5 mg ¥39,800, 10 mg ¥55,000. Optional tests: CT visceral fat measurement ¥4,000, blood test ¥3,000–5,000. Not prescribed to people who are pregnant, breastfeeding or planning pregnancy, with severe stomach or bowel disorders, a history of pancreatitis, thyroid or other endocrine disease, BMI under 18.5, or an allergy to the ingredients.",
       "notes": {
@@ -29225,7 +29220,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://one-clinic-umeda.com/price-page/",
         "lines": [
           {
@@ -29308,7 +29303,7 @@
         "mounjaro": "https://one-clinic-umeda.com/manjaro/"
       },
       "importantInfoSource": "https://one-clinic-umeda.com/price-page/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Mounjaro price, tax included, 2 pens / 4 pens (1 month): 2.5 mg ¥8,000 / ¥16,000; 5 mg ¥14,000 / ¥28,000; 7.5 mg ¥20,000 / ¥40,000; 10 mg ¥26,000 / ¥52,000; 12.5 mg ¥32,000 / ¥64,000. Video (online) consultations are also offered.",
       "notes": {
@@ -29344,7 +29339,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
         "lines": [
           {
@@ -29392,7 +29387,7 @@
         "clinic": "https://abecl-ibd.com/"
       },
       "importantInfoSource": "https://abecl-ibd.com/menu/%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%83%80%E3%82%A4%E3%82%A8%E3%83%83%E3%83%88/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Mounjaro price, tax included: 2.5 mg 1 pen ¥3,500, 1 month (4 pens) ¥14,000; 5 mg 1 pen ¥7,000, 1 month (4 pens) ¥28,000. A separate self-injection guidance fee applies.",
       "notes": {
@@ -29435,7 +29430,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://www.odoripark-mensclinic.com/mounjaro/",
         "lines": [
           {
@@ -29514,7 +29509,7 @@
         "price": "https://www.odoripark-mensclinic.com/mounjaro/"
       },
       "importantInfoSource": "https://www.odoripark-mensclinic.com/mounjaro/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Mounjaro price, tax included, 1 month (4 pens): 2.5 mg ¥13,000, 5 mg ¥24,000, 7.5 mg ¥35,000, 10 mg ¥46,000. 3 months (12 pens): 2.5 mg ¥33,000, 5 mg ¥64,000, 7.5 mg ¥92,000, 10 mg ¥124,000. First-month set: 2.5 mg 4 pens ¥12,000. First visit, consultation and prescription fees are ¥0, and an English medical certificate is free. English, Chinese and Korean are all OK. Tax-free purchase is not possible. Closed Mondays and Tuesdays. Directly connected to Odori Station, exit 26 (0 minutes on foot).",
       "notes": {
@@ -29550,7 +29545,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://lab-cl.com/ko/mounjaro/",
         "lines": [
           {
@@ -29627,7 +29622,7 @@
         "price": "https://lab-cl.com/ko/mounjaro/"
       },
       "importantInfoSource": "https://lab-cl.com/ko/mounjaro/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": false,
       "priceNote": "Same prices for people living in Japan and abroad, tax included: 2.5 mg ¥4,000 per pen, 5 mg ¥8,000, 7.5 mg ¥13,200. 4 pens: 2.5 mg ¥16,000, 5 mg ¥32,000; 8 pens: ¥32,000 / ¥64,000; 12 pens: ¥48,000 / ¥96,000. Consultation fee ¥0. English prescription certificate ¥2,000. Walk-ins are accepted during opening hours; booking is faster. Open Mon–Fri 10:00–13:00 and 14:00–21:00; Sat, Sun and holidays 10:00–13:00 and 14:00–19:00 (irregular closing days, check the clinic page).",
       "notes": {
@@ -29933,7 +29928,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-10",
+        "checked": "2026-12-15",
         "source": "https://mankuri.com/",
         "lines": [
           {
@@ -30020,7 +30015,7 @@
         "price": "https://mankuri.com/"
       },
       "importantInfoSource": "https://mankuri.com/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-15",
       "onlineOnly": true,
       "priceNote": "Online consultation only, open 8:00–24:00. Mounjaro price, tax included, consultation and shipping ¥0: 30 days (4 pens) 2.5 mg ¥11,980, 5 mg ¥20,880, 7.5 mg ¥30,640, 10 mg ¥39,390, 12.5 mg ¥47,790, 15 mg ¥55,790; 90 days (12 pens) 2.5 mg ¥31,620, 5 mg ¥54,980, 7.5 mg ¥79,470, 10 mg ¥102,040, 12.5 mg ¥123,710, 15 mg ¥144,350. Longer plans and a first-time coupon (up to ¥3,000 off, via the official LINE account) are also offered.",
       "notes": {
@@ -30039,8 +30034,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-08",
-  "dataVersion": 24,
+  "pricesCheckedOn": "2027-01-09",
+  "dataVersion": 25,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }
