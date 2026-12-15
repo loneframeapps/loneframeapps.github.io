@@ -27,31 +27,6 @@
       }
     },
     {
-      "id": "2026-12-03-tokyo-pique-shibuya",
-      "date": "2026-12-03",
-      "at": "2026-12-03T19:31:00+09:00",
-      "type": "newClinic",
-      "clinicId": "tokyo-pique-shibuya",
-      "text": {
-        "en": {
-          "title": "PIQUE' CLINIC added in Shibuya, with new prices from Dec 4",
-          "body": "We added PIQUE' CLINIC (ピケクリニック) in Shibuya, Tokyo. A user reported new tax-included Mounjaro prices from Friday 4 Dec 2026 (2.5 mg ¥8,980 for 1 month / 4 pens, with other doses and 3-, 6- and 12-month plans). These figures were not on the official website when we checked on 3 Dec 2026, so please confirm prices with the clinic before you visit. 10 mg and above can only be bought for up to 3 months. Non-residents of Japan also need an English prescription certificate (+¥5,500 incl. tax).\n\nYour reports are really helpful. Thank you! If you see a wrong price or stock status, tap \"Report a problem\" on the clinic's page."
-        },
-        "ko": {
-          "title": "시부야 피케 클리닉 추가, 12월 4일부터 새 가격",
-          "body": "도쿄 시부야의 피케 클리닉(PIQUÉ CLINIC, ピケクリニック)을 목록에 추가했습니다. 사용자 제보에 따르면 세금 포함 새 마운자로 가격이 2026년 12월 4일(금)부터 적용됩니다(2.5mg 1개월/4펜 8,980엔, 그 외 용량과 3·6·12개월 계획 포함). 2026년 12월 3일 확인 시점의 공식 사이트에는 이 가격이 나와 있지 않았으니, 방문 전에 클리닉에서 확인해 주세요. 10mg 이상은 최대 3개월분까지만 구매할 수 있습니다. 일본 비거주자는 영문 처방 증명서(+5,500엔, 세금 포함)가 필요합니다.\n\n여러분의 제보가 정말 큰 도움이 됩니다. 감사합니다! 잘못된 가격이나 재고를 발견하면 클리닉 페이지의 '문제 신고' 버튼으로 알려 주세요."
-        },
-        "es": {
-          "title": "PIQUE' CLINIC añadida en Shibuya, con precios nuevos desde el 4 de dic.",
-          "body": "Hemos añadido PIQUE' CLINIC (ピケクリニック) en Shibuya, Tokio. Un usuario informó de nuevos precios de Mounjaro, con impuestos incluidos, a partir del viernes 4 de diciembre de 2026 (2,5 mg ¥8.980 por 1 mes / 4 plumas, con otras dosis y planes de 3, 6 y 12 meses). Estas cifras no estaban en el sitio oficial cuando lo consultamos el 3 de diciembre de 2026, así que confirme los precios con la clínica antes de ir. A partir de 10 mg solo se puede comprar hasta 3 meses. Quienes no residan en Japón también necesitan un certificado de receta en inglés (+¥5.500, impuestos incluidos).\n\nSus avisos son de gran ayuda. ¡Gracias! Si ve un precio o un estado de existencias incorrecto, toque «Informar de un problema» en la página de la clínica."
-        },
-        "de": {
-          "title": "PIQUE' CLINIC in Shibuya ergänzt, neue Preise ab 4. Dez.",
-          "body": "Wir haben die PIQUE' CLINIC (ピケクリニック) in Shibuya, Tokio, ergänzt. Ein Nutzer berichtete von neuen Mounjaro-Preisen inklusive Steuern ab Freitag, dem 4. Dezember 2026 (2,5 mg ¥8.980 für 1 Monat / 4 Pens, weitere Dosierungen sowie 3-, 6- und 12-Monats-Pläne). Diese Beträge standen am 3. Dezember 2026 nicht auf der offiziellen Website; bitte bestätigen Sie die Preise vor dem Besuch bei der Klinik. Ab 10 mg kann höchstens für 3 Monate gekauft werden. Personen ohne Wohnsitz in Japan benötigen außerdem ein englisches Rezeptzertifikat (+¥5.500 inkl. Steuern).\n\nIhre Hinweise sind eine große Hilfe. Vielen Dank! Wenn Sie einen falschen Preis oder Bestand sehen, tippen Sie auf der Seite der Klinik auf „Problem melden“."
-        }
-      }
-    },
-    {
       "id": "2026-12-04-tokyo-silk-stock",
       "date": "2026-12-04",
       "at": "2026-12-04T13:30:00+09:00",
@@ -102,31 +77,6 @@
       }
     },
     {
-      "id": "2026-12-04-oshima-shibuya-stock",
-      "date": "2026-12-04",
-      "at": "2026-12-04T21:00:00+09:00",
-      "type": "stock",
-      "clinicId": "oshima-shibuya",
-      "text": {
-        "en": {
-          "title": "Oshima Dermatology Shibuya: each person can buy up to 1 month (4 pens) of Mounjaro for now.",
-          "body": "Each person can buy up to 1 month (4 pens) of Mounjaro for now at Oshima Dermatology Shibuya, at any dose. The clinic is gradually switching to Zepbound (same medicine, tirzepatide)."
-        },
-        "ko": {
-          "title": "시부야역앞 오시마 피부과: 당분간 마운자로는 1인 1개월분(4펜)까지만 처방합니다.",
-          "body": "시부야역앞 오시마 피부과에서는 당분간 마운자로를 모든 용량 1인 1개월분(4펜)까지만 처방합니다. 같은 성분(티르제파타이드)의 젭바운드로 순차 전환 중입니다."
-        },
-        "es": {
-          "title": "Oshima Dermatology Shibuya: de momento cada persona puede comprar hasta 1 mes (4 plumas) de Mounjaro.",
-          "body": "De momento cada persona puede comprar hasta 1 mes (4 plumas) de Mounjaro en Oshima Dermatology Shibuya, en cualquier dosis. La clínica está pasando poco a poco a Zepbound (mismo medicamento, tirzepatida)."
-        },
-        "de": {
-          "title": "Oshima Dermatology Shibuya: jede Person kann vorerst nur 1 Monat (4 Pens) Mounjaro kaufen.",
-          "body": "Jede Person kann vorerst nur 1 Monat (4 Pens) Mounjaro in der Oshima Dermatology Shibuya kaufen, in jeder Dosis. Die Klinik stellt schrittweise auf Zepbound um (dasselbe Arzneimittel, Tirzepatid)."
-        }
-      }
-    },
-    {
       "id": "2026-12-04-baba-kasuga-stock",
       "date": "2026-12-04",
       "at": "2026-12-04T21:01:00+09:00",
@@ -173,56 +123,6 @@
         "de": {
           "title": "East Ekimae Clinic Women's Clinic Shinjuku: ab 5. Dez. kein Abo-Versand für Erstpatientinnen",
           "body": "Ab 5. Dezember 2026 können Erstpatientinnen der East Ekimae Clinic Women's Clinic Shinjuku (イースト駅前クリニック女性外来 新宿院) den Mounjaro-Abo-Versand nicht nutzen. Normale Verschreibungen gehen wie bisher weiter."
-        }
-      }
-    },
-    {
-      "id": "2026-12-05-slim-clinic-price",
-      "date": "2026-12-05",
-      "at": "2026-12-05T11:40:00+09:00",
-      "type": "price",
-      "clinicId": "slim-clinic-nagasaki",
-      "text": {
-        "en": {
-          "title": "Slim Clinic: new Mounjaro prices from Dec 5; 10 mg and up are cheaper",
-          "body": "Slim Clinic (all partner clinics) has new Mounjaro prices for visits from Dec 5. Existing bookings are charged by the visit date. For one month (4 pens), 2.5 mg is ¥15,000, 5 mg ¥29,000 and 7.5 mg ¥41,000. 10 mg and up are cheaper than before: 10 mg ¥42,500, 12.5 mg ¥52,000 and 15 mg ¥63,000. Longer bookings have a slightly lower monthly rate."
-        },
-        "ko": {
-          "title": "슬림클리닉: 12월 5일 방문분부터 마운자로 가격 변경, 10mg 이상은 기존보다 저렴",
-          "body": "슬림클리닉(전국 제휴 클리닉)은 12월 5일 방문분부터 마운자로 가격을 변경합니다. 이미 예약하신 분도 방문일 기준으로 적용됩니다. 1개월(4펜) 기준 2.5mg 15,000엔, 5mg 29,000엔, 7.5mg 41,000엔입니다. 10mg 이상은 기존보다 저렴합니다(10mg 42,500엔, 12.5mg 52,000엔, 15mg 63,000엔). 2~5개월·6개월은 월 단가가 조금 더 낮습니다."
-        },
-        "es": {
-          "title": "Slim Clinic: nuevos precios de Mounjaro desde el 5 de dic.; 10 mg o más son más baratos",
-          "body": "Slim Clinic (todas las clínicas asociadas) tiene nuevos precios de Mounjaro para las visitas a partir del 5 de diciembre. Las reservas ya hechas se cobran según la fecha de la visita. Por un mes (4 plumas), 2,5 mg cuesta ¥15.000, 5 mg ¥29.000 y 7,5 mg ¥41.000. A partir de 10 mg el precio es más bajo que antes: 10 mg ¥42.500, 12,5 mg ¥52.000 y 15 mg ¥63.000. Las reservas más largas tienen una tarifa mensual un poco más baja."
-        },
-        "de": {
-          "title": "Slim Clinic: neue Mounjaro-Preise ab 5. Dez.; 10 mg und mehr sind günstiger",
-          "body": "Slim Clinic (alle Partnerkliniken) hat neue Mounjaro-Preise für Besuche ab dem 5. Dezember. Bereits gebuchte Termine werden nach dem Besuchsdatum berechnet. Für einen Monat (4 Pens) kostet 2,5 mg ¥15.000, 5 mg ¥29.000 und 7,5 mg ¥41.000. Ab 10 mg ist es günstiger als zuvor: 10 mg ¥42.500, 12,5 mg ¥52.000 und 15 mg ¥63.000. Längere Buchungen haben einen etwas niedrigeren Monatspreis."
-        }
-      }
-    },
-    {
-      "id": "2026-12-05-dmm-price",
-      "date": "2026-12-05",
-      "at": "2026-12-05T16:42:00+09:00",
-      "type": "price",
-      "clinicId": "dmm-online",
-      "text": {
-        "en": {
-          "title": "DMM Online Clinic raises Mounjaro prices and ends multi-month bundles",
-          "body": "DMM Online Clinic now charges ¥18,200 for one month of Mounjaro 2.5 mg (¥17,700/month on its regular-delivery plan). 2- and 3-month bundles are no longer available."
-        },
-        "ko": {
-          "title": "DMM 온라인 클리닉, 마운자로 가격 인상 및 다개월 묶음 판매 종료",
-          "body": "DMM 온라인 클리닉의 마운자로 2.5mg 1개월분 가격은 18,200엔입니다(정기 배송 플랜은 월 17,700엔). 2개월·3개월 묶음 구매는 더 이상 제공되지 않습니다."
-        },
-        "es": {
-          "title": "DMM Online Clinic sube los precios de Mounjaro y deja de ofrecer packs de varios meses",
-          "body": "DMM Online Clinic ahora cobra ¥18.200 por un mes de Mounjaro de 2,5 mg (¥17.700 al mes en su plan de envío periódico). Los packs de 2 y 3 meses ya no están disponibles."
-        },
-        "de": {
-          "title": "DMM Online Clinic erhöht die Mounjaro-Preise und stellt Mehr-Monats-Pakete ein",
-          "body": "DMM Online Clinic verlangt jetzt ¥18.200 für einen Monat Mounjaro 2,5 mg (¥17.700/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete sind nicht mehr erhältlich."
         }
       }
     },
@@ -376,31 +276,6 @@
       }
     },
     {
-      "id": "2026-12-08-slim-clinic-price",
-      "date": "2026-12-08",
-      "at": "2026-12-08T10:08:00+09:00",
-      "type": "price",
-      "clinicId": "slim-clinic-nagasaki",
-      "text": {
-        "en": {
-          "title": "Slim Clinic lowers 7.5 mg Mounjaro 1-month price to ¥33,800 at all branches, for visits from Dec 7",
-          "body": "Slim Clinic has lowered the price of one month (4 pens) of Mounjaro 7.5 mg to ¥33,800 at all branches, for visits from Dec 7. Already booked visits are charged by the visit date."
-        },
-        "ko": {
-          "title": "슬림클리닉, 전 지점 마운자로 7.5mg 1개월 가격 33,800엔으로 인하(12월 7일 방문분부터)",
-          "body": "슬림클리닉은 12월 7일 방문분부터 전 지점에서 마운자로 7.5mg 1개월(4펜) 가격을 33,800엔으로 인하합니다. 이미 예약하신 분도 방문일 기준으로 적용됩니다."
-        },
-        "es": {
-          "title": "Slim Clinic baja el precio de 1 mes de Mounjaro 7,5 mg a ¥33.800 en todas sus sedes, para visitas desde el 7 de dic.",
-          "body": "Slim Clinic ha bajado el precio de un mes (4 plumas) de Mounjaro 7,5 mg a ¥33.800 en todas sus sedes, para las visitas a partir del 7 de diciembre. Las visitas ya reservadas se cobran según la fecha de la visita."
-        },
-        "de": {
-          "title": "Slim Clinic senkt den Preis für 1 Monat Mounjaro 7,5 mg an allen Standorten auf ¥33.800, für Besuche ab 7. Dez.",
-          "body": "Slim Clinic hat den Preis für einen Monat (4 Pens) Mounjaro 7,5 mg an allen Standorten auf ¥33.800 gesenkt, für Besuche ab dem 7. Dezember. Bereits gebuchte Besuche werden nach dem Besuchsdatum berechnet."
-        }
-      }
-    },
-    {
       "id": "2026-12-08-light-mental-price",
       "date": "2026-12-08",
       "at": "2026-12-08T10:48:00+09:00",
@@ -501,31 +376,6 @@
       }
     },
     {
-      "id": "2026-12-08-clara-fukuoka-booking-pause",
-      "date": "2026-12-08",
-      "at": "2026-12-08T14:24:00+09:00",
-      "type": "stock",
-      "clinicId": "clara-fukuoka",
-      "text": {
-        "en": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin pauses Mounjaro bookings",
-          "body": "Mounjaro bookings are temporarily paused at Clara Beauty Clinic Fukuoka Tenjin (as of Dec 8, 2026). Stock will be refilled. Please check the clinic's website for updates."
-        },
-        "ko": {
-          "title": "클라라 미용피부과 후쿠오카 텐진점, 마운자로 예약 일시 중단",
-          "body": "클라라 미용피부과 후쿠오카 텐진점은 마운자로 예약을 일시 중단했습니다(2026년 12월 8일 기준). 재고는 다시 채워질 예정이니 방문 전 클리닉 웹사이트에서 최신 정보를 확인하세요."
-        },
-        "es": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin suspende temporalmente las reservas de Mounjaro",
-          "body": "Las reservas de Mounjaro están temporalmente suspendidas en Clara Beauty Clinic Fukuoka Tenjin (a 8 de diciembre de 2026). Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
-        },
-        "de": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin pausiert Mounjaro-Buchungen",
-          "body": "Mounjaro-Buchungen sind bei der Clara Beauty Clinic Fukuoka Tenjin vorübergehend pausiert (Stand: 8. Dezember 2026). Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
-        }
-      }
-    },
-    {
       "id": "2026-12-09-fukuoka-mbcf-price",
       "date": "2026-12-09",
       "at": "2026-12-09T12:28:00+09:00",
@@ -551,31 +401,6 @@
       }
     },
     {
-      "id": "2026-12-09-beauty-on-ginza-stock",
-      "date": "2026-12-09",
-      "at": "2026-12-09T18:35:00+09:00",
-      "type": "stock",
-      "clinicId": "beauty-on-ginza",
-      "text": {
-        "en": {
-          "title": "Beauty On Clinic Ginza (Japan Net Clinic): new bookings paused for 2.5 mg, 5 mg and 7.5 mg Mounjaro",
-          "body": "Beauty On Clinic Ginza (Japan Net Clinic): New bookings for 2.5 mg, 5 mg and 7.5 mg Mounjaro are temporarily paused. 10 mg, 12.5 mg and 15 mg can still be booked. New in-person bookings and shipping to Tsushima are also temporarily paused. Restock of the paused doses is expected around the end of December, but the date is not confirmed. Stock will be refilled. Please check the clinic's website for updates."
-        },
-        "ko": {
-          "title": "뷰티온 클리닉 긴자(재팬넷클리닉): 마운자로 2.5mg·5mg·7.5mg 신규 예약 일시 중단",
-          "body": "뷰티온 클리닉 긴자(재팬넷클리닉): 마운자로 2.5mg·5mg·7.5mg 신규 예약이 일시 중단되었습니다. 10mg·12.5mg·15mg은 계속 예약할 수 있습니다. 대면 진료 신규 예약과 대마도 발송도 일시 중단입니다. 중단된 용량은 12월 말 재입고 예정이지만 날짜는 확정되지 않았습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
-        },
-        "es": {
-          "title": "Beauty On Clinic Ginza (Japan Net Clinic): nuevas reservas suspendidas para Mounjaro de 2,5 mg, 5 mg y 7,5 mg",
-          "body": "Beauty On Clinic Ginza (Japan Net Clinic): Las nuevas reservas de Mounjaro de 2,5 mg, 5 mg y 7,5 mg están temporalmente suspendidas. Las de 10 mg, 12,5 mg y 15 mg se pueden seguir reservando. Las nuevas reservas de consulta presencial y el envío a Tsushima también están temporalmente suspendidos. Se espera que las dosis suspendidas se repongan hacia finales de diciembre, pero la fecha no está confirmada. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
-        },
-        "de": {
-          "title": "Beauty On Clinic Ginza (Japan Net Clinic): neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg pausiert",
-          "body": "Beauty On Clinic Ginza (Japan Net Clinic): Neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg sind vorübergehend pausiert. 10 mg, 12,5 mg und 15 mg können weiterhin gebucht werden. Neue Buchungen für die persönliche Beratung und der Versand nach Tsushima sind ebenfalls vorübergehend pausiert. Die Wiederauffüllung der pausierten Dosierungen wird gegen Ende Dezember erwartet, das Datum ist jedoch nicht bestätigt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
-        }
-      }
-    },
-    {
       "id": "2026-12-10-dmm-price",
       "date": "2026-12-10",
       "at": "2026-12-10T18:33:00+09:00",
@@ -597,31 +422,6 @@
         "de": {
           "title": "DMM Online Clinic senkt die Mounjaro-Preise",
           "body": "DMM Online Clinic verlangt jetzt ¥12.500 für einen Monat Mounjaro 2,5 mg (¥12.000/Monat im regelmäßigen Lieferplan). Ein Monat 5 mg kostet ¥22.800 (¥22.300/Monat im regelmäßigen Lieferplan). 2- und 3-Monats-Pakete werden weiterhin nicht angeboten."
-        }
-      }
-    },
-    {
-      "id": "2026-12-10-tokyo-abclinic-price",
-      "date": "2026-12-10",
-      "at": "2026-12-10T18:33:00+09:00",
-      "type": "price",
-      "clinicId": "tokyo-abclinic",
-      "text": {
-        "en": {
-          "title": "AB Beauty Clinic Shinjuku: new Mounjaro prices for 1 month",
-          "body": "AB Beauty Clinic Shinjuku's 1-month (4 pens) Mounjaro prices, tax included, are 2.5 mg ¥12,000, 5 mg ¥24,000, 7.5 mg ¥28,800, 10 mg ¥38,400, 12.5 mg ¥41,600 and 15 mg ¥51,200. A blood test at the clinic is ¥1,000. Consultation, cooler pack and English prescription are included."
-        },
-        "ko": {
-          "title": "AB 미용 클리닉 신주쿠, 마운자로 1개월분 새 가격",
-          "body": "AB 미용 클리닉 신주쿠의 마운자로 1개월분(4펜) 가격은 세금 포함 2.5mg 12,000엔, 5mg 24,000엔, 7.5mg 28,800엔, 10mg 38,400엔, 12.5mg 41,600엔, 15mg 51,200엔입니다. 원내 혈액검사는 1,000엔입니다. 진료비, 보냉팩, 영문 처방전 비용은 따로 추가되지 않습니다."
-        },
-        "es": {
-          "title": "AB Beauty Clinic Shinjuku: nuevos precios de Mounjaro para 1 mes",
-          "body": "Los precios de Mounjaro de 1 mes (4 plumas) de AB Beauty Clinic Shinjuku, impuestos incluidos, son 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 y 15 mg ¥51.200. El análisis de sangre en la clínica cuesta ¥1.000. La consulta, el pack refrigerante y la receta en inglés están incluidos."
-        },
-        "de": {
-          "title": "AB Beauty Clinic Shinjuku: neue Mounjaro-Preise für 1 Monat",
-          "body": "Die Mounjaro-Preise von AB Beauty Clinic Shinjuku für 1 Monat (4 Pens), inklusive Steuern, betragen 2,5 mg ¥12.000, 5 mg ¥24.000, 7,5 mg ¥28.800, 10 mg ¥38.400, 12,5 mg ¥41.600 und 15 mg ¥51.200. Ein Bluttest in der Klinik kostet ¥1.000. Beratung, Kühlpack und englisches Rezept sind inbegriffen."
         }
       }
     },
@@ -676,56 +476,6 @@
       }
     },
     {
-      "id": "2026-12-10-koyomi-online-stock",
-      "date": "2026-12-10",
-      "at": "2026-12-10T19:27:00+09:00",
-      "type": "stock",
-      "clinicId": "koyomi-online",
-      "text": {
-        "en": {
-          "title": "Koyomi Clinic: new Mounjaro orders paused",
-          "body": "Koyomi Clinic (online): New Mounjaro orders have been paused since Dec 1, for all doses and plans. The restart date has not been set. Orders already placed are still seen and shipped as usual. Stock will be refilled. Please check the clinic's website for updates."
-        },
-        "ko": {
-          "title": "코요미 클리닉: 마운자로 신규 주문 일시 중단",
-          "body": "코요미 클리닉(온라인): 12월 1일부터 모든 용량과 플랜의 마운자로 신규 주문을 일시 중단했습니다. 재개 시기는 정해지지 않았습니다. 이미 주문한 분은 평소처럼 진료·발송됩니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
-        },
-        "es": {
-          "title": "Koyomi Clinic: nuevos pedidos de Mounjaro suspendidos",
-          "body": "Koyomi Clinic (online): desde el 1 de diciembre se han suspendido los nuevos pedidos de Mounjaro, para todas las dosis y planes. La fecha de reanudación aún no está fijada. Los pedidos ya realizados se atienden y se envían como siempre. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
-        },
-        "de": {
-          "title": "Koyomi Clinic: neue Mounjaro-Bestellungen pausiert",
-          "body": "Koyomi Clinic (online): Seit dem 1. Dezember sind neue Mounjaro-Bestellungen für alle Dosierungen und Pläne pausiert. Der Termin für die Wiederaufnahme steht noch nicht fest. Bereits aufgegebene Bestellungen werden wie gewohnt behandelt und versandt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
-        }
-      }
-    },
-    {
-      "id": "2026-12-11-slim-clinic-price",
-      "date": "2026-12-11",
-      "at": "2026-12-11T00:10:00+09:00",
-      "type": "price",
-      "clinicId": "slim-clinic-ginza",
-      "text": {
-        "en": {
-          "title": "Slim Clinic (Nectar Clinic Ginza and all branches) lowers Mounjaro 2.5, 5 and 10 mg prices from Dec 11",
-          "body": "Slim Clinic has lowered the price of Mounjaro at all branches, including Nectar Clinic Ginza, for visits from Dec 11. For one month (4 pens), tax included: 2.5 mg ¥13,000 (was ¥15,000), 5 mg ¥26,000 (was ¥29,000) and 10 mg ¥37,500 (was ¥42,500). 7.5 mg, 12.5 mg and 15 mg are unchanged. Already booked visits are charged by the visit date."
-        },
-        "ko": {
-          "title": "슬림클리닉(넥타 클리닉 긴자점 등 전 지점), 12월 11일부터 마운자로 2.5·5·10mg 가격 인하",
-          "body": "슬림클리닉은 12월 11일 방문분부터 넥타 클리닉 긴자점을 포함한 전 지점에서 마운자로 가격을 인하합니다. 1개월(4펜) 세금 포함 기준 2.5mg 13,000엔(기존 15,000엔), 5mg 26,000엔(기존 29,000엔), 10mg 37,500엔(기존 42,500엔)입니다. 7.5mg, 12.5mg, 15mg은 변동이 없습니다. 이미 예약하신 분도 방문일 기준으로 적용됩니다."
-        },
-        "es": {
-          "title": "Slim Clinic (Nectar Clinic Ginza y todas sus sedes) baja los precios de Mounjaro 2,5, 5 y 10 mg desde el 11 de dic.",
-          "body": "Slim Clinic ha bajado el precio de Mounjaro en todas sus sedes, incluida Nectar Clinic Ginza, para las visitas a partir del 11 de diciembre. Por un mes (4 plumas), impuestos incluidos: 2,5 mg ¥13.000 (antes ¥15.000), 5 mg ¥26.000 (antes ¥29.000) y 10 mg ¥37.500 (antes ¥42.500). 7,5 mg, 12,5 mg y 15 mg no cambian. Las visitas ya reservadas se cobran según la fecha de la visita."
-        },
-        "de": {
-          "title": "Slim Clinic (Nectar Clinic Ginza und alle Standorte) senkt die Mounjaro-Preise für 2,5, 5 und 10 mg ab 11. Dez.",
-          "body": "Slim Clinic hat den Preis für Mounjaro an allen Standorten, einschließlich Nectar Clinic Ginza, für Besuche ab dem 11. Dezember gesenkt. Für einen Monat (4 Pens), inklusive Steuern: 2,5 mg ¥13.000 (vorher ¥15.000), 5 mg ¥26.000 (vorher ¥29.000) und 10 mg ¥37.500 (vorher ¥42.500). 7,5 mg, 12,5 mg und 15 mg bleiben unverändert. Bereits gebuchte Besuche werden nach dem Besuchsdatum berechnet."
-        }
-      }
-    },
-    {
       "id": "2026-12-11-fukuoka-mbcf-stock",
       "date": "2026-12-11",
       "at": "2026-12-11T12:40:00+09:00",
@@ -747,31 +497,6 @@
         "de": {
           "title": "Medical Beauty Clinic Fukuoka hat Mounjaro-Verschreibungen für Reisende aus dem Ausland eingestellt",
           "body": "Medical Beauty Clinic Fukuoka verschreibt derzeit kein Mounjaro an Reisende aus dem Ausland."
-        }
-      }
-    },
-    {
-      "id": "2026-12-11-clara-fukuoka-stock",
-      "date": "2026-12-11",
-      "at": "2026-12-11T12:41:00+09:00",
-      "type": "stock",
-      "clinicId": "clara-fukuoka",
-      "text": {
-        "en": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin: 2.5 mg and 5 mg Mounjaro bookings open again; 7.5 mg and 10 mg still paused",
-          "body": "Clara Beauty Clinic Fukuoka Tenjin is accepting Mounjaro bookings for 2.5 mg and 5 mg again, for both in-person and online visits. Bookings for 7.5 mg and 10 mg are temporarily paused. Stock will be refilled. Please check the clinic's website for updates."
-        },
-        "ko": {
-          "title": "클라라 미용피부과 후쿠오카 텐진점: 마운자로 2.5mg·5mg 예약 재개, 7.5mg·10mg는 일시 중단",
-          "body": "클라라 미용피부과 후쿠오카 텐진점은 마운자로 2.5mg·5mg 예약을 다시 받고 있습니다(대면·온라인 진료 모두). 7.5mg·10mg 예약은 일시 중단 중입니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
-        },
-        "es": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin: reservas de Mounjaro 2,5 mg y 5 mg abiertas de nuevo; 7,5 mg y 10 mg aún suspendidas",
-          "body": "Clara Beauty Clinic Fukuoka Tenjin vuelve a aceptar reservas de Mounjaro de 2,5 mg y 5 mg, tanto para consultas presenciales como online. Las reservas de 7,5 mg y 10 mg están temporalmente suspendidas. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades."
-        },
-        "de": {
-          "title": "Clara Beauty Clinic Fukuoka Tenjin: Mounjaro 2,5 mg und 5 mg wieder buchbar; 7,5 mg und 10 mg weiter pausiert",
-          "body": "Clara Beauty Clinic Fukuoka Tenjin nimmt wieder Mounjaro-Buchungen für 2,5 mg und 5 mg an, sowohl für persönliche als auch für Online-Besuche. Buchungen für 7,5 mg und 10 mg sind vorübergehend pausiert. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
       }
     },
