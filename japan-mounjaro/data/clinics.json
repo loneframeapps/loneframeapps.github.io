@@ -11973,22 +11973,22 @@
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 10522
+            "jpy": 9900
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 20744
+            "jpy": 18600
           },
           {
             "doseMg": "7.5",
             "pens": 4,
-            "jpy": 32764
+            "jpy": 28500
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 39686
+            "jpy": 35000
           }
         ],
         "tax": true,
@@ -12031,7 +12031,106 @@
       "walkInChecked": "2026-12-02",
       "walkInQuote": "自宅にいながら診察からお薬の受け取りまで完結できる",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "Consultation to receiving the medicine, all from home."
+      "walkInQuoteEn": "Consultation to receiving the medicine, all from home.",
+      "priceNote": "Delivery costs ¥980 extra.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "Delivery costs ¥980 extra.",
+          "ko": "배송비 980엔이 별도로 듭니다."
+        }
+      }
+    },
+    {
+      "id": "tokyo-minamiaoyama-central",
+      "name": "Minami-Aoyama Central Clinic",
+      "nameJa": "南青山セントラルクリニック",
+      "city": "Tokyo",
+      "area": "Minami-Aoyama",
+      "address": "B1 Avant Minami-Aoyama, 5-14-7 Minami-Aoyama, Minato-ku, Tokyo 107-0062",
+      "addressJa": "〒107-0062 東京都港区南青山5丁目14-7 アヴァン南青山 B1",
+      "phone": "03-4400-2749",
+      "website": "https://minamiaoyama-cc.com/",
+      "lat": 35.660564,
+      "lng": 139.713257,
+      "pinAccuracy": "block",
+      "pinSource": "GSI address search for official address (東京都港区南青山五丁目１４番)",
+      "hours": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": null,
+        "fri": null,
+        "sat": null,
+        "sun": null,
+        "notes": [],
+        "source": null
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-15",
+        "source": "https://minamiaoyama-cc.com/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 9850
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 18980
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 28950
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 36950
+          }
+        ],
+        "tax": true,
+        "consult": 0,
+        "shipping": 0
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "japanese-required",
+          "label": "Japanese required"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "clinic": "https://minamiaoyama-cc.com/",
+        "menu": "https://minamiaoyama-cc.com/menu/"
+      },
+      "importantInfoSource": "https://minamiaoyama-cc.com/",
+      "lastChecked": "2026-12-15",
+      "onlineOnly": true,
+      "walkIn": "unknown",
+      "priceNote": "Mounjaro prices for 1 month (4 pens), tax and consultation included: 2.5 mg ¥9,850, 5 mg ¥18,980, 7.5 mg ¥28,950 and 10 mg ¥36,950. Normal delivery is free. Orders go through the clinic's official LINE, and Japanese is required.",
+      "notes": {
+        "checked": "2026-12-15",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro prices for 1 month (4 pens), tax and consultation included: 2.5 mg ¥9,850, 5 mg ¥18,980, 7.5 mg ¥28,950 and 10 mg ¥36,950. Normal delivery is free. Orders go through the clinic's official LINE, and Japanese is required.",
+          "ko": "마운자로 1개월분(4펜) 가격은 세금과 진찰료 포함 2.5mg 9,850엔, 5mg 18,980엔, 7.5mg 28,950엔, 10mg 36,950엔입니다. 일반 배송은 무료입니다. 주문은 클리닉 공식 LINE으로 하며, 일본어가 필요합니다."
+        }
+      }
     },
     {
       "id": "hirose-sakurajosui",
@@ -30103,8 +30202,8 @@
       "walkInChecked": "2026-12-10"
     }
   ],
-  "pricesCheckedOn": "2027-01-12",
-  "dataVersion": 28,
+  "pricesCheckedOn": "2027-01-13",
+  "dataVersion": 29,
   "checkedOn": "2026-12-15",
   "schemaVersion": 2
 }

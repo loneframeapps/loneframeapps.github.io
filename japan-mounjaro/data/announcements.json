@@ -796,6 +796,23 @@
           "body": "클라라 미용피부과 후쿠오카 텐진점: 12월 21일까지 수령하는 마운자로 2.5mg·5mg·7.5mg·10mg 예약이 일시 중단되었습니다(대면·온라인 진료 모두). 12월 22일 이후 수령하는 예약은 받고 있습니다. 예약 가능 여부는 입고·공급 상황에 따라 바뀝니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-15-goyokiki-online-price",
+      "date": "2026-12-15",
+      "at": "2026-12-15T18:40:08+09:00",
+      "type": "price",
+      "clinicId": "goyokiki-online",
+      "text": {
+        "en": {
+          "title": "Goyokiki Doctor lowers Mounjaro prices (2.5 mg ¥9,900 for 4 pens)",
+          "body": "Goyokiki Doctor now lists Mounjaro for 1 month (4 pens), tax included, with no consultation fee: 2.5 mg ¥9,900, 5 mg ¥18,600, 7.5 mg ¥28,500 and 10 mg ¥35,000. Before, 4 pens were 2.5 mg ¥10,522, 5 mg ¥20,744, 7.5 mg ¥32,764 and 10 mg ¥39,686. Delivery costs ¥980 extra. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "고요키키 닥터, 마운자로 가격 인하(2.5mg 4펜 9,900엔)",
+          "body": "고요키키 닥터의 마운자로 1개월분(4펜) 가격은 이제 세금 포함, 진찰료 없이 2.5mg 9,900엔, 5mg 18,600엔, 7.5mg 28,500엔, 10mg 35,000엔입니다. 이전 4펜 가격은 2.5mg 10,522엔, 5mg 20,744엔, 7.5mg 32,764엔, 10mg 39,686엔이었습니다. 배송비 980엔은 별도입니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
