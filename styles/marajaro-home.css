@@ -28,3 +28,9 @@
   #marajaro { scroll-margin-top: 14rem; padding-top: var(--space-5); }
   #marajaro .jpbound-copy .app-lockup { margin-top: var(--space-3); }
 }
+
+/* App Store badge next to Google Play (마라자로 번역기) */
+.app-store-badge img {
+  width: auto;
+  height: 2.6rem;
+}

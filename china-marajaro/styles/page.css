@@ -360,3 +360,11 @@ a:hover { color: var(--red); }
   .langs a { padding: 0.45rem; }
   .brand span { font-size: 0.98rem; }
 }
+
+/* Store buttons: Google Play + App Store */
+.top-stores { display: flex; align-items: center; gap: 0.4rem; flex: none; }
+.btn-ios, a.btn-ios { background: #fff; color: var(--red-dark); }
+.btn-ios:hover, a.btn-ios:hover { background: var(--red); border-color: var(--red); color: #fff; }
+@media (max-width: 720px) {
+  .top .top-stores .btn-ios { display: none; }
+}
