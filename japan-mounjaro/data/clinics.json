@@ -879,11 +879,20 @@
         "access": "https://light-clinic.co.jp/clinic/fukuoka/"
       },
       "importantInfoSource": "https://light-clinic.co.jp/medical-prescription/",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://light-clinic.co.jp/faq/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "Online Mounjaro prescriptions have been stopped since December 2026. It is not clear whether Mounjaro is still available for in-person visits, so please check with the clinic. Please check the clinic's website for updates.",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "Online Mounjaro prescriptions have been stopped since December 2026. It is not clear whether Mounjaro is still available for in-person visits, so please check with the clinic. Please check the clinic's website for updates.",
+          "ko": "온라인 마운자로 처방은 2026년 12월부터 중단되었습니다. 대면 진료로 마운자로를 받을 수 있는지는 확실하지 않으니 클리닉에 확인하세요. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "mirai-medical-fukuoka",
@@ -1660,9 +1669,9 @@
         "price": "https://modena-clinic.com/menu/4430/"
       },
       "importantInfoSource": "https://modena-clinic.com/menu/4430/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
-      "priceNote": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese.",
+      "priceNote": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese. As an exception, a small number of people can register on a cancellation waitlist through the official LINE for visits to the Tenjin main clinic through Dec 30 (Wed); the waitlist has its own prices. January visits are not accepted.",
       "walkIn": "reservation-required",
       "walkInSource": "https://modena-clinic.com/price/",
       "walkInChecked": "2026-12-02",
@@ -1670,13 +1679,13 @@
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "Free counseling is by reservation.",
       "notes": {
-        "checked": "2026-12-06",
+        "checked": "2026-12-21",
         "lang": "en",
         "gloss": {
-          "en": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates.",
-          "ko": "2026년 12월 4일부터 기존 환자를 포함해 마운자로 신규 예약과 약 보관 신청을 받지 않습니다. 이미 확정된 예약은 그대로 유효합니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
-          "es": "No hay nuevas reservas ni reservas de recogida de Mounjaro desde el 4 de diciembre de 2026, incluidos los pacientes anteriores. Las reservas ya confirmadas siguen siendo válidas. El stock se repondrá; consulte el sitio web de la clínica para ver las actualizaciones.",
-          "de": "Seit dem 4. Dezember 2026 keine neuen Mounjaro-Buchungen oder Reservierungen zur Abholung, auch nicht für frühere Patienten. Bereits bestätigte Buchungen bleiben gültig. Der Vorrat wird wieder aufgefüllt; aktuelle Hinweise finden Sie auf der Website der Klinik."
+          "en": "No new Mounjaro bookings or holds since Dec 4, 2026, including past patients. Bookings already confirmed are still valid. Stock will be refilled; check the clinic's website for updates. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese. As an exception, a small number of people can register on a cancellation waitlist through the official LINE for visits to the Tenjin main clinic through Dec 30 (Wed); the waitlist has its own prices. January visits are not accepted.",
+          "ko": "2026년 12월 4일부터 기존 환자를 포함해 마운자로 신규 예약과 약 보관 신청을 받지 않습니다. 이미 확정된 예약은 그대로 유효합니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese. 예외적으로 12월 30일(수)까지 텐진 본원 방문에 한해 공식 LINE의 취소 대기자 명단에 소수만 등록할 수 있으며, 대기자 명단에는 별도 가격이 적용됩니다. 1월 방문은 받지 않습니다.",
+          "es": "No hay nuevas reservas ni reservas de recogida de Mounjaro desde el 4 de diciembre de 2026, incluidos los pacientes anteriores. Las reservas ya confirmadas siguen siendo válidas. El stock se repondrá; consulte el sitio web de la clínica para ver las actualizaciones. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese. As an exception, a small number of people can register on a cancellation waitlist through the official LINE for visits to the Tenjin main clinic through Dec 30 (Wed); the waitlist has its own prices. January visits are not accepted.",
+          "de": "Seit dem 4. Dezember 2026 keine neuen Mounjaro-Buchungen oder Reservierungen zur Abholung, auch nicht für frühere Patienten. Bereits bestätigte Buchungen bleiben gültig. Der Vorrat wird wieder aufgefüllt; aktuelle Hinweise finden Sie auf der Website der Klinik. No consultation fee; medicine only (optional blood test 4,950). Mounjaro bookings by official LINE only; no walk-in Mounjaro. Consultation in Japanese (bring a translation app or a Japanese-speaking companion); questionnaires in Japanese, English, Korean and Traditional Chinese. As an exception, a small number of people can register on a cancellation waitlist through the official LINE for visits to the Tenjin main clinic through Dec 30 (Wed); the waitlist has its own prices. January visits are not accepted."
         }
       }
     },
@@ -8510,12 +8519,21 @@
         "access": "https://goto-iin.com/clinic/"
       },
       "importantInfoSource": "https://goto-iin.com/news/2056/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
       "walkInSource": "https://goto-iin.com/first-time/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "Mounjaro prescriptions for people living overseas end at the end of December 2026. Please check the clinic's website for updates.",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro prescriptions for people living overseas end at the end of December 2026. Please check the clinic's website for updates.",
+          "ko": "해외에 거주하는 분을 위한 마운자로 처방은 2026년 12월 말로 종료됩니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "osaka-omotesando-skin",
@@ -30389,10 +30407,101 @@
           "ko": "마운자로 1개월(4펜)당 가격, 세금 포함, 1개월 / 2~5개월 / 6개월 처방 기준: 2.5mg 9,900엔 / 9,700엔 / 9,500엔, 5mg 17,900엔 / 17,700엔 / 17,500엔, 7.5mg 26,900엔 / 26,500엔 / 26,000엔, 10mg 34,800엔 / 34,500엔 / 34,200엔. 진찰료 0엔(처방하지 않는 경우 5,500엔). 우메다 클리닉에 직접 방문해 진료 후 현장에서 받거나, 온라인 화상 진료 후 일본 국내로 냉장 배송을 받을 수 있습니다. 배송비는 1,500엔(홋카이도·오키나와·낙도는 3,000엔)이며, 쓰시마(대마도)로는 배송하지 않습니다. 신사이바시의 제휴 클리닉에서도 대면 진료 후 받을 수 있습니다. 예약 페이지는 일본어·한국어·영어·중국어로 되어 있고, 한국어·중국어 진료는 통역이 함께합니다. 온라인으로 예약하며, 문의는 LINE으로 받습니다."
         }
       }
+    },
+    {
+      "id": "cocokuri-online",
+      "name": "COCOCLI Online Clinic (Coco Clinic, Osaka)",
+      "nameJa": "ココクリニック",
+      "nameKo": "코코클리 온라인 진료",
+      "city": "Online",
+      "area": "Online (prescribing clinic in Shinsaibashi, Osaka)",
+      "address": "B1, 1-1-5 Shinsaibashisuji, Chuo-ku, Osaka 542-0085 (prescribing clinic)",
+      "addressJa": "〒542-0085 大阪府大阪市中央区心斎橋筋1丁目1-5 B1",
+      "website": "https://cococlinic-kr.mounjaroguidejapan.workers.dev/",
+      "lat": 34.674774,
+      "lng": 135.501953,
+      "pinAccuracy": "approximate",
+      "pinSource": "GSI address search for prescribing clinic address (大阪府大阪市中央区心斎橋筋一丁目１番５号)",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-21",
+        "source": "https://cococlinic-kr.mounjaroguidejapan.workers.dev/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 11000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 20500
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 30500
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 37500
+          }
+        ],
+        "tax": true,
+        "consult": 0,
+        "shipping": 2200
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "hotel",
+          "label": "Hotel delivery"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "yes",
+        "refrigerationGuidance": "not_stated",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "clinic": "https://cococlinic-kr.mounjaroguidejapan.workers.dev/"
+      },
+      "importantInfoSource": "https://cococlinic-kr.mounjaroguidejapan.workers.dev/",
+      "lastChecked": "2026-12-21",
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "reservationOnly": true,
+      "priceNote": "Online consultation only, for Korean travelers; consultations can be done in Korean. Online bookings resumed on Dec 18. Mounjaro price per month (4 pens), tax included, for a 1-month / 3-month / 6-month prescription: 2.5 mg ¥12,000 / ¥11,500 / ¥11,000, 5 mg ¥21,500 / ¥21,000 / ¥20,500, 7.5 mg ¥31,500 / ¥31,000 / ¥30,500, 10 mg ¥38,500 / ¥38,000 / ¥37,500. Consultation ¥0. Chilled shipping ¥2,200. The prescription certificate is free for prescriptions of 3 months or more. Delivery to a hotel or a Yamato Transport office in Japan; pickup at Kansai Airport is also possible. Book through the official LINE. The clinic's website still lists older prices and free shipping, so please confirm the latest prices and shipping with the clinic.",
+      "notes": {
+        "checked": "2026-12-21",
+        "lang": "en",
+        "gloss": {
+          "en": "Online consultation only, for Korean travelers; consultations can be done in Korean. Online bookings resumed on Dec 18. Mounjaro price per month (4 pens), tax included, for a 1-month / 3-month / 6-month prescription: 2.5 mg ¥12,000 / ¥11,500 / ¥11,000, 5 mg ¥21,500 / ¥21,000 / ¥20,500, 7.5 mg ¥31,500 / ¥31,000 / ¥30,500, 10 mg ¥38,500 / ¥38,000 / ¥37,500. Consultation ¥0. Chilled shipping ¥2,200. The prescription certificate is free for prescriptions of 3 months or more. Delivery to a hotel or a Yamato Transport office in Japan; pickup at Kansai Airport is also possible. Book through the official LINE. The clinic's website still lists older prices and free shipping, so please confirm the latest prices and shipping with the clinic.",
+          "ko": "온라인 진료만 하며, 한국인 여행객을 위한 곳으로 한국어로 진료받을 수 있습니다. 12월 18일부터 온라인 진료 예약을 다시 받고 있습니다. 마운자로 1개월(4펜)당 가격, 세금 포함, 1개월 / 3개월 / 6개월 처방 기준: 2.5mg 12,000엔 / 11,500엔 / 11,000엔, 5mg 21,500엔 / 21,000엔 / 20,500엔, 7.5mg 31,500엔 / 31,000엔 / 30,500엔, 10mg 38,500엔 / 38,000엔 / 37,500엔. 진찰료 0엔. 냉장 배송비 2,200엔. 3개월 이상 처방 시 진단서는 무료입니다. 일본 내 호텔이나 야마토 운수 영업소에서 받을 수 있고, 간사이공항에서도 받을 수 있습니다. 예약은 공식 LINE으로 합니다. 클리닉 웹사이트에는 아직 이전 가격과 무료 배송이 안내되어 있으니, 최신 가격과 배송비는 클리닉에 확인하세요."
+        }
+      }
     }
   ],
-  "pricesCheckedOn": "2027-01-15",
-  "dataVersion": 31,
+  "pricesCheckedOn": "2027-01-16",
+  "dataVersion": 32,
   "checkedOn": "2026-12-21",
   "schemaVersion": 2
 }
