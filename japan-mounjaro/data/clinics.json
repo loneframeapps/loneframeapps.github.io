@@ -70,7 +70,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
         "lines": [
           {
@@ -144,7 +144,7 @@
         "access": "https://clarabeautyclinic.jp/fukuoka/"
       },
       "importantInfoSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "addressJa": "〒810-0001 福岡県福岡市中央区天神3丁目4-10 天神西茂ビル 3階",
       "address": "3F Tenjin Nishishige Bldg, 3-4-10 Tenjin, Chuo-ku, Fukuoka",
@@ -155,13 +155,13 @@
       "walkIn": "unknown",
       "walkInSource": "https://clarabeautyclinic.jp/fukuoka/treatment_example/treatment_example-1424/",
       "walkInChecked": "2026-12-02",
-      "priceNote": "Clara Beauty Clinic Fukuoka Tenjin has paused Mounjaro reservations for 2.5 mg, 5 mg, 7.5 mg and 10 mg for pickup through Dec 21, for both in-person and online visits. Reservations for pickup from Dec 22 are open. Reservation status is updated according to stock and supply. Stock will be refilled. Please check the clinic's website for updates.",
+      "priceNote": "As of Dec 21, 2026, Clara Beauty Clinic Fukuoka Tenjin is accepting Mounjaro reservations again for in-person visits for 2.5 mg, 5 mg, 7.5 mg and 10 mg. Online visits and mail delivery remain stopped. Reservation status is updated according to stock and supply. Please check the clinic's website for updates.",
       "notes": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "lang": "en",
         "gloss": {
-          "en": "Clara Beauty Clinic Fukuoka Tenjin has paused Mounjaro reservations for 2.5 mg, 5 mg, 7.5 mg and 10 mg for pickup through Dec 21, for both in-person and online visits. Reservations for pickup from Dec 22 are open. Reservation status is updated according to stock and supply. Stock will be refilled. Please check the clinic's website for updates.",
-          "ko": "클라라 미용피부과 후쿠오카 텐진점은 12월 21일까지 수령하는 마운자로 2.5mg·5mg·7.5mg·10mg 예약을 일시 중단했습니다(대면·온라인 진료 모두). 12월 22일 이후 수령하는 예약은 받고 있습니다. 예약 가능 여부는 입고·공급 상황에 따라 바뀝니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
+          "en": "As of Dec 21, 2026, Clara Beauty Clinic Fukuoka Tenjin is accepting Mounjaro reservations again for in-person visits for 2.5 mg, 5 mg, 7.5 mg and 10 mg. Online visits and mail delivery remain stopped. Reservation status is updated according to stock and supply. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 21일 기준, 클라라 미용피부과 후쿠오카 텐진점은 대면 진료의 마운자로 2.5mg·5mg·7.5mg·10mg 예약을 다시 받고 있습니다. 온라인 진료와 우편 배송은 계속 중단 중입니다. 예약 가능 여부는 입고·공급 상황에 따라 바뀝니다. 최신 정보는 클리닉 웹사이트에서 확인하세요.",
           "es": "Clara Beauty Clinic Fukuoka Tenjin vuelve a aceptar reservas de Mounjaro de 2,5 mg y 5 mg, tanto para consultas presenciales como online. Las reservas de 7,5 mg y 10 mg están temporalmente suspendidas. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
           "de": "Clara Beauty Clinic Fukuoka Tenjin nimmt wieder Mounjaro-Buchungen für 2,5 mg und 5 mg an, sowohl für persönliche als auch für Online-Besuche. Buchungen für 7,5 mg und 10 mg sind vorübergehend pausiert. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
@@ -1715,18 +1715,18 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://m-fukuoka.com/treatment/detail/20241213114429/",
         "lines": [
           {
             "doseMg": "2.5",
-            "pens": 1,
-            "jpy": 6000
+            "pens": 2,
+            "jpy": 8000
           },
           {
             "doseMg": "5",
-            "pens": 1,
-            "jpy": 12000
+            "pens": 2,
+            "jpy": 13000
           }
         ],
         "tax": true
@@ -1753,14 +1753,23 @@
         "access": "https://m-fukuoka.com/treatment/detail/20241213114429/"
       },
       "importantInfoSource": "https://m-fukuoka.com/treatment/detail/20241213114429/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": true,
       "walkIn": "reservation-required",
       "walkInSource": "https://m-fukuoka.com/for-first-time-users/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "当クリニックは完全予約制でございます",
       "walkInQuoteLang": "ja",
-      "walkInQuoteEn": "This clinic is completely by reservation."
+      "walkInQuoteEn": "This clinic is completely by reservation.",
+      "priceNote": "Mounjaro is sold in 2-pen units (2 weeks), tax included, including disinfectant wipes and individual nutrition guidance from the doctor: 2.5 mg ¥8,000 and 5 mg ¥13,000 for 2 pens.",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro is sold in 2-pen units (2 weeks), tax included, including disinfectant wipes and individual nutrition guidance from the doctor: 2.5 mg ¥8,000 and 5 mg ¥13,000 for 2 pens.",
+          "ko": "마운자로는 2펜 단위(2주분)로 판매하며, 세금 포함 가격은 2.5mg 2펜 8,000엔, 5mg 2펜 13,000엔입니다. 가격에는 소독솜과 의사의 개별 영양 지도가 포함됩니다."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "atoll-hakata",
@@ -6895,18 +6904,18 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://clarabeautyclinic.jp/nahain/price",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 26400
+            "jpy": 22000
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 39600
+            "jpy": 35200
           }
         ],
         "tax": true,
@@ -6939,7 +6948,7 @@
         "access": "https://clarabeautyclinic.jp/nahain/"
       },
       "importantInfoSource": "https://clarabeautyclinic.jp/nahain/price",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "addressJa": "沖縄県那覇市三原1丁目26-1",
       "address": "1-26-1 Mihara, Naha, Okinawa",
@@ -8543,23 +8552,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 4400
+            "jpy": 5500
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 8800
+            "jpy": 11000
           },
           {
             "doseMg": "7.5",
             "pens": 1,
-            "jpy": 13200
+            "jpy": 16500
           }
         ],
         "tax": null,
@@ -8587,7 +8596,7 @@
         "access": "https://omotesando-skin.jp/menu/glp-1_mnjr/"
       },
       "importantInfoSource": "https://omotesando-skin.jp/menu/glp-1_mnjr/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
@@ -13390,7 +13399,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://www.zenclinic.jp/glp1-medical/",
         "lines": [
           {
@@ -13432,12 +13441,21 @@
         "access": "https://www.zenclinic.jp/glp1-medical/"
       },
       "importantInfoSource": "https://www.zenclinic.jp/glp1-medical/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "areaInferred": true,
       "walkIn": "unknown",
       "walkInSource": "https://www.zenclinic.jp/glp1-medical/",
-      "walkInChecked": "2026-12-02"
+      "walkInChecked": "2026-12-02",
+      "priceNote": "As of Dec 21, 2026, ZEN Clinic's GLP-1 page no longer lists the Mounjaro section and price table. The prices shown were last confirmed on Dec 15. Please check the clinic's website for updates.",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "As of Dec 21, 2026, ZEN Clinic's GLP-1 page no longer lists the Mounjaro section and price table. The prices shown were last confirmed on Dec 15. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 21일 기준, ZEN 클리닉의 GLP-1 페이지에 마운자로 안내와 가격표가 더 이상 나와 있지 않습니다. 표시된 가격은 12월 15일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "ehealth-shinjuku",
@@ -13538,23 +13556,23 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://diet.ehealthclinic.jp/en",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": "month",
-            "jpy": 19000
+            "jpy": 14000
           },
           {
             "doseMg": "5",
             "pens": "month",
-            "jpy": 34000
+            "jpy": 24000
           },
           {
             "doseMg": "7.5",
             "pens": "month",
-            "jpy": 50000
+            "jpy": 34000
           }
         ],
         "tax": null,
@@ -13604,7 +13622,7 @@
         "howItWorks": "https://diet.ehealthclinic.jp/en"
       },
       "importantInfoSource": "https://ehealthclinic.jp/access/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "walkIn": "reservation-required",
       "walkInSource": "https://ehealthclinic.jp/faq/",
       "walkInChecked": "2026-12-02",
@@ -15297,7 +15315,7 @@
         "source": "https://www.hclinic-shinjuku.com/"
       },
       "phone": "03-6205-6944",
-      "website": "https://www.hclinic-shinjuku.com/jihi.html",
+      "website": "https://www.hclinic-shinjuku.com/price/",
       "lat": 35.693424,
       "lng": 139.702927,
       "pinAccuracy": "approximate",
@@ -15348,13 +15366,13 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
-        "source": "https://www.hclinic-shinjuku.com/jihi.html",
+        "checked": "2026-12-21",
+        "source": "https://www.hclinic-shinjuku.com/price/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 5000
+            "jpy": 5500
           },
           {
             "doseMg": "5",
@@ -15364,12 +15382,12 @@
           {
             "doseMg": "7.5",
             "pens": 1,
-            "jpy": 15000
+            "jpy": 16250
           },
           {
             "doseMg": "10",
             "pens": 1,
-            "jpy": 20000
+            "jpy": 22500
           }
         ],
         "tax": true,
@@ -15401,15 +15419,15 @@
         "onlineConsult": "not_stated"
       },
       "sources": {
-        "mounjaro": "https://www.hclinic-shinjuku.com/jihi.html",
+        "mounjaro": "https://www.hclinic-shinjuku.com/price/",
         "access": "https://www.hclinic-shinjuku.com/",
         "visitors": "https://www.hclinic-shinjuku.com/tourists.html"
       },
-      "importantInfoSource": "https://www.hclinic-shinjuku.com/jihi.html",
-      "lastChecked": "2026-12-01",
+      "importantInfoSource": "https://www.hclinic-shinjuku.com/price/",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "walkIn": "reservation-required",
-      "walkInSource": "https://www.hclinic-shinjuku.com/jihi.html",
+      "walkInSource": "https://www.hclinic-shinjuku.com/price/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "完全予約制",
       "walkInQuoteLang": "ja",
@@ -16094,7 +16112,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-01",
+        "checked": "2026-12-21",
         "source": "https://1dc.jp/me/sinryonaiyo/dietgairai/",
         "lines": [
           {
@@ -16158,7 +16176,7 @@
         "access": "https://1dc.jp/"
       },
       "importantInfoSource": "https://1dc.jp/me/sinryonaiyo/dietgairai/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "walkIn": "reservation-required",
       "walkInSource": "https://1dc.jp/me/service_booking/online_sinryo_yoyaku/",
@@ -16166,13 +16184,13 @@
       "walkInQuote": "＜完全予約制＞",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "<Completely by reservation>",
-      "priceNote": "As of Dec 15, 2026, Shimbashi DAY Clinic's Mounjaro page no longer shows Mounjaro and opens the clinic's hernia surgery homepage instead. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
+      "priceNote": "As of Dec 21, 2026, Shimbashi DAY Clinic's Mounjaro page is showing Mounjaro again, with the prices listed here (1 month, 4 pens, tax not included): 2.5 mg ¥26,800, 5 mg ¥48,600, 7.5 mg ¥75,400, 10 mg ¥87,200 and 15 mg ¥145,800. Please check the clinic's website for updates.",
       "notes": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "lang": "en",
         "gloss": {
-          "en": "As of Dec 15, 2026, Shimbashi DAY Clinic's Mounjaro page no longer shows Mounjaro and opens the clinic's hernia surgery homepage instead. The prices shown were last confirmed on Dec 1. Please check the clinic's website for updates.",
-          "ko": "2026년 12월 15일 기준, 신바시 DAY 클리닉의 마운자로 페이지에 마운자로가 더 이상 나오지 않고 클리닉의 탈장 수술 홈페이지로 연결됩니다. 표시된 가격은 12월 1일에 마지막으로 확인한 값입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+          "en": "As of Dec 21, 2026, Shimbashi DAY Clinic's Mounjaro page is showing Mounjaro again, with the prices listed here (1 month, 4 pens, tax not included): 2.5 mg ¥26,800, 5 mg ¥48,600, 7.5 mg ¥75,400, 10 mg ¥87,200 and 15 mg ¥145,800. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 21일 기준, 신바시 DAY 클리닉의 마운자로 페이지에 마운자로가 다시 표시되고 있으며, 여기에 나온 가격(1개월분 4펜, 세금 별도)은 2.5mg 26,800엔, 5mg 48,600엔, 7.5mg 75,400엔, 10mg 87,200엔, 15mg 145,800엔입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
     },
@@ -16381,7 +16399,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://naika.clinic/blog/mounjaro-continuation-price/",
         "lines": [
           {
@@ -16530,12 +16548,20 @@
         "access": "https://naika.clinic/"
       },
       "importantInfoSource": "https://naika.clinic/medical/mounjaro.html",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": false,
       "walkIn": "unknown",
       "walkInSource": "https://naika.clinic/medical/mounjaro.html",
       "walkInChecked": "2026-12-02",
-      "priceNote": "New prices for bookings made from 4 Dec 2026, 11:00 Japan time (earlier bookings keep the old prices). Mounjaro is sold from 2 pens; the 1-pen price is for comparison. 8- and 12-pen sets need a continuing prescription the doctor agrees to, and are cash in Japanese yen only (no cards, IC cards or foreign currency). Consultation is free."
+      "priceNote": "New prices for bookings made from 4 Dec 2026, 11:00 Japan time (earlier bookings keep the old prices). Mounjaro is sold from 2 pens; the 1-pen price is for comparison. 8- and 12-pen sets need a continuing prescription the doctor agrees to, and are cash in Japanese yen only (no cards, IC cards or foreign currency). Consultation is free. As of Dec 16, 2026, new bookings for 8- and 12-pen sets are stopped because of supply limits, so new bookings, including for patients already in treatment, are limited to 4 pens (1 month) per visit. Sets booked before then can be received within available stock. The 4-pen prices are unchanged. Stock will be refilled. Please check the clinic's website for updates.",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "New prices for bookings made from 4 Dec 2026, 11:00 Japan time (earlier bookings keep the old prices). Mounjaro is sold from 2 pens; the 1-pen price is for comparison. 8- and 12-pen sets need a continuing prescription the doctor agrees to, and are cash in Japanese yen only (no cards, IC cards or foreign currency). Consultation is free. As of Dec 16, 2026, new bookings for 8- and 12-pen sets are stopped because of supply limits, so new bookings, including for patients already in treatment, are limited to 4 pens (1 month) per visit. Sets booked before then can be received within available stock. The 4-pen prices are unchanged. Stock will be refilled. Please check the clinic's website for updates.",
+          "ko": "2026년 12월 4일 오전 11시(일본 시간) 이후 예약분부터 적용되는 새 가격입니다(그 전 예약은 기존 가격). 마운자로는 2펜부터 판매하며, 1펜 가격은 비교용입니다. 8펜·12펜 세트는 의사가 동의한 지속 처방 대상이며, 일본 엔화 현금으로만 결제할 수 있습니다(카드, 교통카드, 외화 불가). 진찰료는 무료입니다. 2026년 12월 16일부터 공급 제한으로 8펜·12펜 세트의 신규 예약이 중단되어, 치료 중인 환자를 포함한 신규 예약은 1회 방문당 4펜(1개월분)까지로 제한됩니다. 그 전에 예약한 세트는 재고 범위 내에서 받을 수 있습니다. 4펜 가격은 변동이 없습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "shinagawa-front",
@@ -22270,7 +22296,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-21",
         "source": "https://care.bw-med.clinic/products/mounjaro",
         "lines": [
           {
@@ -22281,13 +22307,13 @@
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 26800
+            "jpy": 31900
           }
         ],
         "tax": null,
         "consult": 0
       },
-      "priceNote": "¥26,800 for 5 mg / 1 month (4 pens). Listed prices include the video consultation and refrigerated shipping. An English or Korean medical certificate is ¥3,000 extra.",
+      "priceNote": "¥31,900 for 5 mg / 1 month (4 pens). Listed prices include the video consultation and refrigerated shipping. An English or Korean medical certificate is ¥3,000 extra.",
       "reservationOnly": true,
       "visitModes": [
         "online"
@@ -22327,13 +22353,21 @@
         "contact": "https://care.bw-med.clinic/pages/contact"
       },
       "importantInfoSource": "https://care.bw-med.clinic/products/mounjaro",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-21",
       "onlineOnly": true,
       "walkIn": "online-only",
       "walkInSource": "https://care.bw-med.clinic/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "Video consultation, about 10 min No appointment needed",
-      "walkInQuoteLang": "en"
+      "walkInQuoteLang": "en",
+      "notes": {
+        "lang": "en",
+        "gloss": {
+          "en": "¥31,900 for 5 mg / 1 month (4 pens). Listed prices include the video consultation and refrigerated shipping. An English or Korean medical certificate is ¥3,000 extra.",
+          "ko": "5mg 1개월(4펜) 31,900엔. 표시 가격에 화상 진찰과 냉장 배송이 포함됩니다. 영어 또는 한국어 진단서는 3,000엔 추가입니다."
+        },
+        "checked": "2026-12-21"
+      }
     },
     {
       "id": "hiroshima-yamamoto-naika",
@@ -30200,10 +30234,165 @@
       "reservationOnly": true,
       "walkInSource": "https://mankuri.com/",
       "walkInChecked": "2026-12-10"
+    },
+    {
+      "id": "osaka-geunal-umeda",
+      "name": "Geunal Beauty Clinic Umeda",
+      "nameJa": "グナルクリニック大阪梅田",
+      "nameKo": "그나르 미용클리닉 오사카 우메다점",
+      "city": "Osaka",
+      "area": "Umeda",
+      "address": "7F, 2-1-40 Dojima, Kita-ku, Osaka 530-0003",
+      "addressJa": "〒530-0003 大阪府大阪市北区堂島2丁目1-40 7F",
+      "phone": "06-6450-8692",
+      "website": "https://geunal-online.vercel.app/web",
+      "lat": 34.696144,
+      "lng": 135.495377,
+      "pinAccuracy": "approximate",
+      "pinSource": "GSI address search for official address (大阪府大阪市北区堂島二丁目１番４０号)",
+      "nearestStation": {
+        "name": "Kitashinchi Station",
+        "nameJa": "北新地駅",
+        "exit": null,
+        "walk": "About a 2-minute walk",
+        "source": "https://geunal.jp/access/"
+      },
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "source": "https://geunal-online.vercel.app/web"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-21",
+        "source": "https://geunal-online.vercel.app/web",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 9900
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 17900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 26900
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 34800
+          }
+        ],
+        "tax": true,
+        "consult": 0,
+        "shipping": 1500
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person",
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        },
+        {
+          "id": "inperson",
+          "label": "In-person"
+        },
+        {
+          "id": "hotel",
+          "label": "Hotel delivery"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "yes",
+        "refrigerationGuidance": "yes",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "mounjaro": "https://geunal-online.vercel.app/web",
+        "access": "https://geunal.jp/access/"
+      },
+      "importantInfoSource": "https://geunal-online.vercel.app/web",
+      "lastChecked": "2026-12-21",
+      "onlineOnly": false,
+      "walkIn": "reservation-required",
+      "walkInSource": "https://geunal.jp/access/",
+      "walkInChecked": "2026-12-21",
+      "walkInQuote": "診療時間 10:00 〜 20:00（完全予約制）",
+      "walkInQuoteLang": "ja",
+      "walkInQuoteEn": "Hours 10:00-20:00 (fully reservation only).",
+      "priceNote": "Mounjaro price per month (4 pens), tax included, for 1 month / 2-5 months / 6 months: 2.5 mg ¥9,900 / ¥9,700 / ¥9,500, 5 mg ¥17,900 / ¥17,700 / ¥17,500, 7.5 mg ¥26,900 / ¥26,500 / ¥26,000, 10 mg ¥34,800 / ¥34,500 / ¥34,200. Consultation ¥0 (¥5,500 if nothing is prescribed). In-person visits at the Umeda clinic, with pickup there, or online video consultation with chilled delivery in Japan: shipping ¥1,500 (¥3,000 to Hokkaido, Okinawa and remote islands); no delivery to Tsushima. In-person pickup is also offered at a partner clinic in Shinsaibashi. Booking pages are in Japanese, Korean, English and Chinese; Korean and Chinese consultations have an interpreter. Book online; questions by LINE.",
+      "notes": {
+        "checked": "2026-12-21",
+        "lang": "en",
+        "gloss": {
+          "en": "Mounjaro price per month (4 pens), tax included, for 1 month / 2-5 months / 6 months: 2.5 mg ¥9,900 / ¥9,700 / ¥9,500, 5 mg ¥17,900 / ¥17,700 / ¥17,500, 7.5 mg ¥26,900 / ¥26,500 / ¥26,000, 10 mg ¥34,800 / ¥34,500 / ¥34,200. Consultation ¥0 (¥5,500 if nothing is prescribed). In-person visits at the Umeda clinic, with pickup there, or online video consultation with chilled delivery in Japan: shipping ¥1,500 (¥3,000 to Hokkaido, Okinawa and remote islands); no delivery to Tsushima. In-person pickup is also offered at a partner clinic in Shinsaibashi. Booking pages are in Japanese, Korean, English and Chinese; Korean and Chinese consultations have an interpreter. Book online; questions by LINE.",
+          "ko": "마운자로 1개월(4펜)당 가격, 세금 포함, 1개월 / 2~5개월 / 6개월 처방 기준: 2.5mg 9,900엔 / 9,700엔 / 9,500엔, 5mg 17,900엔 / 17,700엔 / 17,500엔, 7.5mg 26,900엔 / 26,500엔 / 26,000엔, 10mg 34,800엔 / 34,500엔 / 34,200엔. 진찰료 0엔(처방하지 않는 경우 5,500엔). 우메다 클리닉에 직접 방문해 진료 후 현장에서 받거나, 온라인 화상 진료 후 일본 국내로 냉장 배송을 받을 수 있습니다. 배송비는 1,500엔(홋카이도·오키나와·낙도는 3,000엔)이며, 쓰시마(대마도)로는 배송하지 않습니다. 신사이바시의 제휴 클리닉에서도 대면 진료 후 받을 수 있습니다. 예약 페이지는 일본어·한국어·영어·중국어로 되어 있고, 한국어·중국어 진료는 통역이 함께합니다. 온라인으로 예약하며, 문의는 LINE으로 받습니다."
+        }
+      }
     }
   ],
-  "pricesCheckedOn": "2027-01-14",
-  "dataVersion": 30,
-  "checkedOn": "2026-12-18",
+  "pricesCheckedOn": "2027-01-15",
+  "dataVersion": 31,
+  "checkedOn": "2026-12-21",
   "schemaVersion": 2
 }

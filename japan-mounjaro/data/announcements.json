@@ -830,6 +830,176 @@
           "body": "슬림클리닉이 30개 전 지점의 마운자로 가격을 변경했습니다. 1개월분(4펜) 세금 포함 가격은 2.5mg 11,200엔, 5mg 20,000엔, 7.5mg 32,400엔, 10mg 37,200엔, 12.5mg 51,700엔, 15mg 62,700엔입니다. 1개월, 3개월, 6개월 예약 모두 월 요금이 같습니다. 5mg 월 20,000엔은 12월 31일까지의 방문분에 적용되는 특별가입니다. 처방 증명서(3,300엔)는 이제 필수입니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-21-clara-naha-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:00+09:00",
+      "type": "price",
+      "clinicId": "clara-naha",
+      "text": {
+        "en": {
+          "title": "Clara Beauty Clinic Naha lowers Mounjaro prices (2.5 mg ¥22,000 for 4 pens)",
+          "body": "Clara Beauty Clinic Naha now lists Mounjaro for 1 month (4 pens), tax included: 2.5 mg ¥22,000 and 5 mg ¥35,200. Before, 4 pens were 2.5 mg ¥26,400 and 5 mg ¥39,600. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "클라라 뷰티 클리닉 나하, 마운자로 가격 인하(2.5mg 4펜 22,000엔)",
+          "body": "클라라 뷰티 클리닉 나하의 마운자로 1개월분(4펜) 세금 포함 가격은 이제 2.5mg 22,000엔, 5mg 35,200엔입니다. 이전 4펜 가격은 2.5mg 26,400엔, 5mg 39,600엔이었습니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-osaka-omotesando-skin-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:10+09:00",
+      "type": "price",
+      "clinicId": "osaka-omotesando-skin",
+      "text": {
+        "en": {
+          "title": "Omotesando Skin Clinic Osaka raises Mounjaro prices (2.5 mg ¥5,500 per pen)",
+          "body": "Omotesando Skin Clinic Osaka now lists Mounjaro at 2.5 mg ¥5,500, 5 mg ¥11,000 and 7.5 mg ¥16,500 per pen (1 month, 4 pens: ¥22,000, ¥44,000 and ¥66,000). Before, the per-pen prices were 2.5 mg ¥4,400, 5 mg ¥8,800 and 7.5 mg ¥13,200. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "오모테산도 스킨 클리닉 오사카, 마운자로 가격 인상(2.5mg 1펜 5,500엔)",
+          "body": "오모테산도 스킨 클리닉 오사카의 마운자로 1펜 가격은 이제 2.5mg 5,500엔, 5mg 11,000엔, 7.5mg 16,500엔입니다(1개월분 4펜: 22,000엔, 44,000엔, 66,000엔). 이전 1펜 가격은 2.5mg 4,400엔, 5mg 8,800엔, 7.5mg 13,200엔이었습니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-ehealth-shinjuku-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:20+09:00",
+      "type": "price",
+      "clinicId": "ehealth-shinjuku",
+      "text": {
+        "en": {
+          "title": "eHealth Clinic Shinjuku lowers Mounjaro prices (2.5 mg ¥14,000 a month)",
+          "body": "eHealth Clinic Shinjuku now lists Mounjaro for 1 month: 2.5 mg ¥14,000, 5 mg ¥24,000 and 7.5 mg ¥34,000. Before, 1 month was 2.5 mg ¥19,000, 5 mg ¥34,000 and 7.5 mg ¥50,000. The consultation fee is ¥5,500 per visit, and chilled delivery is ¥2,200 (¥3,200 to Okinawa). Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "이헬스 클리닉 신주쿠, 마운자로 가격 인하(2.5mg 1개월 14,000엔)",
+          "body": "이헬스 클리닉 신주쿠의 마운자로 1개월분 가격은 이제 2.5mg 14,000엔, 5mg 24,000엔, 7.5mg 34,000엔입니다. 이전 1개월 가격은 2.5mg 19,000엔, 5mg 34,000엔, 7.5mg 50,000엔이었습니다. 진찰료는 방문당 5,500엔이고, 냉장 배송비는 2,200엔(오키나와는 3,200엔)입니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-japan-web-clinic-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:30+09:00",
+      "type": "price",
+      "clinicId": "japan-web-clinic",
+      "text": {
+        "en": {
+          "title": "JAPAN WEB CLINIC raises its Mounjaro 5 mg price to ¥31,900",
+          "body": "JAPAN WEB CLINIC now lists Mounjaro 5 mg for 1 month (4 pens) at ¥31,900, up from ¥26,800. Listed prices include the video consultation and refrigerated shipping. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "재팬 웹 클리닉, 마운자로 5mg 가격 31,900엔으로 인상",
+          "body": "재팬 웹 클리닉의 마운자로 5mg 1개월분(4펜) 가격은 이제 31,900엔으로, 이전 26,800엔에서 올랐습니다. 표시 가격에 화상 진찰과 냉장 배송이 포함됩니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-fukuoka-m-fukuoka-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:40+09:00",
+      "type": "price",
+      "clinicId": "fukuoka-m-fukuoka",
+      "text": {
+        "en": {
+          "title": "M Medical Clinic Fukuoka now sells Mounjaro in 2-pen units",
+          "body": "M Medical Clinic Fukuoka now lists Mounjaro in 2-pen units (2 weeks), tax included: 2.5 mg ¥8,000 and 5 mg ¥13,000 for 2 pens. Before, the price was listed per pen: 2.5 mg ¥6,000 and 5 mg ¥12,000. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "M 메디컬 클리닉 후쿠오카, 마운자로를 2펜 단위로 판매",
+          "body": "M 메디컬 클리닉 후쿠오카는 이제 마운자로를 2펜 단위(2주분)로 판매하며, 세금 포함 가격은 2.5mg 2펜 8,000엔, 5mg 2펜 13,000엔입니다. 이전에는 1펜 기준으로 2.5mg 6,000엔, 5mg 12,000엔이었습니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-hclinic-shinjuku-price",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:00:50+09:00",
+      "type": "price",
+      "clinicId": "hclinic-shinjuku",
+      "text": {
+        "en": {
+          "title": "H Clinic Shinjuku raises some Mounjaro prices (2.5 mg ¥5,500)",
+          "body": "H Clinic Shinjuku now lists Mounjaro, tax included: 2.5 mg ¥5,500, 5 mg ¥10,000, 7.5 mg ¥16,250 and 10 mg ¥22,500. Before, the prices were 2.5 mg ¥5,000, 5 mg ¥10,000, 7.5 mg ¥15,000 and 10 mg ¥20,000. Please check the clinic's website for the latest prices."
+        },
+        "ko": {
+          "title": "에이치 클리닉 신주쿠, 일부 마운자로 가격 인상(2.5mg 5,500엔)",
+          "body": "에이치 클리닉 신주쿠의 마운자로 세금 포함 가격은 이제 2.5mg 5,500엔, 5mg 10,000엔, 7.5mg 16,250엔, 10mg 22,500엔입니다. 이전 가격은 2.5mg 5,000엔, 5mg 10,000엔, 7.5mg 15,000엔, 10mg 20,000엔이었습니다. 최신 가격은 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-shimada-shinjuku-set-limit",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:01:00+09:00",
+      "type": "stock",
+      "clinicId": "shimada-shinjuku",
+      "text": {
+        "en": {
+          "title": "Shinjuku Shimada Clinic stops new bookings for 8- and 12-pen Mounjaro sets",
+          "body": "Shinjuku Shimada Internal Medicine Clinic: As of Dec 16, 2026, new bookings for 8- and 12-pen Mounjaro sets are stopped because of supply limits. New bookings, including for patients already in treatment, are limited to 4 pens (1 month) per visit. Sets booked before then can be received within available stock. The 4-pen prices are unchanged. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "신주쿠 시마다 클리닉, 마운자로 8펜·12펜 세트 신규 예약 중단",
+          "body": "신주쿠 시마다 내과 클리닉: 2026년 12월 16일부터 공급 제한으로 마운자로 8펜·12펜 세트의 신규 예약이 중단되었습니다. 치료 중인 환자를 포함한 신규 예약은 1회 방문당 4펜(1개월분)까지로 제한됩니다. 그 전에 예약한 세트는 재고 범위 내에서 받을 수 있습니다. 4펜 가격은 변동이 없습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-clara-fukuoka-inperson-resumed",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:01:10+09:00",
+      "type": "stock",
+      "clinicId": "clara-fukuoka",
+      "text": {
+        "en": {
+          "title": "Clara Beauty Clinic Fukuoka Tenjin accepts in-person Mounjaro reservations again",
+          "body": "Clara Beauty Clinic Fukuoka Tenjin: As of Dec 21, 2026, the clinic is accepting Mounjaro reservations again for in-person visits for 2.5 mg, 5 mg, 7.5 mg and 10 mg. Online visits and mail delivery remain stopped. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "클라라 미용피부과 후쿠오카 텐진점, 대면 진료 마운자로 예약 재개",
+          "body": "클라라 미용피부과 후쿠오카 텐진점: 2026년 12월 21일 기준, 대면 진료의 마운자로 2.5mg·5mg·7.5mg·10mg 예약을 다시 받고 있습니다. 온라인 진료와 우편 배송은 계속 중단 중입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-shimbashi-day-listed-again",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:01:20+09:00",
+      "type": "stock",
+      "clinicId": "shimbashi-day",
+      "text": {
+        "en": {
+          "title": "Shimbashi DAY Clinic: Mounjaro is shown on its page again",
+          "body": "Shimbashi DAY Clinic: As of Dec 21, 2026, the clinic's Mounjaro page is showing Mounjaro again, with the same prices as before. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "신바시 DAY 클리닉: 페이지에 마운자로가 다시 표시됨",
+          "body": "신바시 DAY 클리닉: 2026년 12월 21일 기준, 클리닉의 마운자로 페이지에 마운자로가 다시 표시되고 있으며, 가격은 이전과 같습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-21-tokyo-zenclinic-unlisted",
+      "date": "2026-12-21",
+      "at": "2026-12-21T15:01:30+09:00",
+      "type": "stock",
+      "clinicId": "tokyo-zenclinic",
+      "text": {
+        "en": {
+          "title": "ZEN Clinic: Mounjaro no longer listed on its GLP-1 page",
+          "body": "ZEN Clinic: As of Dec 21, 2026, the clinic's GLP-1 page no longer lists the Mounjaro section and price table. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "ZEN 클리닉: GLP-1 페이지에 마운자로가 더 이상 없음",
+          "body": "ZEN 클리닉: 2026년 12월 21일 기준, 클리닉의 GLP-1 페이지에 마운자로 안내와 가격표가 더 이상 나와 있지 않습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
