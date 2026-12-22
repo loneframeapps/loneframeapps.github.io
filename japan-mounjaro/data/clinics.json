@@ -6299,38 +6299,38 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "source": "https://nagoya.ace-clinic.com/shinryo/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 4510
+            "jpy": 4180
           },
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 18040
+            "jpy": 16720
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 9020
+            "jpy": 7700
           },
           {
             "doseMg": "5",
             "pens": 4,
-            "jpy": 36080
+            "jpy": 30800
           },
           {
             "doseMg": "10",
             "pens": 1,
-            "jpy": 13750
+            "jpy": 12650
           },
           {
             "doseMg": "10",
             "pens": 4,
-            "jpy": 55000
+            "jpy": 50600
           }
         ],
         "tax": true,
@@ -6358,7 +6358,7 @@
         "access": "https://nagoya.ace-clinic.com/shinryo/mounjaro/"
       },
       "importantInfoSource": "https://nagoya.ace-clinic.com/shinryo/mounjaro/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "onlineOnly": false,
       "priceNote": "Sold in 4-week units.",
       "walkIn": "reservation-required",
@@ -8217,28 +8217,38 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "source": "https://osaka.ace-clinic.com/shinryo/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 19800
+            "jpy": 16720
           },
           {
             "doseMg": "2.5",
             "pens": 1,
-            "jpy": 4950
+            "jpy": 4180
           },
           {
             "doseMg": "5",
             "pens": 1,
-            "jpy": 9900
+            "jpy": 7700
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 30800
           },
           {
             "doseMg": "10",
             "pens": 1,
-            "jpy": 18700
+            "jpy": 12650
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 50600
           }
         ],
         "tax": true,
@@ -8270,7 +8280,7 @@
         "access": "https://osaka.ace-clinic.com/shinryo/mounjaro/"
       },
       "importantInfoSource": "https://osaka.ace-clinic.com/shinryo/mounjaro/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "onlineOnly": false,
       "areaInferred": true,
       "priceNote": "Sold in 4-week units.",
@@ -10456,20 +10466,20 @@
         "howItWorks": "https://japannetclinic.com/ja/mounjaro/"
       },
       "importantInfoSource": "https://japannetclinic.com/ja/mounjaro/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "walkIn": "yes-reserve-recommended",
       "walkInSource": "https://japannetclinic.com/ja/mounjaro/",
       "walkInChecked": "2026-12-02",
       "walkInQuote": "ご予約なしのご来院も可能です",
       "walkInQuoteLang": "ja",
       "walkInQuoteEn": "Visits without a reservation are also possible.",
-      "priceNote": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima is temporarily paused.",
+      "priceNote": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima has resumed.",
       "notes": {
-        "checked": "2026-12-12",
+        "checked": "2026-12-22",
         "lang": "en",
         "gloss": {
-          "en": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima is temporarily paused.",
-          "ko": "12월 25일 수령분부터 마운자로 신규 예약을 다시 받습니다(2.5mg, 5mg, 7.5mg, 10mg, 15mg. 각 용량은 재고가 소진되면 마감됩니다). 12월 24일부터 예약 없이 방문할 수 있으며, 연말연시에도 진료합니다. 예약 없이 방문하는 경우 용량은 그날의 재고에 따라 달라집니다. 1인당 1회 최대 3개월분(12펜)까지입니다. 대마도 발송은 일시 중단입니다.",
+          "en": "New Mounjaro bookings reopen for pickups from Dec 25 (2.5, 5, 7.5, 10 and 15 mg; each dose closes when its stock runs out). Walk-ins without a booking from Dec 24, open over New Year; on walk-ins, the dose depends on that day's stock. Up to 3 months (12 pens) per person each time. Shipping to Tsushima has resumed.",
+          "ko": "12월 25일 수령분부터 마운자로 신규 예약을 다시 받습니다(2.5mg, 5mg, 7.5mg, 10mg, 15mg. 각 용량은 재고가 소진되면 마감됩니다). 12월 24일부터 예약 없이 방문할 수 있으며, 연말연시에도 진료합니다. 예약 없이 방문하는 경우 용량은 그날의 재고에 따라 달라집니다. 1인당 1회 최대 3개월분(12펜)까지입니다. 대마도 발송을 다시 시작했습니다.",
           "es": "Las nuevas reservas de Mounjaro de 2,5 mg, 5 mg y 7,5 mg están temporalmente suspendidas. Las de 10 mg, 12,5 mg y 15 mg se pueden seguir reservando. Las nuevas reservas de consulta presencial y el envío a Tsushima también están temporalmente suspendidos. Se espera que las dosis suspendidas se repongan hacia finales de diciembre, pero la fecha no está confirmada. Se repondrá el stock. Consulta el sitio web de la clínica para ver las novedades.",
           "de": "Neue Buchungen für Mounjaro 2,5 mg, 5 mg und 7,5 mg sind vorübergehend pausiert. 10 mg, 12,5 mg und 15 mg können weiterhin gebucht werden. Neue Buchungen für die persönliche Beratung und der Versand nach Tsushima sind ebenfalls vorübergehend pausiert. Die Wiederauffüllung der pausierten Dosierungen wird gegen Ende Dezember erwartet, das Datum ist jedoch nicht bestätigt. Der Bestand wird wieder aufgefüllt. Bitte prüfen Sie die Website der Klinik für aktuelle Informationen."
         }
@@ -28767,7 +28777,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "source": "https://www.honenaika.com/ko/mounjaro/",
         "lines": [
           {
@@ -28779,6 +28789,16 @@
             "doseMg": "2.5",
             "pens": 4,
             "jpy": 14000
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 6000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 24000
           }
         ],
         "tax": true,
@@ -28810,15 +28830,15 @@
         "clinic": "https://www.honenaika.com/medical-subject/diet-outpatient/"
       },
       "importantInfoSource": "https://www.honenaika.com/ko/mounjaro/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "onlineOnly": false,
-      "priceNote": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro 2.5 mg, tax included: 1 pen ¥3,500, 4 pens ¥14,000. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
+      "priceNote": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro, tax included: 2.5 mg 1 pen ¥3,500, 4 pens ¥14,000; 5 mg 1 pen ¥6,000, 4 pens ¥24,000. The doctor decides the dose. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
       "notes": {
-        "checked": "2026-12-10",
+        "checked": "2026-12-22",
         "lang": "en",
         "gloss": {
-          "en": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro 2.5 mg, tax included: 1 pen ¥3,500, 4 pens ¥14,000. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
-          "ko": "예약 없이 방문할 수 있는 클리닉으로, 도쿄 메트로 마루노우치선 니시신주쿠역에서 도보 3분입니다. 마운자로 2.5mg 가격, 세금 포함: 1펜 3,500엔, 4펜 14,000엔. 의사가 처방하지 않기로 하면 진찰료는 1,000엔입니다. 2.5mg 재고가 있고 의사가 적절하다고 판단하면 당일 처방하며, 재고가 없으면 처방이 어려울 수 있습니다. 한국어 진료나 통역은 보장하지 않습니다.",
+          "en": "Walk-in clinic, no reservation needed, 3 minutes on foot from Nishi-Shinjuku Station (Tokyo Metro Marunouchi Line). Mounjaro, tax included: 2.5 mg 1 pen ¥3,500, 4 pens ¥14,000; 5 mg 1 pen ¥6,000, 4 pens ¥24,000. The doctor decides the dose. If the doctor decides not to prescribe, the consultation fee is ¥1,000. A prescription is given the same day if 2.5 mg is in stock and the doctor judges it appropriate; without stock it may not be possible. The clinic does not guarantee Korean-language care or interpretation.",
+          "ko": "예약 없이 방문할 수 있는 클리닉으로, 도쿄 메트로 마루노우치선 니시신주쿠역에서 도보 3분입니다. 마운자로 가격, 세금 포함: 2.5mg 1펜 3,500엔, 4펜 14,000엔; 5mg 1펜 6,000엔, 4펜 24,000엔. 용량은 의사가 결정합니다. 의사가 처방하지 않기로 하면 진찰료는 1,000엔입니다. 2.5mg 재고가 있고 의사가 적절하다고 판단하면 당일 처방하며, 재고가 없으면 처방이 어려울 수 있습니다. 한국어 진료나 통역은 보장하지 않습니다.",
           "es": "Clínica sin cita previa, a 3 minutos a pie de la estación Nishi-Shinjuku (línea Marunouchi del Metro de Tokio). Mounjaro 2,5 mg, impuestos incluidos: 1 pluma ¥3.500, 4 plumas ¥14.000. Si el médico decide no recetar, la consulta cuesta ¥1.000. Se receta el mismo día si hay 2,5 mg en stock y el médico lo considera adecuado; sin stock puede no ser posible. La clínica no garantiza atención en coreano ni intérprete.",
           "de": "Klinik ohne Termin, 3 Gehminuten vom Bahnhof Nishi-Shinjuku (Tokyo-Metro-Linie Marunouchi). Mounjaro 2,5 mg, inkl. Steuern: 1 Pen ¥3.500, 4 Pens ¥14.000. Wenn der Arzt nichts verschreibt, beträgt die Beratungsgebühr ¥1.000. Bei vorrätigem 2,5 mg und ärztlicher Einschätzung wird am selben Tag verschrieben; ohne Bestand ist das eventuell nicht möglich. Koreanischsprachige Betreuung oder Dolmetscher werden nicht garantiert."
         }
@@ -29179,7 +29199,7 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "source": "https://mb-clinic.jp/fee/",
         "lines": [
           {
@@ -29195,12 +29215,12 @@
           {
             "doseMg": "2.5",
             "pens": 8,
-            "jpy": 35200
+            "jpy": 34400
           },
           {
             "doseMg": "2.5",
             "pens": 12,
-            "jpy": 51600
+            "jpy": 47760
           },
           {
             "doseMg": "5",
@@ -29215,12 +29235,12 @@
           {
             "doseMg": "5",
             "pens": 8,
-            "jpy": 67200
+            "jpy": 50400
           },
           {
             "doseMg": "5",
             "pens": 12,
-            "jpy": 99600
+            "jpy": 71760
           },
           {
             "doseMg": "7.5",
@@ -29235,12 +29255,12 @@
           {
             "doseMg": "7.5",
             "pens": 8,
-            "jpy": 86400
+            "jpy": 66400
           },
           {
             "doseMg": "7.5",
             "pens": 12,
-            "jpy": 126000
+            "jpy": 95760
           },
           {
             "doseMg": "10",
@@ -29255,12 +29275,12 @@
           {
             "doseMg": "10",
             "pens": 8,
-            "jpy": 100000
+            "jpy": 90400
           },
           {
             "doseMg": "10",
             "pens": 12,
-            "jpy": 144000
+            "jpy": 131760
           },
           {
             "doseMg": "12.5",
@@ -29290,12 +29310,12 @@
           {
             "doseMg": "15",
             "pens": 8,
-            "jpy": 144000
+            "jpy": 148000
           },
           {
             "doseMg": "15",
             "pens": 12,
-            "jpy": 210000
+            "jpy": 216000
           }
         ],
         "tax": true,
@@ -29322,15 +29342,15 @@
         "clinic": "https://mb-clinic.jp/"
       },
       "importantInfoSource": "https://mb-clinic.jp/fee/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "onlineOnly": false,
-      "priceNote": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥35,200 / ¥51,600; 5 mg ¥8,800 / ¥34,000 / ¥67,200 / ¥99,600; 7.5 mg ¥11,500 / ¥44,000 / ¥86,400 / ¥126,000; 10 mg ¥14,000 / ¥52,000 / ¥100,000 / ¥144,000; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥144,000 / ¥210,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+      "priceNote": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥34,400 / ¥47,760; 5 mg ¥8,800 / ¥34,000 / ¥50,400 / ¥71,760; 7.5 mg ¥11,500 / ¥44,000 / ¥66,400 / ¥95,760; 10 mg ¥14,000 / ¥52,000 / ¥90,400 / ¥131,760; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥148,000 / ¥216,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
       "notes": {
-        "checked": "2026-12-15",
+        "checked": "2026-12-22",
         "lang": "en",
         "gloss": {
-          "en": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥35,200 / ¥51,600; 5 mg ¥8,800 / ¥34,000 / ¥67,200 / ¥99,600; 7.5 mg ¥11,500 / ¥44,000 / ¥86,400 / ¥126,000; 10 mg ¥14,000 / ¥52,000 / ¥100,000 / ¥144,000; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥144,000 / ¥210,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
-          "ko": "마운자로 가격, 세금 포함. 1펜 / 4펜 / 8펜 / 12펜: 2.5mg 5,000엔 / 18,000엔 / 35,200엔 / 51,600엔; 5mg 8,800엔 / 34,000엔 / 67,200엔 / 99,600엔; 7.5mg 11,500엔 / 44,000엔 / 86,400엔 / 126,000엔; 10mg 14,000엔 / 52,000엔 / 100,000엔 / 144,000엔; 12.5mg 17,000엔 / 64,000엔 / 124,000엔 / 180,000엔; 15mg(1펜 판매 없음) 74,000엔 / 144,000엔 / 210,000엔. 초진료 3,300엔(시술을 함께 받으면 무료). 스스로 주사하기 어려운 분을 위한 직원 주사 2,200엔.",
+          "en": "Mounjaro price, tax included. 1 pen / 4 pens / 8 pens / 12 pens: 2.5 mg ¥5,000 / ¥18,000 / ¥34,400 / ¥47,760; 5 mg ¥8,800 / ¥34,000 / ¥50,400 / ¥71,760; 7.5 mg ¥11,500 / ¥44,000 / ¥66,400 / ¥95,760; 10 mg ¥14,000 / ¥52,000 / ¥90,400 / ¥131,760; 12.5 mg ¥17,000 / ¥64,000 / ¥124,000 / ¥180,000; 15 mg (no single pen) ¥74,000 / ¥148,000 / ¥216,000. First visit ¥3,300 (free if you also have a treatment). Injection by staff for people who cannot inject themselves: ¥2,200.",
+          "ko": "마운자로 가격, 세금 포함. 1펜 / 4펜 / 8펜 / 12펜: 2.5mg 5,000엔 / 18,000엔 / 34,400엔 / 47,760엔; 5mg 8,800엔 / 34,000엔 / 50,400엔 / 71,760엔; 7.5mg 11,500엔 / 44,000엔 / 66,400엔 / 95,760엔; 10mg 14,000엔 / 52,000엔 / 90,400엔 / 131,760엔; 12.5mg 17,000엔 / 64,000엔 / 124,000엔 / 180,000엔; 15mg(1펜 판매 없음) 74,000엔 / 148,000엔 / 216,000엔. 초진료 3,300엔(시술을 함께 받으면 무료). 스스로 주사하기 어려운 분을 위한 직원 주사 2,200엔.",
           "es": "Precio de Mounjaro, impuestos incluidos. 1 pluma / 4 / 8 / 12 plumas: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Primera visita ¥3.300 (gratis si también se hace un tratamiento). Inyección por el personal para quien no pueda inyectarse: ¥2.200.",
           "de": "Mounjaro-Preis, inkl. Steuern. 1 Pen / 4 / 8 / 12 Pens: 2,5 mg ¥3.980 / ¥14.400 / ¥27.840 / ¥39.000; 5 mg ¥6.980 / ¥25.200 / ¥47.840 / ¥66.000; 7,5 mg ¥8.980 / ¥33.200 / ¥63.840 / ¥87.000; 10 mg ¥12.980 / ¥48.000 / ¥91.840 / ¥126.000; 12,5 mg ¥15.980 / ¥59.200 / ¥111.840 / ¥156.000; 15 mg ¥18.980 / ¥70.400 / ¥131.840 / ¥186.000. Erstbesuch ¥3.300 (kostenlos, wenn auch eine Behandlung erfolgt). Injektion durch das Personal für Personen, die sich nicht selbst spritzen können: ¥2.200."
         }
@@ -30498,10 +30518,168 @@
           "ko": "온라인 진료만 하며, 한국인 여행객을 위한 곳으로 한국어로 진료받을 수 있습니다. 12월 18일부터 온라인 진료 예약을 다시 받고 있습니다. 마운자로 1개월(4펜)당 가격, 세금 포함, 1개월 / 3개월 / 6개월 처방 기준: 2.5mg 12,000엔 / 11,500엔 / 11,000엔, 5mg 21,500엔 / 21,000엔 / 20,500엔, 7.5mg 31,500엔 / 31,000엔 / 30,500엔, 10mg 38,500엔 / 38,000엔 / 37,500엔. 진찰료 0엔. 냉장 배송비 2,200엔. 3개월 이상 처방 시 진단서는 무료입니다. 일본 내 호텔이나 야마토 운수 영업소에서 받을 수 있고, 간사이공항에서도 받을 수 있습니다. 예약은 공식 LINE으로 합니다. 클리닉 웹사이트에는 아직 이전 가격과 무료 배송이 안내되어 있으니, 최신 가격과 배송비는 클리닉에 확인하세요."
         }
       }
+    },
+    {
+      "id": "tokyo-naa-shinjuku-sanchome",
+      "name": "NaA Clinic (Shinjuku-sanchome)",
+      "nameJa": "NaAクリニック",
+      "nameKo": "NaA 클리닉 (신주쿠산초메)",
+      "city": "Tokyo",
+      "area": "Shinjuku-sanchome",
+      "address": "9F AD Building, 1-22 Shinjuku 3-chome, Shinjuku-ku, Tokyo 160-0022",
+      "addressJa": "〒160-0022 東京都新宿区新宿3丁目1-22 ADビル 9F",
+      "nearestStation": {
+        "name": "Shinjuku-sanchome Station",
+        "nameJa": "新宿三丁目駅",
+        "exit": "C1",
+        "walk": "1-minute walk",
+        "source": "https://naa.clinic/jp/about"
+      },
+      "phone": "03-6380-4008",
+      "website": "https://naa.clinic/jp/treatment-reservation/mounjaro-6a41c62adcb1094166271b64",
+      "lat": 35.690521,
+      "lng": 139.705368,
+      "pinAccuracy": "building",
+      "pinSource": "GSI address search for official address (東京都新宿区新宿三丁目１番２２号)",
+      "hours": {
+        "mon": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        "notes": [],
+        "source": "https://naa.clinic/jp/about"
+      },
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-22",
+        "source": "https://naa.clinic/jp/treatment-reservation/mounjaro-6a41c62adcb1094166271b64",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 13000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 25000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 35000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 45000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 12,
+            "jpy": 37000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 71000
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 99500
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 128000
+          }
+        ],
+        "tax": true,
+        "consult": 0
+      },
+      "reservationOnly": true,
+      "visitModes": [
+        "in-person"
+      ],
+      "tags": [
+        {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
+          "id": "inperson",
+          "label": "In-person"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "yes",
+        "visitorsAccepted": "not_stated",
+        "onlineConsult": "not_stated"
+      },
+      "sources": {
+        "mounjaro": "https://naa.clinic/jp/treatment-reservation/mounjaro-6a41c62adcb1094166271b64",
+        "mounjaroKorean": "https://naa.clinic/jp/treatment-reservation/6b10f012ac8f482bd1d1e4a7",
+        "access": "https://naa.clinic/jp/about"
+      },
+      "importantInfoSource": "https://naa.clinic/jp/treatment-reservation/mounjaro-6a41c62adcb1094166271b64",
+      "lastChecked": "2026-12-22",
+      "onlineOnly": false,
+      "priceNote": "Beauty dermatology clinic in Shinjuku 3-chome, 1 minute on foot from Shinjuku-sanchome Station (Exit C1). Open every day, 10:00-19:30. Mounjaro price for 1 month (4 pens), tax included: 2.5 mg ¥13,000, 5 mg ¥25,000, 7.5 mg ¥35,000, 10 mg ¥45,000. 3-month sets (4 pens x 3 months): 2.5 mg ¥37,000, 5 mg ¥71,000, 7.5 mg ¥99,500, 10 mg ¥128,000. People using Mounjaro for the first time can only get the 2.5 mg 1-month set; the other options are for people who have used Mounjaro before. Consultation and prescription fees are free. Book online (24 hours), by LINE or by phone. There is a separate Mounjaro menu with Korean-language consultation; treatments other than Mounjaro are explained in Japanese, so bring an interpreter or request the Korean director (extra fee) unless you can communicate in Japanese.",
+      "notes": {
+        "checked": "2026-12-22",
+        "lang": "en",
+        "gloss": {
+          "en": "Beauty dermatology clinic in Shinjuku 3-chome, 1 minute on foot from Shinjuku-sanchome Station (Exit C1). Open every day, 10:00-19:30. Mounjaro price for 1 month (4 pens), tax included: 2.5 mg ¥13,000, 5 mg ¥25,000, 7.5 mg ¥35,000, 10 mg ¥45,000. 3-month sets (4 pens x 3 months): 2.5 mg ¥37,000, 5 mg ¥71,000, 7.5 mg ¥99,500, 10 mg ¥128,000. People using Mounjaro for the first time can only get the 2.5 mg 1-month set; the other options are for people who have used Mounjaro before. Consultation and prescription fees are free. Book online (24 hours), by LINE or by phone. There is a separate Mounjaro menu with Korean-language consultation; treatments other than Mounjaro are explained in Japanese, so bring an interpreter or request the Korean director (extra fee) unless you can communicate in Japanese.",
+          "ko": "신주쿠 3초메에 있는 미용피부과로, 신주쿠산초메역 C1 출구에서 도보 1분입니다. 매일 10:00~19:30에 진료합니다. 마운자로 1개월분(4펜) 가격, 세금 포함: 2.5mg 13,000엔, 5mg 25,000엔, 7.5mg 35,000엔, 10mg 45,000엔. 3개월 세트(4펜×3개월): 2.5mg 37,000엔, 5mg 71,000엔, 7.5mg 99,500엔, 10mg 128,000엔. 마운자로를 처음 사용하는 분은 2.5mg 1개월분만 처방받을 수 있고, 나머지 옵션은 마운자로 사용 경험이 있는 분만 가능합니다. 진찰료와 처방 비용은 무료입니다. 온라인(24시간), LINE 또는 전화로 예약합니다. 한국어 진료가 가능한 마운자로 메뉴가 따로 있으며, 마운자로 이외의 시술은 일본어로 상담하므로 일본어 소통이 어려우면 통역사 동행 또는 한국인 원장 지명(지명료 별도)이 필요합니다."
+        }
+      },
+      "walkIn": "reservation-required"
     }
   ],
-  "pricesCheckedOn": "2027-01-16",
-  "dataVersion": 32,
-  "checkedOn": "2026-12-21",
+  "pricesCheckedOn": "2027-01-17",
+  "dataVersion": 33,
+  "checkedOn": "2026-12-22",
   "schemaVersion": 2
 }

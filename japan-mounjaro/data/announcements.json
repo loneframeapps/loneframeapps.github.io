@@ -667,6 +667,91 @@
           "body": "고토의원(오사카 다마데)은 해외에 거주하는 분을 위한 마운자로 처방을 2026년 12월 말로 종료합니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-22-ace-nagoya-osaka-price",
+      "date": "2026-12-22",
+      "at": "2026-12-22T15:00:00+09:00",
+      "type": "price",
+      "clinicId": "nagoya-nagoya",
+      "text": {
+        "en": {
+          "title": "ACE Clinic Nagoya and Osaka Umeda lower Mounjaro prices (2.5 mg ¥16,720 for 4 pens)",
+          "body": "ACE Clinic Nagoya and ACE Clinic Osaka Umeda HEP Navio now list Mounjaro for 4 weeks (4 pens), tax included: 2.5 mg ¥16,720, 5 mg ¥30,800 and 10 mg ¥50,600. Before, Nagoya listed 2.5 mg ¥18,040, 5 mg ¥36,080 and 10 mg ¥55,000, and Osaka Umeda listed 2.5 mg ¥19,800, 5 mg ¥39,600 and 10 mg ¥74,800. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "에이스 클리닉 나고야·오사카 우메다, 마운자로 가격 인하 (2.5mg 4펜 16,720엔)",
+          "body": "에이스 클리닉 나고야원과 에이스 클리닉 오사카 우메다 HEP 나비오원의 마운자로 4주분(4펜) 가격은 세금 포함 2.5mg 16,720엔, 5mg 30,800엔, 10mg 50,600엔입니다. 이전 가격은 나고야원이 2.5mg 18,040엔, 5mg 36,080엔, 10mg 55,000엔, 오사카 우메다원이 2.5mg 19,800엔, 5mg 39,600엔, 10mg 74,800엔이었습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-mb-higashiosaka-price",
+      "date": "2026-12-22",
+      "at": "2026-12-22T15:00:10+09:00",
+      "type": "price",
+      "clinicId": "higashiosaka-mb-clinic",
+      "text": {
+        "en": {
+          "title": "M&B Beauty Dermatology Clinic changes Mounjaro bundle prices",
+          "body": "M&B Beauty Dermatology Clinic in Higashiosaka changed its Mounjaro prices for 8-pen and 12-pen bundles (tax included). 8 pens: 2.5 mg ¥34,400, 5 mg ¥50,400, 7.5 mg ¥66,400, 10 mg ¥90,400, 15 mg ¥148,000. 12 pens: 2.5 mg ¥47,760, 5 mg ¥71,760, 7.5 mg ¥95,760, 10 mg ¥131,760, 15 mg ¥216,000. Before, 8 pens were ¥35,200, ¥67,200, ¥86,400, ¥100,000 and ¥144,000, and 12 pens were ¥51,600, ¥99,600, ¥126,000, ¥144,000 and ¥210,000. The 1-pen and 4-pen prices and all 12.5 mg prices are unchanged. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "M&B 미용피부과 클리닉(히가시오사카), 마운자로 묶음 가격 변경",
+          "body": "히가시오사카의 M&B 미용피부과 클리닉이 마운자로 8펜·12펜 묶음 가격을 변경했습니다(세금 포함). 8펜: 2.5mg 34,400엔, 5mg 50,400엔, 7.5mg 66,400엔, 10mg 90,400엔, 15mg 148,000엔. 12펜: 2.5mg 47,760엔, 5mg 71,760엔, 7.5mg 95,760엔, 10mg 131,760엔, 15mg 216,000엔. 이전에는 8펜이 35,200엔, 67,200엔, 86,400엔, 100,000엔, 144,000엔, 12펜이 51,600엔, 99,600엔, 126,000엔, 144,000엔, 210,000엔이었습니다. 1펜·4펜 가격과 12.5mg 가격은 모두 그대로입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-konno-nishi-shinjuku-5mg",
+      "date": "2026-12-22",
+      "at": "2026-12-22T15:00:20+09:00",
+      "type": "price",
+      "clinicId": "tokyo-konno-nishi-shinjuku",
+      "text": {
+        "en": {
+          "title": "Konno Clinic Nishi-Shinjuku now lists Mounjaro 5 mg (¥6,000 per pen)",
+          "body": "Konno Clinic in Nishi-Shinjuku now lists Mounjaro 5 mg, tax included: 1 pen ¥6,000 and 4 pens ¥24,000. The 2.5 mg price is unchanged (1 pen ¥3,500, 4 pens ¥14,000). The doctor decides the dose. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "니시신주쿠 콘노 클리닉, 마운자로 5mg 가격 안내 (1펜 6,000엔)",
+          "body": "니시신주쿠의 콘노 클리닉이 마운자로 5mg 가격을 안내하고 있습니다(세금 포함): 1펜 6,000엔, 4펜 24,000엔. 2.5mg 가격은 그대로입니다(1펜 3,500엔, 4펜 14,000엔). 용량은 의사가 결정합니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-beauty-on-ginza-tsushima-resumed",
+      "date": "2026-12-22",
+      "at": "2026-12-22T15:00:30+09:00",
+      "type": "rules",
+      "clinicId": "beauty-on-ginza",
+      "text": {
+        "en": {
+          "title": "Beauty On Clinic Ginza: shipping to Tsushima has resumed",
+          "body": "Beauty On Clinic Ginza (Japan Net Clinic) has resumed shipping Mounjaro to Tsushima. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "뷰티온 클리닉 긴자: 대마도 발송 재개",
+          "body": "뷰티온 클리닉 긴자(재팬넷클리닉)가 대마도로 가는 마운자로 발송을 다시 시작했습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-22-beauty-on-ginza-restock",
+      "date": "2026-12-22",
+      "at": "2026-12-22T15:00:40+09:00",
+      "type": "stock",
+      "clinicId": "beauty-on-ginza",
+      "text": {
+        "en": {
+          "title": "Beauty On Clinic Ginza: Mounjaro 2.5 mg, 5 mg and 7.5 mg restocked",
+          "body": "Beauty On Clinic Ginza (Japan Net Clinic): As of Dec 21, 2026, Mounjaro 2.5 mg, 5 mg and 7.5 mg have been restocked. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "뷰티온 클리닉 긴자: 마운자로 2.5mg·5mg·7.5mg 입고",
+          "body": "뷰티온 클리닉 긴자(재팬넷클리닉): 2026년 12월 21일 기준 마운자로 2.5mg, 5mg, 7.5mg이 입고되었습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
