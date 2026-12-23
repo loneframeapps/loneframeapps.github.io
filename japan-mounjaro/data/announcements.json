@@ -752,6 +752,91 @@
           "body": "뷰티온 클리닉 긴자(재팬넷클리닉): 2026년 12월 21일 기준 마운자로 2.5mg, 5mg, 7.5mg이 입고되었습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-23-beauty-on-ginza-price",
+      "date": "2026-12-23",
+      "at": "2026-12-23T19:40:00+09:00",
+      "type": "price",
+      "clinicId": "beauty-on-ginza",
+      "text": {
+        "en": {
+          "title": "Beauty On Clinic Ginza lowers Mounjaro prices (2.5 mg ¥42,019 for 12 pens)",
+          "body": "Beauty On Clinic Ginza (Japan Net Clinic) lowered its Mounjaro medicine prices for 3 months (12 pens), tax included: 2.5 mg ¥42,019, 5 mg ¥89,400, 7.5 mg ¥104,247, 10 mg ¥114,939, 12.5 mg ¥147,015 and 15 mg ¥165,726. Before, the prices were ¥46,688, ¥99,333, ¥115,830, ¥127,710, ¥163,350 and ¥184,140. People continuing treatment in Japan can now get 6 months (24 pens) at once if the doctor decides so; bringing medicine into Korea is limited to 3 months (12 pens). Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "뷰티온 클리닉 긴자, 마운자로 가격 인하 (2.5mg 12펜 42,019엔)",
+          "body": "뷰티온 클리닉 긴자(재팬넷클리닉)가 마운자로 3개월분(12펜) 약값을 인하했습니다. 세금 포함 2.5mg 42,019엔, 5mg 89,400엔, 7.5mg 104,247엔, 10mg 114,939엔, 12.5mg 147,015엔, 15mg 165,726엔입니다. 이전 가격은 46,688엔, 99,333엔, 115,830엔, 127,710엔, 163,350엔, 184,140엔이었습니다. 일본에서 계속 치료받는 경우 의사 판단에 따라 6개월분(24펜)을 한 번에 처방받을 수 있으며, 한국으로 가져갈 수 있는 양은 최대 3개월분(12펜)입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23-mb-higashiosaka-price",
+      "date": "2026-12-23",
+      "at": "2026-12-23T19:40:10+09:00",
+      "type": "price",
+      "clinicId": "higashiosaka-mb-clinic",
+      "text": {
+        "en": {
+          "title": "M&B Beauty Dermatology Clinic changes Mounjaro prices",
+          "body": "M&B Beauty Dermatology Clinic in Higashiosaka changed some Mounjaro prices (tax included). 1 pen: 2.5 mg ¥5,500 (was ¥5,000), 5 mg ¥7,500 (was ¥8,800), 7.5 mg ¥9,500 (was ¥11,500), 10 mg ¥12,500 (was ¥14,000), 15 mg ¥20,000 (new). 4 pens: 5 mg ¥26,000 (was ¥34,000), 7.5 mg ¥34,000 (was ¥44,000), 10 mg ¥46,000 (was ¥52,000), 15 mg ¥76,000 (was ¥74,000). 8-pen and 12-pen prices are unchanged. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "M&B 미용피부과(히가시오사카), 마운자로 가격 변경",
+          "body": "히가시오사카의 M&B 미용피부과가 일부 마운자로 가격을 변경했습니다(세금 포함). 1펜: 2.5mg 5,500엔(이전 5,000엔), 5mg 7,500엔(이전 8,800엔), 7.5mg 9,500엔(이전 11,500엔), 10mg 12,500엔(이전 14,000엔), 15mg 20,000엔(새로 추가). 4펜: 5mg 26,000엔(이전 34,000엔), 7.5mg 34,000엔(이전 44,000엔), 10mg 46,000엔(이전 52,000엔), 15mg 76,000엔(이전 74,000엔). 8펜·12펜 가격은 변동이 없습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23-modena-tenjin-line-requests",
+      "date": "2026-12-23",
+      "at": "2026-12-23T19:40:20+09:00",
+      "type": "rules",
+      "clinicId": "modena-tenjin",
+      "text": {
+        "en": {
+          "title": "Modena Clinic Tenjin accepts Mounjaro requests through LINE again",
+          "body": "Modena Clinic Tenjin accepts Mounjaro requests for visits to the Tenjin main clinic through its official LINE again. A booking is confirmed only when the clinic sends a confirmation, and requests may not be accepted depending on supply and stock. The listed Mounjaro prices (1 pen / 4 pens, tax included) are 2.5 mg ¥3,850 / ¥12,500, 5 mg ¥6,600 / ¥22,800, 7.5 mg ¥9,350 / ¥32,300, 10 mg ¥12,100 / ¥40,500, 12.5 mg ¥14,850 / ¥48,000 and 15 mg ¥17,600 / ¥57,500. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "모데나 클리닉 텐진, 마운자로 신청 다시 접수 (공식 LINE)",
+          "body": "모데나 클리닉 텐진은 텐진 본원 방문 마운자로 신청을 공식 LINE으로 다시 받고 있습니다. 클리닉이 확정 연락을 보내야 예약이 성립하며, 입고·재고 상황에 따라 신청이 받아들여지지 않을 수 있습니다. 표시된 마운자로 가격(1펜 / 4펜, 세금 포함)은 2.5mg 3,850엔 / 12,500엔, 5mg 6,600엔 / 22,800엔, 7.5mg 9,350엔 / 32,300엔, 10mg 12,100엔 / 40,500엔, 12.5mg 14,850엔 / 48,000엔, 15mg 17,600엔 / 57,500엔입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23-shimada-shinjuku-limit-ended",
+      "date": "2026-12-23",
+      "at": "2026-12-23T19:40:30+09:00",
+      "type": "stock",
+      "clinicId": "shimada-shinjuku",
+      "text": {
+        "en": {
+          "title": "Shinjuku Shimada Internal Medicine Clinic ends its 4-pen Mounjaro limit",
+          "body": "Shinjuku Shimada Internal Medicine Clinic has ended its limit of 4 pens per visit, and 8-pen and 12-pen prescriptions are accepted again. For bookings from Dec 17, 2026, there is no set discount: 8 pens cost 2.5 mg ¥28,000, 5 mg ¥48,000, 7.5 mg ¥64,000, 10 mg ¥80,000, 12.5 mg ¥100,000 and 15 mg ¥120,000, and 12 pens cost ¥42,000, ¥72,000, ¥96,000, ¥120,000, ¥150,000 and ¥180,000 (tax included). The 4-pen prices are unchanged. Stock will be refilled. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "신주쿠 시마다 내과 클리닉, 마운자로 4펜 제한 종료",
+          "body": "신주쿠 시마다 내과 클리닉은 1회 방문당 4펜 제한을 끝냈고, 8펜·12펜 처방도 다시 받고 있습니다. 2026년 12월 17일 이후 예약분에는 세트 할인이 없어, 8펜은 2.5mg 28,000엔, 5mg 48,000엔, 7.5mg 64,000엔, 10mg 80,000엔, 12.5mg 100,000엔, 15mg 120,000엔이고, 12펜은 42,000엔, 72,000엔, 96,000엔, 120,000엔, 150,000엔, 180,000엔입니다(세금 포함). 4펜 가격은 변동이 없습니다. 재고는 다시 채워질 예정입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
+    },
+    {
+      "id": "2026-12-23-tokyo-ckk-online-bookings-resumed",
+      "date": "2026-12-23",
+      "at": "2026-12-23T19:40:40+09:00",
+      "type": "rules",
+      "clinicId": "tokyo-ckk-online",
+      "text": {
+        "en": {
+          "title": "CKK Online Clinic resumes new Mounjaro consultation bookings",
+          "body": "CKK Online Clinic has resumed accepting new Mounjaro consultation bookings and has started a new booking and purchase system. Existing patients also need one doctor's consultation on their first repurchase after the change; after that, repurchases work as before. New and returning patients complete the system agreement in the clinic's LINE form to receive booking instructions. Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "CKK 온라인 클리닉, 마운자로 신규 문진 예약 접수 재개",
+          "body": "CKK 온라인 클리닉은 마운자로 신규 문진 예약 접수를 다시 시작했으며, 새로운 예약·구매 시스템을 도입했습니다. 기존 환자도 시스템 변경 후 첫 재구매 시 한 번 의사 진찰을 받아야 하며, 그 이후 재구매는 이전과 같이 진행됩니다. 신규 환자와 기존 환자 모두 클리닉 LINE 양식에서 시스템 이용 동의를 완료하면 예약 안내를 받습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
