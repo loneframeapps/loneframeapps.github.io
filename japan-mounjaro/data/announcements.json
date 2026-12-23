@@ -837,6 +837,23 @@
           "body": "CKK 온라인 클리닉은 마운자로 신규 문진 예약 접수를 다시 시작했으며, 새로운 예약·구매 시스템을 도입했습니다. 기존 환자도 시스템 변경 후 첫 재구매 시 한 번 의사 진찰을 받아야 하며, 그 이후 재구매는 이전과 같이 진행됩니다. 신규 환자와 기존 환자 모두 클리닉 LINE 양식에서 시스템 이용 동의를 완료하면 예약 안내를 받습니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-24-cococli-price",
+      "date": "2026-12-24",
+      "at": "2026-12-24T01:20:00+09:00",
+      "clinicId": "cocokuri-online",
+      "type": "price",
+      "text": {
+        "en": {
+          "title": "COCOCLI Online Clinic lowers Mounjaro prices (2.5 mg from ¥9,400/month)",
+          "body": "COCOCLI Online Clinic lowered its Mounjaro prices for reservations from Dec 23, 2026 (per month / 4 pens, tax included). For a 6-month prescription: 2.5 mg ¥9,400 (was ¥11,000), 5 mg ¥17,500 (was ¥20,500), 7.5 mg ¥28,500 (was ¥30,500), and 10 mg ¥34,500 (was ¥37,500). For 3-month / 1-month prescriptions: 2.5 mg ¥9,980 / ¥11,500, 5 mg ¥18,500 / ¥19,800, 7.5 mg ¥29,000 / ¥29,400, and 10 mg ¥35,000 / ¥36,500. Consultation is ¥0 and chilled shipping is ¥2,300 (was ¥2,200). Please check the clinic's website for updates."
+        },
+        "ko": {
+          "title": "코코클리 온라인 진료, 마운자로 가격 인하 (2.5mg 월 9,400엔부터)",
+          "body": "코코클리 온라인 진료가 2026년 12월 23일 예약분부터 마운자로 가격을 인하했습니다(1개월 4펜 기준, 세금 포함). 6개월 처방 시 월 가격은 2.5mg 9,400엔(이전 11,000엔), 5mg 17,500엔(이전 20,500엔), 7.5mg 28,500엔(이전 30,500엔), 10mg 34,500엔(이전 37,500엔)입니다. 3개월 / 1개월 처방 시 월 가격은 2.5mg 9,980엔 / 11,500엔, 5mg 18,500엔 / 19,800엔, 7.5mg 29,000엔 / 29,400엔, 10mg 35,000엔 / 36,500엔입니다. 진찰료는 0엔이며 냉장 배송비는 2,300엔(이전 2,200엔)입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
+        }
+      }
     }
   ]
 }
