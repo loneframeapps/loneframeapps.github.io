@@ -340,6 +340,10 @@ a:hover { color: var(--red); }
   overflow-wrap: anywhere;
 }
 
+.foot .rights-notice + .fine {
+  margin-top: 0.75rem;
+}
+
 @media (min-width: 800px) {
   .hero-grid, .split { grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; }
   .split.flip { grid-template-columns: 0.85fr 1.15fr; }
