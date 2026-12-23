@@ -327,6 +327,19 @@ a:hover { color: var(--red); }
 .foot nav { display: flex; flex-direction: column; gap: 0.35rem; }
 .foot .fine { color: var(--muted); font-size: 0.8rem; margin: 0; }
 
+.rights-notice {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 42rem;
+}
+
+.rights-notice p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
 @media (min-width: 800px) {
   .hero-grid, .split { grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; }
   .split.flip { grid-template-columns: 0.85fr 1.15fr; }
