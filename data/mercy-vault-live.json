@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T06:10:00+09:00",
+  "promos": [
+    {
+      "code": "YTMIDGAMEWINTERARC",
+      "rewards": "270 Energy, 27 XP Brews, 270,000 Silver",
+      "scope": "all",
+      "status": "active",
+      "note": "One use per account."
+    },
+    {
+      "code": "BLIZZMAS",
+      "rewards": "Blizaar the Howler (Legendary), XP Brews, Silver, Ascension Potions",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until September 1, 2027."
+    },
+    {
+      "code": "FROSTKING",
+      "rewards": "Tatura Rimehide (Legendary), XP Brews, Silver, Ascension Potions",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until September 1, 2027."
+    },
+    {
+      "code": "MERC",
+      "rewards": "Sachi and resources",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until March 9, 2027."
+    },
+    {
+      "code": "HELLBENT",
+      "rewards": "Teodor the Savant, 15 XP Brews, 15 Greater Magic Potions, 300,000 Silver",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until April 14, 2027."
+    },
+    {
+      "code": "GETDEMYTHA26",
+      "rewards": "Demytha (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETUUGO26",
+      "rewards": "Uugo (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETALURE26",
+      "rewards": "Alure (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETSEEKER26",
+      "rewards": "Seeker (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETFENAX26",
+      "rewards": "Fenax (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETFENSHI26",
+      "rewards": "Fenshi (Epic), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETCOLDHEART26",
+      "rewards": "Coldheart (Rare), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETKAEL26",
+      "rewards": "Kael (Rare), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETBELLOWER26",
+      "rewards": "Bellower (Rare), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETAPOTHECARY26",
+      "rewards": "Apothecary (Rare), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    },
+    {
+      "code": "GETELHAIN26",
+      "rewards": "Elhain (Rare), 15 Magic XP Brews, 300,000 Silver, 1 Rank 4 Chicken",
+      "scope": "new-player",
+      "status": "active",
+      "note": "New players only: redeem within 3 days of registering a new account. Only one new-player code per account. Valid until December 31, 2026."
+    }
+  ],
+  "calendar": {
+    "replaceBuiltIn": false,
+    "events": []
+  }
+}
