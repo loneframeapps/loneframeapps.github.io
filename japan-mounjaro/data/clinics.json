@@ -30744,6 +30744,10 @@
           "label": "Chinese"
         },
         {
+          "id": "korean",
+          "label": "Korean"
+        },
+        {
           "id": "visitors",
           "label": "Accepts visitors"
         },
@@ -30754,7 +30758,7 @@
       ],
       "status": {
         "prescriptionRequired": "yes",
-        "hotelDelivery": "not_stated",
+        "hotelDelivery": "yes",
         "refrigerationGuidance": "yes",
         "visitorsAccepted": "yes",
         "onlineConsult": "yes"
@@ -30772,19 +30776,19 @@
       "reservationOnly": true,
       "walkInSource": "https://yutakaclinic-online.tokyo/",
       "walkInChecked": "2026-12-25",
-      "priceNote": "Online consultation via LINE, in Japanese, English, and Chinese. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). For doses higher than 10 mg, please ask the doctor. Available to people staying in Japan, with delivery to a stay address in Japan.",
+      "priceNote": "Online consultation via LINE, in Japanese, English, Chinese, and Korean. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). Please confirm 10 mg and 12.5 mg stock when inquiring, and ask the doctor about doses higher than 10 mg. Available to people staying in Japan, with chilled delivery to a stay address, hotel, or Yamato Transport office in Japan.",
       "notes": {
         "checked": "2026-12-25",
         "lang": "en",
         "gloss": {
-          "en": "Online consultation via LINE, in Japanese, English, and Chinese. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). For doses higher than 10 mg, please ask the doctor. Available to people staying in Japan, with delivery to a stay address in Japan.",
-          "ko": "LINE으로 온라인 진료를 하며, 일본어·영어·중국어로 상담할 수 있습니다. 마운자로 1개월(4펜) 가격, 세금 포함, 진찰료와 냉장 배송비 포함: 2.5mg 9,980엔, 5mg 17,400엔, 7.5mg 24,800엔, 10mg 33,000엔. 주문 1회당 사무·시스템 이용료 1,000엔이 추가로 붙습니다. 한 번에 받는 묶음: 2.5mg 2개월분(8펜) 17,900엔, 7.5mg 3개월분(12펜) 70,400엔. 다른 클리닉에서 옮겨 오는 경우 주문 1회당 500엔 할인(2.5 / 5 / 7.5mg). 10mg보다 높은 용량은 의사에게 문의하세요. 일본에 체류 중인 분이 이용할 수 있으며, 일본 내 체류지로 배송됩니다."
+          "en": "Online consultation via LINE, in Japanese, English, Chinese, and Korean. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). Please confirm 10 mg and 12.5 mg stock when inquiring, and ask the doctor about doses higher than 10 mg. Available to people staying in Japan, with chilled delivery to a stay address, hotel, or Yamato Transport office in Japan.",
+          "ko": "LINE으로 온라인 진료를 하며, 일본어·영어·중국어·한국어로 상담할 수 있습니다. 마운자로 1개월(4펜) 가격, 세금 포함, 진찰료와 냉장 배송비 포함: 2.5mg 9,980엔, 5mg 17,400엔, 7.5mg 24,800엔, 10mg 33,000엔. 주문 1회당 사무·시스템 이용료 1,000엔이 추가로 붙습니다. 한 번에 받는 묶음: 2.5mg 2개월분(8펜) 17,900엔, 7.5mg 3개월분(12펜) 70,400엔. 다른 클리닉에서 옮겨 오는 경우 주문 1회당 500엔 할인(2.5 / 5 / 7.5mg). 10mg·12.5mg은 문의 시 재고를 확인해 주세요. 10mg보다 높은 용량은 의사에게 문의하세요. 일본에 체류 중인 분이 이용할 수 있으며, 일본 내 체류지·호텔 또는 야마토 운수 영업소로 냉장 배송됩니다."
         }
       }
     }
   ],
-  "pricesCheckedOn": "2027-01-20",
-  "dataVersion": 36,
+  "pricesCheckedOn": "2027-01-21",
+  "dataVersion": 37,
   "checkedOn": "2026-12-25",
   "schemaVersion": 2
 }
