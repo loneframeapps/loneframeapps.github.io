@@ -30681,10 +30681,110 @@
         }
       },
       "walkIn": "reservation-required"
+    },
+    {
+      "id": "yutaka-clinic-online",
+      "name": "Yutaka Clinic Online",
+      "nameJa": "ゆたかクリニック",
+      "nameKo": "유타카 클리닉",
+      "city": "Online",
+      "area": "Online (clinic in Chuo-ku, Tokyo)",
+      "website": "https://yutakaclinic-online.tokyo/",
+      "price": {
+        "listed": true,
+        "currency": "JPY",
+        "checked": "2026-12-25",
+        "source": "https://yutakaclinic-online.tokyo/",
+        "lines": [
+          {
+            "doseMg": "2.5",
+            "pens": 4,
+            "jpy": 9980
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 17400
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 4,
+            "jpy": 24800
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 33000
+          },
+          {
+            "doseMg": "2.5",
+            "pens": 8,
+            "jpy": 17900
+          },
+          {
+            "doseMg": "7.5",
+            "pens": 12,
+            "jpy": 70400
+          }
+        ],
+        "tax": true,
+        "consult": 0,
+        "shipping": 0
+      },
+      "visitModes": [
+        "online"
+      ],
+      "tags": [
+        {
+          "id": "english",
+          "label": "English"
+        },
+        {
+          "id": "chinese",
+          "label": "Chinese"
+        },
+        {
+          "id": "visitors",
+          "label": "Accepts visitors"
+        },
+        {
+          "id": "online",
+          "label": "Online consult"
+        }
+      ],
+      "status": {
+        "prescriptionRequired": "yes",
+        "hotelDelivery": "not_stated",
+        "refrigerationGuidance": "yes",
+        "visitorsAccepted": "yes",
+        "onlineConsult": "yes"
+      },
+      "sources": {
+        "clinic": "https://yutakaclinic-online.tokyo/",
+        "price": "https://yutakaclinic-online.tokyo/",
+        "clinicInfo": "https://yutakaclinic-online.tokyo/clinic-info/",
+        "english": "https://yutakaclinic-online.tokyo/en/"
+      },
+      "importantInfoSource": "https://yutakaclinic-online.tokyo/",
+      "lastChecked": "2026-12-25",
+      "onlineOnly": true,
+      "walkIn": "online-only",
+      "reservationOnly": true,
+      "walkInSource": "https://yutakaclinic-online.tokyo/",
+      "walkInChecked": "2026-12-25",
+      "priceNote": "Online consultation via LINE, in Japanese, English, and Chinese. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). For doses higher than 10 mg, please ask the doctor. Available to people staying in Japan, with delivery to a stay address in Japan.",
+      "notes": {
+        "checked": "2026-12-25",
+        "lang": "en",
+        "gloss": {
+          "en": "Online consultation via LINE, in Japanese, English, and Chinese. Mounjaro price for 1 month (4 pens), tax included, with consultation and chilled shipping included: 2.5 mg ¥9,980, 5 mg ¥17,400, 7.5 mg ¥24,800, 10 mg ¥33,000. An additional ¥1,000 admin/system fee applies per order. Bulk one-shipment options: 2.5 mg 2 months (8 pens) ¥17,900; 7.5 mg 3 months (12 pens) ¥70,400. ¥500 off per order when switching from another clinic (2.5 / 5 / 7.5 mg). For doses higher than 10 mg, please ask the doctor. Available to people staying in Japan, with delivery to a stay address in Japan.",
+          "ko": "LINE으로 온라인 진료를 하며, 일본어·영어·중국어로 상담할 수 있습니다. 마운자로 1개월(4펜) 가격, 세금 포함, 진찰료와 냉장 배송비 포함: 2.5mg 9,980엔, 5mg 17,400엔, 7.5mg 24,800엔, 10mg 33,000엔. 주문 1회당 사무·시스템 이용료 1,000엔이 추가로 붙습니다. 한 번에 받는 묶음: 2.5mg 2개월분(8펜) 17,900엔, 7.5mg 3개월분(12펜) 70,400엔. 다른 클리닉에서 옮겨 오는 경우 주문 1회당 500엔 할인(2.5 / 5 / 7.5mg). 10mg보다 높은 용량은 의사에게 문의하세요. 일본에 체류 중인 분이 이용할 수 있으며, 일본 내 체류지로 배송됩니다."
+        }
+      }
     }
   ],
-  "pricesCheckedOn": "2027-01-19",
-  "dataVersion": 35,
-  "checkedOn": "2026-12-24",
+  "pricesCheckedOn": "2027-01-20",
+  "dataVersion": 36,
+  "checkedOn": "2026-12-25",
   "schemaVersion": 2
 }
