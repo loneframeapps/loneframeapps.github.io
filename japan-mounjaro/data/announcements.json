@@ -854,6 +854,56 @@
           "body": "코코클리 온라인 진료가 2026년 12월 23일 예약분부터 마운자로 가격을 인하했습니다(1개월 4펜 기준, 세금 포함). 6개월 처방 시 월 가격은 2.5mg 9,400엔(이전 11,000엔), 5mg 17,500엔(이전 20,500엔), 7.5mg 28,500엔(이전 30,500엔), 10mg 34,500엔(이전 37,500엔)입니다. 3개월 / 1개월 처방 시 월 가격은 2.5mg 9,980엔 / 11,500엔, 5mg 18,500엔 / 19,800엔, 7.5mg 29,000엔 / 29,400엔, 10mg 35,000엔 / 36,500엔입니다. 진찰료는 0엔이며 냉장 배송비는 2,300엔(이전 2,200엔)입니다. 최신 정보는 클리닉 웹사이트에서 확인하세요."
         }
       }
+    },
+    {
+      "id": "2026-12-28-naa-25mg-sold-out",
+      "date": "2026-12-28",
+      "at": "2026-12-28T11:55:00+09:00",
+      "clinicId": "tokyo-naa-shinjuku-sanchome",
+      "type": "stock",
+      "text": {
+        "en": {
+          "title": "NaA Clinic (Shinjuku-sanchome): Mounjaro 2.5 mg sold out",
+          "body": "NaA Clinic in Shinjuku-sanchome has closed Mounjaro 2.5 mg due to stockout, so first-time Mounjaro users cannot be prescribed right now. 5 mg (¥25,000/month), 7.5 mg (¥35,000/month), and 10 mg (¥45,000/month) remain available for experienced users."
+        },
+        "ko": {
+          "title": "NaA 클리닉 (신주쿠산초메): 마운자로 2.5mg 재고 소진으로 접수 종료",
+          "body": "신주쿠산초메 NaA 클리닉의 마운자로 2.5mg이 재고 소진으로 접수 종료되어, 마운자로를 처음 사용하는 분은 현재 처방이 불가능합니다. 경험자 대상 5mg(월 25,000엔), 7.5mg(월 35,000엔), 10mg(월 45,000엔)은 기존 가격으로 계속 이용 가능합니다."
+        },
+        "es": {
+          "title": "NaA Clinic (Shinjuku-sanchome): Mounjaro 2.5 mg agotado",
+          "body": "NaA Clinic en Shinjuku-sanchome cerró las reservas de Mounjaro 2.5 mg por falta de existencias, por lo que quienes usan Mounjaro por primera vez no pueden recibir receta por ahora. Las dosis de 5 mg (¥25,000/mes), 7.5 mg (¥35,000/mes) y 10 mg (¥45,000/mes) siguen disponibles para usuarios con experiencia."
+        },
+        "de": {
+          "title": "NaA Clinic (Shinjuku-sanchome): Mounjaro 2,5 mg ausverkauft",
+          "body": "Die NaA Clinic in Shinjuku-sanchome hat Mounjaro 2,5 mg wegen Ausverkaufs geschlossen, sodass Erstnutzer derzeit kein Rezept erhalten können. 5 mg (¥25.000/Monat), 7,5 mg (¥35.000/Monat) und 10 mg (¥45.000/Monat) bleiben für erfahrene Nutzer verfügbar."
+        }
+      }
+    },
+    {
+      "id": "2026-12-28-slim-clinic-5mg-jan1",
+      "date": "2026-12-28",
+      "at": "2026-12-28T11:56:00+09:00",
+      "clinicId": "slim-clinic-shibuya",
+      "type": "price",
+      "text": {
+        "en": {
+          "title": "Slim Clinic (Shibuya & Fukuoka Tenjin): 5 mg rises to ¥22,700/month from Jan 1",
+          "body": "Slim Clinic's special ¥20,000/month price for Mounjaro 5 mg ends with Dec 31, 2026 visits. Starting with Jan 1, 2027 visits, 5 mg is ¥22,700/month (applies by visit date, including existing bookings). Other doses are unchanged."
+        },
+        "ko": {
+          "title": "슬림클리닉 (시부야·후쿠오카 텐진): 1월 1일부터 5mg 월 22,700엔으로 인상",
+          "body": "슬림클리닉의 마운자로 5mg 특별가(월 20,000엔)는 2026년 12월 31일 방문분까지 적용되며, 2027년 1월 1일 방문분부터는 월 22,700엔으로 인상됩니다(이미 예약한 분도 방문일 기준 적용). 다른 용량 가격은 그대로입니다."
+        },
+        "es": {
+          "title": "Slim Clinic (Shibuya y Fukuoka Tenjin): 5 mg sube a ¥22,700/mes desde el 1 de enero",
+          "body": "El precio especial de ¥20,000/mes de Slim Clinic para Mounjaro 5 mg termina con las visitas del 31 de diciembre de 2026. Desde las visitas del 1 de enero de 2027, 5 mg cuesta ¥22,700/mes (según fecha de visita, incluso reservas ya hechas). Las demás dosis no cambian."
+        },
+        "de": {
+          "title": "Slim Clinic (Shibuya & Fukuoka Tenjin): 5 mg ab 1. Jan ¥22.700/Monat",
+          "body": "Der Sonderpreis der Slim Clinic von ¥20.000/Monat für Mounjaro 5 mg gilt für Besuche bis 31. Dezember 2026. Ab Besuchen am 1. Januar 2027 kostet 5 mg ¥22.700/Monat (nach Besuchsdatum, auch bei bestehenden Buchungen). Andere Dosierungen bleiben unverändert."
+        }
+      }
     }
   ]
 }
