@@ -965,3 +965,125 @@ code {
     justify-self: center;
   }
 }
+
+/* Brain Breakfast */
+#brainbreakfast {
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 5.5rem;
+}
+#brainbreakfast .jpbound-copy .app-lockup {
+  align-items: center;
+}
+#brainbreakfast .app-lockup img {
+  flex: 0 0 auto;
+}
+#brainbreakfast .app-lockup .ko-name {
+  margin: 0.15rem 0 0;
+  line-height: 1.4;
+  color: var(--muted);
+}
+#brainbreakfast .bb-ko {
+  max-width: 36rem;
+  margin: var(--space-3) 0 0;
+  color: var(--muted);
+}
+#brainbreakfast .hero-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  max-width: 24rem;
+}
+#brainbreakfast .play-badge,
+#brainbreakfast .bb-privacy {
+  width: 100%;
+  height: 3.5rem;
+  justify-content: center;
+  min-width: 0;
+}
+#brainbreakfast .bb-privacy {
+  grid-column: 1 / -1;
+  height: auto;
+  min-height: 2.75rem;
+}
+#brainbreakfast .bb-play img {
+  width: 100%;
+  max-width: 10.5rem;
+  height: auto;
+  object-fit: contain;
+}
+#brainbreakfast .bb-ios img {
+  width: auto;
+  height: 3rem;
+  max-width: 100%;
+  object-fit: contain;
+}
+#brainbreakfast .bb-visual {
+  width: 100%;
+  max-width: 100%;
+}
+#brainbreakfast .bb-feature {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(28, 25, 21, 0.1);
+}
+.bb-shots {
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-4);
+}
+.bb-shots li {
+  min-width: 0;
+}
+.bb-shots figure {
+  margin: 0;
+}
+.bb-shots img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.85rem;
+}
+.bb-shots figcaption {
+  margin-top: var(--space-2);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: center;
+}
+@media (min-width: 720px) {
+  .bb-shots {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-column: 1 / -1;
+    gap: var(--space-5);
+  }
+}
+@media (min-width: 960px) {
+  #brainbreakfast .jpbound-inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  #brainbreakfast .hero-actions {
+    display: flex;
+    max-width: none;
+    gap: var(--space-3);
+  }
+  #brainbreakfast .play-badge,
+  #brainbreakfast .bb-privacy {
+    width: auto;
+  }
+  #brainbreakfast .bb-play img {
+    width: 10.5rem;
+  }
+  #brainbreakfast .bb-ios img {
+    height: 3.1rem;
+  }
+}
+@media (max-width: 959px) {
+  #brainbreakfast {
+    scroll-margin-top: 14rem;
+  }
+}
