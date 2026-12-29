@@ -2,31 +2,6 @@
   "_how_to_add": "Append new items at the END (oldest first, newest last). Each needs id, date (YYYY-MM-DD, Japan/Korea date), at (ISO +09:00), text.ko + text.en (both required) + es + de; optional clinicId and type (stock, price, closure, newClinic, app). Check with: node tools/check-announcements.mjs <file> --remote. Do not add the walk-in notice here (0.7.4 has no Walk-in filter).",
   "announcements": [
     {
-      "id": "2026-12-06-joy-nagoya-closure",
-      "date": "2026-12-06",
-      "at": "2026-12-06T10:26:00+09:00",
-      "type": "closure",
-      "clinicId": "joy-nagoya",
-      "text": {
-        "en": {
-          "title": "Nagoya Joy Clinic: no new Mounjaro bookings for travelers from Korea",
-          "body": "Nagoya Joy Clinic has stopped prescribing Mounjaro to travelers from Korea and is not taking new bookings. If you booked and paid by Dec 3, your medicine will still be delivered as planned."
-        },
-        "ko": {
-          "title": "나고야 조이 클리닉: 한국 여행객 마운자로 신규 예약 종료",
-          "body": "나고야 조이 클리닉은 한국에서 오신 여행객 대상 마운자로 처방을 종료했으며, 신규 예약은 받지 않습니다. 12월 3일까지 예약·결제를 마친 분은 예정대로 약이 배송됩니다."
-        },
-        "es": {
-          "title": "Nagoya Joy Clinic: no hay nuevas reservas de Mounjaro para viajeros de Corea",
-          "body": "Nagoya Joy Clinic ha dejado de recetar Mounjaro a los viajeros de Corea y no acepta nuevas reservas. Si reservó y pagó hasta el 3 de diciembre, su medicamento se entregará según lo previsto."
-        },
-        "de": {
-          "title": "Nagoya Joy Clinic: keine neuen Mounjaro-Buchungen für Reisende aus Korea",
-          "body": "Nagoya Joy Clinic hat die Verschreibung von Mounjaro für Reisende aus Korea eingestellt und nimmt keine neuen Buchungen mehr an. Wenn Sie bis zum 3. Dezember gebucht und bezahlt haben, wird Ihr Arzneimittel wie geplant geliefert."
-        }
-      }
-    },
-    {
       "id": "2026-12-06-tsushima-chilled-pickup",
       "date": "2026-12-06",
       "at": "2026-12-06T12:08:00+09:00",
@@ -927,6 +902,31 @@
         "de": {
           "title": "Neu: Slim Clinic Tsushima eröffnet am 19. Januar 2027",
           "body": "Die Slim Clinic eröffnet am 19. Januar 2027 eine Filiale in Izuhara auf Tsushima. Die Partnerklinik ist die TB Clinic, 2F Abiru rental premises, 774-5 Imayashiki, Izuhara-machi, Tsushima, Nagasaki. Die Buchung läuft über die Website der Slim Clinic, und es gelten dieselben Slim-Clinic-Preise wie in den anderen Filialen."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-beauty-on-ginza-sundays",
+      "date": "2026-12-29",
+      "at": "2026-12-29T10:05:00+09:00",
+      "clinicId": "beauty-on-ginza",
+      "type": "closure",
+      "text": {
+        "en": {
+          "title": "Beauty On Clinic Ginza: closed on Sundays from February 2027",
+          "body": "From February 2027, Beauty On Clinic Ginza will be closed every Sunday for in-clinic visits and pickup. Hotel delivery and Tsushima pickup are still available on Sundays. Plan in-clinic visits for Monday to Saturday."
+        },
+        "ko": {
+          "title": "뷰티온 클리닉 긴자: 2027년 2월부터 매주 일요일 휴진",
+          "body": "2027년 2월부터 뷰티온 클리닉 긴자는 매주 일요일 원내 방문 진료와 원내 수령이 불가합니다. 호텔 배송과 대마도 수령은 일요일에도 가능합니다. 직접 방문은 월~토요일로 계획하세요."
+        },
+        "es": {
+          "title": "Beauty On Clinic Ginza: cerrada los domingos desde febrero de 2027",
+          "body": "Desde febrero de 2027, Beauty On Clinic Ginza cerrará todos los domingos para consultas y recogida en la clínica. La entrega en hoteles y la recogida en Tsushima siguen disponibles los domingos. Planifique sus visitas de lunes a sábado."
+        },
+        "de": {
+          "title": "Beauty On Clinic Ginza: ab Februar 2027 sonntags geschlossen",
+          "body": "Ab Februar 2027 ist die Beauty On Clinic Ginza jeden Sonntag für Besuche und Abholung vor Ort geschlossen. Hotellieferung und Abholung auf Tsushima sind sonntags weiterhin möglich. Planen Sie Besuche von Montag bis Samstag."
         }
       }
     }
