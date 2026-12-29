@@ -2,31 +2,6 @@
   "_how_to_add": "Append new items at the END (oldest first, newest last). Each needs id, date (YYYY-MM-DD, Japan/Korea date), at (ISO +09:00), text.ko + text.en (both required) + es + de; optional clinicId and type (stock, price, closure, newClinic, app). Check with: node tools/check-announcements.mjs <file> --remote. Do not add the walk-in notice here (0.7.4 has no Walk-in filter).",
   "announcements": [
     {
-      "id": "2026-12-03-ta-sapporo-stock",
-      "date": "2026-12-03",
-      "at": "2026-12-03T17:45:00+09:00",
-      "type": "stock",
-      "clinicId": "ta-sapporo",
-      "text": {
-        "en": {
-          "title": "Sapporo TA Clinic: Mounjaro reported out of stock",
-          "body": "A user reported that Sapporo TA Clinic (札幌TAクリニック) was out of Mounjaro (Dec 2026). The clinic's official site has no shortage notice and still lists the same Mounjaro prices. Stock is usually temporary, so the clinic stays listed. Please check stock on LINE before you visit.\n\nYour reports are really helpful. Thank you! If you see a wrong price or stock status, tap \"Report a problem\" on the clinic's page."
-        },
-        "ko": {
-          "title": "삿포로 TA 클리닉, 마운자로 품절 제보",
-          "body": "사용자 제보에 따르면 삿포로 TA 클리닉(札幌TAクリニック)의 마운자로가 품절이라고 합니다(2026년 12월). 클리닉 공식 사이트에는 품절 안내가 없고, 기존 가격이 그대로 안내되어 있습니다. 재고는 일시적인 경우가 많아 목록에는 그대로 두었어요. 방문 전에 LINE으로 재고를 확인해 주세요.\n\n여러분의 제보가 정말 큰 도움이 됩니다. 감사합니다! 잘못된 가격이나 재고를 발견하면 클리닉 페이지의 '문제 신고' 버튼으로 알려 주세요."
-        },
-        "es": {
-          "title": "Sapporo TA Clinic: Mounjaro agotado según un usuario",
-          "body": "Un usuario informó de que Sapporo TA Clinic (札幌TAクリニック) se había quedado sin Mounjaro (dic. de 2026). El sitio oficial de la clínica no avisa de ninguna escasez y sigue mostrando los mismos precios de Mounjaro. Las faltas de existencias suelen ser temporales, por eso la clínica sigue en la lista. Consulte las existencias por LINE antes de ir.\n\nSus avisos son de gran ayuda. ¡Gracias! Si ve un precio o un estado de existencias incorrecto, toque «Informar de un problema» en la página de la clínica."
-        },
-        "de": {
-          "title": "Sapporo TA Clinic: Mounjaro laut Nutzer ausverkauft",
-          "body": "Ein Nutzer meldete, dass die Sapporo TA Clinic (札幌TAクリニック) kein Mounjaro mehr vorrätig hatte (Dez. 2026). Auf der offiziellen Website der Klinik steht kein Hinweis auf einen Engpass, und die Mounjaro-Preise sind unverändert. Fehlbestände sind meist vorübergehend, deshalb bleibt die Klinik in der Liste. Bitte fragen Sie den Bestand vor dem Besuch per LINE nach.\n\nIhre Hinweise sind eine große Hilfe. Vielen Dank! Wenn Sie einen falschen Preis oder Bestand sehen, tippen Sie auf der Seite der Klinik auf „Problem melden“."
-        }
-      }
-    },
-    {
       "id": "2026-12-06-joy-nagoya-closure",
       "date": "2026-12-06",
       "at": "2026-12-06T10:26:00+09:00",
@@ -881,27 +856,77 @@
       }
     },
     {
-      "id": "2026-12-28-slim-clinic-5mg-jan1",
-      "date": "2026-12-28",
-      "at": "2026-12-28T11:56:00+09:00",
+      "id": "2026-12-29-slim-clinic-5mg-stays-20000",
+      "date": "2026-12-29",
+      "at": "2026-12-29T09:50:00+09:00",
       "clinicId": "slim-clinic-shibuya",
       "type": "price",
       "text": {
         "en": {
-          "title": "Slim Clinic (Shibuya & Fukuoka Tenjin): 5 mg rises to ¥22,700/month from Jan 1",
-          "body": "Slim Clinic's special ¥20,000/month price for Mounjaro 5 mg ends with Dec 31, 2026 visits. Starting with Jan 1, 2027 visits, 5 mg is ¥22,700/month (applies by visit date, including existing bookings). Other doses are unchanged."
+          "title": "Slim Clinic: 5 mg stays ¥20,000/month after January",
+          "body": "The Jan 1, 2027 increase of Mounjaro 5 mg to ¥22,700/month will not happen. To mark the Tsushima branch opening on Jan 19, 2027, Slim Clinic is keeping 5 mg at ¥20,000/month for visits after January as well, including visits already booked. The end date of this price has not been announced. Other doses are unchanged. This updates the Dec 28 notice."
         },
         "ko": {
-          "title": "슬림클리닉 (시부야·후쿠오카 텐진): 1월 1일부터 5mg 월 22,700엔으로 인상",
-          "body": "슬림클리닉의 마운자로 5mg 특별가(월 20,000엔)는 2026년 12월 31일 방문분까지 적용되며, 2027년 1월 1일 방문분부터는 월 22,700엔으로 인상됩니다(이미 예약한 분도 방문일 기준 적용). 다른 용량 가격은 그대로입니다."
+          "title": "슬림클리닉: 5mg, 1월 이후에도 월 20,000엔 유지",
+          "body": "2027년 1월 1일부터 마운자로 5mg이 월 22,700엔으로 오른다는 안내는 적용되지 않습니다. 슬림클리닉은 대마도점 오픈(2027년 1월 19일)을 기념해 1월 이후 방문분도 5mg을 월 20,000엔으로 유지합니다. 이미 예약한 분도 방문일 기준으로 월 20,000엔이 적용됩니다. 이 가격의 종료 시점은 안내되지 않았습니다. 다른 용량 가격은 그대로입니다. 12월 28일 안내를 바로잡는 내용입니다."
         },
         "es": {
-          "title": "Slim Clinic (Shibuya y Fukuoka Tenjin): 5 mg sube a ¥22,700/mes desde el 1 de enero",
-          "body": "El precio especial de ¥20,000/mes de Slim Clinic para Mounjaro 5 mg termina con las visitas del 31 de diciembre de 2026. Desde las visitas del 1 de enero de 2027, 5 mg cuesta ¥22,700/mes (según fecha de visita, incluso reservas ya hechas). Las demás dosis no cambian."
+          "title": "Slim Clinic: 5 mg sigue a ¥20,000/mes después de enero",
+          "body": "La subida de Mounjaro 5 mg a ¥22,700/mes desde el 1 de enero de 2027 no se aplicará. Para celebrar la apertura de la sede de Tsushima el 19 de enero de 2027, Slim Clinic mantiene 5 mg a ¥20,000/mes también en las visitas posteriores a enero, incluidas las ya reservadas. No se ha anunciado la fecha de fin de este precio. Las demás dosis no cambian. Esto corrige el aviso del 28 de diciembre."
         },
         "de": {
-          "title": "Slim Clinic (Shibuya & Fukuoka Tenjin): 5 mg ab 1. Jan ¥22.700/Monat",
-          "body": "Der Sonderpreis der Slim Clinic von ¥20.000/Monat für Mounjaro 5 mg gilt für Besuche bis 31. Dezember 2026. Ab Besuchen am 1. Januar 2027 kostet 5 mg ¥22.700/Monat (nach Besuchsdatum, auch bei bestehenden Buchungen). Andere Dosierungen bleiben unverändert."
+          "title": "Slim Clinic: 5 mg bleibt auch nach Januar bei ¥20.000/Monat",
+          "body": "Die Erhöhung von Mounjaro 5 mg auf ¥22.700/Monat ab 1. Januar 2027 findet nicht statt. Zur Eröffnung der Filiale auf Tsushima am 19. Januar 2027 behält die Slim Clinic 5 mg auch für Besuche nach Januar bei ¥20.000/Monat, auch bei bereits gebuchten Besuchen. Ein Enddatum für diesen Preis wurde nicht genannt. Andere Dosierungen bleiben unverändert. Dies korrigiert den Hinweis vom 28. Dezember."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-odori-park-3month-price",
+      "date": "2026-12-29",
+      "at": "2026-12-29T09:50:00+09:00",
+      "clinicId": "sapporo-odori-park-mens",
+      "type": "price",
+      "text": {
+        "en": {
+          "title": "Odori Park Men's Clinic lowers 3-month Mounjaro set prices",
+          "body": "Odori Park Men's Clinic in Sapporo has lowered its 3-month (12 pens) Mounjaro set prices, tax included: 2.5 mg ¥31,000 (was ¥33,000), 5 mg ¥62,000 (was ¥64,000), 7.5 mg ¥89,000 (was ¥92,000) and 10 mg ¥119,000 (was ¥124,000). The mixed sets are now ¥41,600 (was ¥43,200) for 2.5 mg 8 pens + 5 mg 4 pens, and ¥52,000 (was ¥53,400) for 2.5 mg 4 pens + 5 mg 8 pens. 1-month (4 pens) prices are unchanged."
+        },
+        "ko": {
+          "title": "오도리 파크 멘즈 클리닉, 마운자로 3개월분 세트 가격 인하",
+          "body": "삿포로의 오도리 파크 멘즈 클리닉이 마운자로 3개월분(12펜) 세트 가격을 인하했습니다(세금 포함). 2.5mg 31,000엔(기존 33,000엔), 5mg 62,000엔(기존 64,000엔), 7.5mg 89,000엔(기존 92,000엔), 10mg 119,000엔(기존 124,000엔)입니다. 혼합 세트는 2.5mg 8펜 + 5mg 4펜이 41,600엔(기존 43,200엔), 2.5mg 4펜 + 5mg 8펜이 52,000엔(기존 53,400엔)입니다. 1개월분(4펜) 가격은 변동이 없습니다."
+        },
+        "es": {
+          "title": "Odori Park Men's Clinic baja los sets de Mounjaro de 3 meses",
+          "body": "Odori Park Men's Clinic en Sapporo ha bajado los precios de sus sets de Mounjaro de 3 meses (12 plumas), impuestos incluidos: 2,5 mg ¥31.000 (antes ¥33.000), 5 mg ¥62.000 (antes ¥64.000), 7,5 mg ¥89.000 (antes ¥92.000) y 10 mg ¥119.000 (antes ¥124.000). Los sets mixtos quedan en ¥41.600 (antes ¥43.200) para 2,5 mg 8 plumas + 5 mg 4 plumas, y en ¥52.000 (antes ¥53.400) para 2,5 mg 4 plumas + 5 mg 8 plumas. Los precios de 1 mes (4 plumas) no cambian."
+        },
+        "de": {
+          "title": "Odori Park Men's Clinic senkt die 3-Monats-Sets für Mounjaro",
+          "body": "Die Odori Park Men's Clinic in Sapporo hat die Preise ihrer 3-Monats-Sets (12 Pens) für Mounjaro gesenkt, inkl. Steuern: 2,5 mg ¥31.000 (vorher ¥33.000), 5 mg ¥62.000 (vorher ¥64.000), 7,5 mg ¥89.000 (vorher ¥92.000) und 10 mg ¥119.000 (vorher ¥124.000). Die gemischten Sets kosten jetzt ¥41.600 (vorher ¥43.200) für 2,5 mg 8 Pens + 5 mg 4 Pens und ¥52.000 (vorher ¥53.400) für 2,5 mg 4 Pens + 5 mg 8 Pens. Die Preise für 1 Monat (4 Pens) bleiben unverändert."
+        }
+      }
+    },
+    {
+      "id": "2026-12-29-slim-clinic-tsushima",
+      "date": "2026-12-29",
+      "at": "2026-12-29T09:50:00+09:00",
+      "clinicId": "slim-clinic-tsushima",
+      "type": "newClinic",
+      "text": {
+        "en": {
+          "title": "New: Slim Clinic Tsushima opens Jan 19, 2027",
+          "body": "Slim Clinic is opening a Tsushima branch in Izuhara on Jan 19, 2027. The partner clinic is TB Clinic, at 2F Abiru rental premises, 774-5 Imayashiki, Izuhara-machi, Tsushima, Nagasaki. Booking is through the Slim Clinic website, and the branch uses the same Slim Clinic prices as the other branches."
+        },
+        "ko": {
+          "title": "신규: 슬림클리닉 대마도점, 2027년 1월 19일 오픈",
+          "body": "슬림클리닉이 2027년 1월 19일 대마도 이즈하라에 대마도점을 엽니다. 제휴 클리닉은 TB클리닉이며, 주소는 나가사키현 쓰시마시 이즈하라마치 이마야시키 774-5 아비루 임대점포 2층입니다. 예약은 슬림클리닉 웹사이트에서 하며, 가격은 다른 지점과 같은 슬림클리닉 가격입니다."
+        },
+        "es": {
+          "title": "Nuevo: Slim Clinic Tsushima abre el 19 de enero de 2027",
+          "body": "Slim Clinic abrirá una sede en Izuhara, Tsushima, el 19 de enero de 2027. La clínica asociada es TB Clinic, en 2F Abiru rental premises, 774-5 Imayashiki, Izuhara-machi, Tsushima, Nagasaki. La reserva se hace en la web de Slim Clinic, y la sede usa los mismos precios de Slim Clinic que las demás sedes."
+        },
+        "de": {
+          "title": "Neu: Slim Clinic Tsushima eröffnet am 19. Januar 2027",
+          "body": "Die Slim Clinic eröffnet am 19. Januar 2027 eine Filiale in Izuhara auf Tsushima. Die Partnerklinik ist die TB Clinic, 2F Abiru rental premises, 774-5 Imayashiki, Izuhara-machi, Tsushima, Nagasaki. Die Buchung läuft über die Website der Slim Clinic, und es gelten dieselben Slim-Clinic-Preise wie in den anderen Filialen."
         }
       }
     }
