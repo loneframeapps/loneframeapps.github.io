@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:20:00+09:00",
+  "updatedAt": "2026-12-29T10:25:52+09:00",
   "promos": [
     {
       "code": "YTMIDGAMEWINTERARC",
@@ -133,6 +133,86 @@
         "start": "2027-01-12T08:00:00Z",
         "end": "2027-01-14T08:00:00Z",
         "note": "Personal Rewards CvC. After this, Personal Rewards come every other CvC."
+      },
+      {
+        "id": "fusion-jaxios",
+        "title": "Jaxios Zale Fusion",
+        "kind": "fusion",
+        "start": "2026-12-14T09:00:00Z",
+        "end": "2026-12-31T23:59:00Z",
+        "note": "Fuse Jaxios Zale before the Fusion Event ends."
+      },
+      {
+        "id": "jaxios-gear-hunters-2026-12-26",
+        "title": "Jaxios Fusion: Gear Hunters Event",
+        "kind": "other",
+        "start": "2026-12-26T09:00:00Z",
+        "end": "2026-12-29T09:00:00Z",
+        "note": "Earn Jaxios Zale fusion rewards."
+      },
+      {
+        "id": "jaxios-classic-arena-2026-12-26",
+        "title": "Jaxios Fusion: Classic Arena Takedown",
+        "kind": "tournament",
+        "start": "2026-12-26T09:00:00Z",
+        "end": "2026-12-29T09:00:00Z",
+        "note": "Earn Jaxios Zale fusion rewards."
+      },
+      {
+        "id": "new-year-summon-pool-2026-12-27",
+        "title": "New Year’s Summon Pool",
+        "kind": "other",
+        "start": "2026-12-27T09:00:00Z",
+        "end": "2026-12-31T09:00:00Z",
+        "note": "Summon with Prism Crystals. A final summoning period runs from Dec 31, 09:00 UTC to Jan 1, 09:00 UTC."
+      },
+      {
+        "id": "drop-fever-savage-2026-12-28",
+        "title": "Drop Fever: 3× Savage Artifacts",
+        "kind": "other",
+        "start": "2026-12-28T11:00:00Z",
+        "end": "2026-12-30T11:00:00Z",
+        "note": "Triple chance of getting Savage Artifacts from Fire Knight's Castle."
+      },
+      {
+        "id": "drop-fever-speed-2026-12-30",
+        "title": "Drop Fever: 3× Speed Artifacts",
+        "kind": "other",
+        "start": "2026-12-30T11:00:00Z",
+        "end": "2027-01-01T11:00:00Z",
+        "note": "Triple chance of getting Speed Artifacts from Dragon's Lair."
+      },
+      {
+        "id": "yuletide-2026",
+        "title": "Yuletide Event",
+        "kind": "other",
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2027-01-06T00:00:00Z",
+        "note": "Holiday events run from Dec 1 until Jan 6. Exact times were not announced; check in-game."
+      },
+      {
+        "id": "valeria-chase-2026",
+        "title": "Valeria Chase Event",
+        "kind": "other",
+        "start": "2026-11-23T00:00:00Z",
+        "end": "2027-01-07T23:59:00Z",
+        "note": "Runs Nov 23 through Jan 7, for players who already started. Exact times were not announced; check in-game."
+      },
+      {
+        "id": "conan-champion-pass-2026",
+        "title": "Conan Champion Pass",
+        "kind": "other",
+        "start": "2026-11-23T00:00:00Z",
+        "end": "2027-02-23T00:00:00Z",
+        "note": "Runs until Feb 23, 2027. Start by Jan 22 to have enough time to complete it. Exact times were not announced; check in-game."
+      },
+      {
+        "id": "cvc-2027-01-26",
+        "title": "Clan vs. Clan (Standard)",
+        "kind": "cvc",
+        "start": "2027-01-26T08:00:00Z",
+        "end": "2027-01-28T08:00:00Z",
+        "note": "Standard CvC, expected 14 days after Jan 12. Personal Rewards return at the following CvC."
       }
     ]
   }
