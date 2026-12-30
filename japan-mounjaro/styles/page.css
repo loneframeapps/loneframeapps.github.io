@@ -480,3 +480,23 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .walkin-quote, .walkin-today, .walkin-src { margin-top: var(--s2); font-size: .9375rem; }
 .walkin-quote q { quotes: "“" "”" "「" "」"; }
 .walkin-en { display: block; margin-top: var(--s2); }
+
+/* Store buttons: Google Play + App Store */
+.top-stores { display: flex; align-items: center; gap: 0.4rem; flex: none; }
+.btn-ios, a.btn-ios { background: #fff; color: var(--mint-ink); border: 1px solid var(--mint-ink); }
+.btn-ios:hover, a.btn-ios:hover { background: var(--mint-ink); border-color: var(--mint-ink); color: #fff; }
+.app-stores { display: grid; grid-template-columns: repeat(2, minmax(0, 160px)); align-items: center; gap: var(--s2); margin-top: var(--s3); }
+.app-card .app-stores .play { display: flex; align-items: center; justify-content: flex-start; margin-top: 0; }
+.app-card .app-stores .play img { width: 100%; height: auto; }
+.app-card .app-stores .play-ios img { width: 91.5%; }
+@media (max-width: 719px) {
+  .top .top-stores .btn-ios { display: none; }
+}
+@media (max-width: 520px) {
+  .app-card { row-gap: var(--s2); }
+  .app-card > img { grid-column: 1; grid-row: 1; align-self: center; }
+  .app-card > div:has(.app-stores) { display: contents; }
+  .app-card h2 { grid-column: 2; grid-row: 1; align-self: center; }
+  .app-card p { grid-column: 1 / -1; grid-row: 2; margin-top: var(--s1); }
+  .app-card .app-stores { grid-column: 1 / -1; grid-row: 3; margin-top: var(--s1); }
+}

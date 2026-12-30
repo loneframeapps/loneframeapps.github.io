@@ -31,7 +31,7 @@
 <link rel="apple-touch-icon" href="/japan-mounjaro/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" crossorigin>
-<link rel="stylesheet" href="/japan-mounjaro/styles/page.css?v=12">
+<link rel="stylesheet" href="/japan-mounjaro/styles/page.css?v=13">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">
 {
@@ -39,12 +39,12 @@
  "@type": "MobileApplication",
  "name": "JP Bound Clinic Finder",
  "alternateName": "JP Bound 일본 마운자로",
- "operatingSystem": "Android",
+ "operatingSystem": "Android, iOS",
  "applicationCategory": "TravelApplication",
  "inLanguage": ["ko", "en", "es", "de"],
  "description": "일본 마운자로 클리닉의 공식 사이트 가격, 위치, 진료시간, 한국어 상담 여부를 안내하는 정보 앱",
  "url": "https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound",
- "downloadUrl": "https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound",
+ "downloadUrl": ["https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound", "https://apps.apple.com/app/id6849397787"],
  "image": "https://loneframeapps.github.io/japan-mounjaro/assets/app-icon-192.png",
  "softwareVersion": "0.7.6",
  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
@@ -150,7 +150,7 @@
       <span>JP Bound Clinic Finder</span>
     </a>
     <nav class="langs" aria-label="언어 선택"><a href="/japan-mounjaro/" hreflang="ko" lang="ko" aria-current="page"><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><g transform="rotate(33.7 15 10)"><path d="M10 10a5 5 0 0 1 10 0z" fill="#CD2E3A"/><path d="M10 10a5 5 0 0 0 10 0z" fill="#0047A0"/><circle cx="12.5" cy="10" r="2.5" fill="#CD2E3A"/><circle cx="17.5" cy="10" r="2.5" fill="#0047A0"/></g><g fill="#000"><g transform="rotate(-56.3 6.3 4.6)"><rect x="4.1" y="2.65" width="4.4" height="0.9"/><rect x="4.1" y="4.15" width="4.4" height="0.9"/><rect x="4.1" y="5.65" width="4.4" height="0.9"/></g><g transform="rotate(-56.3 23.7 15.4)"><rect x="21.5" y="13.45" width="4.4" height="0.9"/><rect x="21.5" y="14.95" width="4.4" height="0.9"/><rect x="21.5" y="16.45" width="4.4" height="0.9"/></g><g transform="rotate(56.3 23.7 4.6)"><rect x="21.5" y="2.65" width="4.4" height="0.9"/><rect x="21.5" y="4.15" width="4.4" height="0.9"/><rect x="21.5" y="5.65" width="4.4" height="0.9"/></g><g transform="rotate(56.3 6.3 15.4)"><rect x="4.1" y="13.45" width="4.4" height="0.9"/><rect x="4.1" y="14.95" width="4.4" height="0.9"/><rect x="4.1" y="16.45" width="4.4" height="0.9"/></g></g><rect width="30" height="20" fill="none" stroke="#0002"/></svg><span>한국어</span></a><a href="/japan-mounjaro/en/" hreflang="en" lang="en"><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><path d="M0 0h30v1.54H0zm0 3.08h30v1.54H0zm0 3.08h30v1.54H0zm0 3.08h30v1.54H0zm0 3.08h30v1.54H0zm0 3.08h30v1.54H0zm0 3.08h30V20H0z" fill="#B22234"/><rect width="13" height="10.77" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.5" cy="2.2" r=".7"/><circle cx="6.5" cy="2.2" r=".7"/><circle cx="10.5" cy="2.2" r=".7"/><circle cx="4.5" cy="5.4" r=".7"/><circle cx="8.5" cy="5.4" r=".7"/><circle cx="2.5" cy="8.6" r=".7"/><circle cx="6.5" cy="8.6" r=".7"/><circle cx="10.5" cy="8.6" r=".7"/></g></svg><span>English</span></a><a href="/japan-mounjaro/ja/" hreflang="ja" lang="ja"><svg viewBox="0 0 30 20" width="21" height="14" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><circle cx="15" cy="10" r="6" fill="#BC002D"/><rect width="30" height="20" fill="none" stroke="#0002"/></svg><span>日本語</span></a></nav>
-    <a class="btn btn-small" href="https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound" data-play>앱 받기</a>
+    <span class="top-stores"><a class="btn btn-small" href="https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound" data-play>앱 받기</a><a class="btn btn-small btn-ios" href="https://apps.apple.com/app/id6849397787">App Store에서 받기</a></span>
   </div>
 </header>
 
@@ -3538,7 +3538,11 @@
           <img src="/japan-mounjaro/assets/app-icon-192.png" width="192" height="192" loading="lazy" alt="">
           <div>
             <h2 id="app-card-title">휴대폰에서 더 편하게 — JP Bound Clinic Finder 앱</h2>
-            <a class="play" href="https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound" data-play><img src="/japan-mounjaro/assets/google-play-badge-ko.png" width="646" height="250" loading="lazy" alt="Google Play에서 다운로드"></a>
+            <p>안드로이드, 아이폰, 아이패드에서 받을 수 있어요.</p>
+            <div class="app-stores">
+              <a class="play" href="https://play.google.com/store/apps/details?id=com.loneframeapps.jpbound" data-play><img src="/japan-mounjaro/assets/google-play-badge-ko.png" width="646" height="250" loading="lazy" alt="Google Play에서 다운로드"></a>
+              <a class="play play-ios" href="https://apps.apple.com/app/id6849397787"><img src="/assets/app-store-badge.svg" width="120" height="40" loading="lazy" alt="스시자로 지도 App Store에서 다운로드"></a>
+            </div>
           </div>
         </aside>
         <p class="whats-new">이 페이지의 클리닉 정보는 앱 0.7.6과 같습니다. 예약 없이 방문 안내와 최근 공지를 반영했습니다 (2026년 12월).</p>
@@ -3649,7 +3653,7 @@
       <p>All artwork by &amp; © Miba.</p>
       <p>No part of the artwork, content, or data on this site or in Lone Frame Apps may be scraped, reused, or used to train AI or machine-learning models without written permission.</p>
     </div>
-    <p class="fine">마운자로(Mounjaro)는 해당 상표권자의 상표입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다. © 2026 Lone Frame Apps</p>
+    <p class="fine">마운자로(Mounjaro)는 해당 상표권자의 상표입니다. Google Play 및 Google Play 로고는 Google LLC의 상표입니다. Apple 및 App Store는 Apple Inc.의 상표입니다. © 2026 Lone Frame Apps</p>
   </div>
 </footer>
 <script src="/japan-mounjaro/scripts/page.js?v=11" defer></script>
