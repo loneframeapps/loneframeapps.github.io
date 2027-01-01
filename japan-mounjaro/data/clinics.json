@@ -12119,13 +12119,13 @@
       "price": {
         "listed": true,
         "currency": "JPY",
-        "checked": "2026-12-15",
+        "checked": "2027-01-01",
         "source": "https://goyokikidoctor.com/prescription/mounjaro/",
         "lines": [
           {
             "doseMg": "2.5",
             "pens": 4,
-            "jpy": 9900
+            "jpy": 10522
           },
           {
             "doseMg": "5",
@@ -12176,7 +12176,7 @@
         "mounjaroAndVisitors": "https://goyokikidoctor.com/prescription/mounjaro/"
       },
       "importantInfoSource": "https://goyokikidoctor.com/prescription/mounjaro/",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2027-01-01",
       "onlineOnly": true,
       "walkIn": "online-only",
       "walkInSource": "https://goyokikidoctor.com/prescription/mounjaro/",
@@ -31112,8 +31112,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2027-01-24",
-  "dataVersion": 43,
+  "pricesCheckedOn": "2027-01-25",
+  "dataVersion": 44,
   "checkedOn": "2027-01-01",
   "schemaVersion": 2
 }
