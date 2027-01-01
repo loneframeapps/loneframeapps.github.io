@@ -1,27 +1,11 @@
 {
   "_how_to_add": "Append new items at the END (oldest first, newest last). Each needs id, date (YYYY-MM-DD, Korea date), at (ISO +09:00), type (app|rules|stock|price|closure), text.ko + text.en (both required). State changes plainly and never say where the information came from. Never announce newly added places or hotels. A stock item must end with a line saying stock will be refilled and to check the source for updates. Verify on official sources first. Also update updatedAt here and in last-updated.json.",
-  "updatedAt": "2026-12-05T19:55:00+09:00",
+  "updatedAt": "2027-01-01T18:05:00+09:00",
   "announcements": [
     {
-      "id": "2026-12-05-welcome",
-      "date": "2026-12-05",
-      "at": "2026-12-05T18:00:00+09:00",
-      "type": "app",
-      "text": {
-        "ko": {
-          "title": "마라자로 번역기를 시작했어요",
-          "body": "중국에서는 인터넷이 끊기거나 일부 앱이 막힐 수 있어요. 이 앱의 가이드와 중국어 카드는 인터넷 없이도 열려요.\n\n출국 전에 한국 와이파이에서 실시간 통역 언어 파일을 받아 두세요."
-        },
-        "en": {
-          "title": "Welcome to Marajaro Translator",
-          "body": "In China the internet can drop and some apps may be blocked. This app's guides and Chinese cards open without a connection.\n\nBefore you fly, download the live translation language files on Korean Wi-Fi."
-        }
-      }
-    },
-    {
       "id": "2026-12-05-visa-free",
-      "date": "2026-12-05",
-      "at": "2026-12-05T18:01:00+09:00",
+      "date": "2027-01-01",
+      "at": "2027-01-01T17:59:00+09:00",
       "type": "rules",
       "text": {
         "ko": {
@@ -31,6 +15,54 @@
         "en": {
           "title": "Visa-free entry to China for Korean passports extended to end of 2028",
           "body": "On 1 December 2026, China announced that visa-free entry for countries including Korea is extended to 31 December 2028.\n\nCheck the Chinese Embassy in Korea's notice for details such as the length of stay before you fly."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-spring-festival-dates",
+      "date": "2027-01-01",
+      "at": "2027-01-01T18:00:00+09:00",
+      "type": "rules",
+      "text": {
+        "ko": {
+          "title": "2027년 춘절 연휴는 2월 5일부터 13일까지예요",
+          "body": "중국의 2027년 춘절 연휴는 2월 5일(금, 섣달그믐)부터 2월 13일(토)까지 9일이에요. 대신 1월 31일(일)과 2월 14일(일)은 일하는 날이에요.\n\n춘절 전후 큰 이동 기간(춘윈)은 1월 22일부터 3월 2일까지 40일이에요. 이 기간에는 기차와 비행기가 많이 붐벼요.\n\n기차표는 타는 날을 포함해 15일 전부터 살 수 있어요. 인기 노선은 빨리 매진될 수 있으니, 날짜가 정해졌다면 판매가 시작될 때 가는 날과 돌아오는 날을 함께 확인해 보세요."
+        },
+        "en": {
+          "title": "China's 2027 Spring Festival holiday runs from 5 to 13 February",
+          "body": "China's 2027 Spring Festival holiday lasts 9 days, from Friday 5 February (New Year's Eve) to Saturday 13 February. Sunday 31 January and Sunday 14 February are working days instead.\n\nThe busy travel season around the holiday (Chunyun) runs for 40 days, from 22 January to 2 March. Trains and flights are very crowded during this time.\n\nTrain tickets go on sale 15 days ahead, counting the travel day. Popular routes can sell out quickly, so once your dates are set, check both your outbound and return trips when sales open."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-spring-festival-shops",
+      "date": "2027-01-01",
+      "at": "2027-01-01T18:01:00+09:00",
+      "type": "closure",
+      "text": {
+        "ko": {
+          "title": "춘절에는 작은 가게와 식당이 며칠 쉬는 곳이 있어요",
+          "body": "섣달그믐과 그다음 며칠 동안 동네의 작은 가게와 가족 식당은 문을 닫는 곳이 많아요. 언제까지 쉬는지는 가게마다 달라요. 쇼핑몰, 체인점, 호텔 식당은 대체로 영업하는 편이라 연휴 앞쪽 며칠은 식사를 이쪽으로 잡으면 편해요.\n\n참고용 팁\n\n약국은 문을 여는 곳이 있지만, 영업시간이 평소와 다를 수 있어요. 병원 응급실은 연휴에도 24시간 진료하는 곳이 많아요. 택배와 음식 배달은 평소보다 늦어질 수 있어요. 평소 드시는 약이 있다면 여행 기간에 맞게 미리 챙겨 두세요."
+        },
+        "en": {
+          "title": "Over Spring Festival, some small shops and restaurants close for a few days",
+          "body": "Around New Year's Eve and the next few days, many small neighbourhood shops and family restaurants close. How long they stay closed differs from shop to shop. Shopping malls, chain stores and hotel restaurants generally stay open, so they are an easy choice for meals in the first days of the holiday.\n\nTip for reference\n\nSome pharmacies stay open, but their hours may be different from usual. Many hospital emergency rooms stay open 24 hours, even during the holiday. Parcels and food delivery can be slower than usual. If you take regular medicine, bring enough for your whole trip."
+        }
+      }
+    },
+    {
+      "id": "2027-01-01-spring-festival-travel-tips",
+      "date": "2027-01-01",
+      "at": "2027-01-01T18:02:00+09:00",
+      "type": "rules",
+      "text": {
+        "ko": {
+          "title": "춘절 여행의 결제와 호텔, 미리 준비하면 좋아요",
+          "body": "참고용 팁\n\n알리페이와 위챗페이는 해외 카드도 연결할 수 있어요. 그래도 작은 가게를 위해 현금을 조금 챙겨 두면 마음이 놓여요. 세뱃돈(红包)은 주고 싶을 때만 준비하면 돼요.\n\n호텔은 연휴에 값이 오를 수 있으니 일찍 알아보고, 취소 조건도 함께 확인해 보세요. 유명한 관광지도 연휴에는 붐빌 수 있고, 미리 예약해야 하는 곳도 있어요.\n\n택배를 호텔로 받을 때는 먼저 호텔에 대신 받아 줄 수 있는지 물어보세요. 받아 준다고 하면 호텔 이름과 주소, 그리고 호텔이 알려 주는 전화번호를 적고, 받는 사람은 내 이름으로 적어요."
+        },
+        "en": {
+          "title": "Payment and hotel tips for Spring Festival travel",
+          "body": "Tip for reference\n\nAlipay and WeChat Pay can be linked to overseas cards. Still, it helps to carry a little cash for small shops. Red envelopes (红包) are optional, so prepare them only if you want to give one.\n\nHotel prices can rise over the holiday, so look early and check the cancellation terms. Famous sights can also be crowded during the holiday, and some need a booking in advance.\n\nIf you want a parcel sent to your hotel, first ask the hotel whether it can receive a package for you. If yes, use the hotel's name and address and the phone number the hotel tells you to use, with your own name as the recipient."
         }
       }
     }
