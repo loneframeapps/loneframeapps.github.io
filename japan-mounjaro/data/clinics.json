@@ -5199,46 +5199,6 @@
         "source": "https://www.kirei-clinic.com/mounjaro/",
         "lines": [
           {
-            "doseMg": "5",
-            "pens": 1,
-            "jpy": 8500
-          },
-          {
-            "doseMg": "5",
-            "pens": 4,
-            "jpy": 20000
-          },
-          {
-            "doseMg": "5",
-            "pens": 8,
-            "jpy": 40000
-          },
-          {
-            "doseMg": "5",
-            "pens": 12,
-            "jpy": 60000
-          },
-          {
-            "doseMg": "10",
-            "pens": 1,
-            "jpy": 11000
-          },
-          {
-            "doseMg": "10",
-            "pens": 4,
-            "jpy": 42000
-          },
-          {
-            "doseMg": "10",
-            "pens": 8,
-            "jpy": 80000
-          },
-          {
-            "doseMg": "10",
-            "pens": 12,
-            "jpy": 115800
-          },
-          {
             "doseMg": "2.5",
             "pens": 1,
             "jpy": 4750
@@ -5259,6 +5219,26 @@
             "jpy": 36000
           },
           {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 8500
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 20000
+          },
+          {
+            "doseMg": "5",
+            "pens": 8,
+            "jpy": 40000
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 60000
+          },
+          {
             "doseMg": "7.5",
             "pens": 1,
             "jpy": 9900
@@ -5277,6 +5257,26 @@
             "doseMg": "7.5",
             "pens": 12,
             "jpy": 100800
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 11000
+          },
+          {
+            "doseMg": "10",
+            "pens": 4,
+            "jpy": 42000
+          },
+          {
+            "doseMg": "10",
+            "pens": 8,
+            "jpy": 80000
+          },
+          {
+            "doseMg": "10",
+            "pens": 12,
+            "jpy": 115800
           },
           {
             "doseMg": "12.5",
@@ -15513,24 +15513,24 @@
         "source": "https://www.hclinic-shinjuku.com/price/",
         "lines": [
           {
-            "doseMg": "5",
-            "pens": 1,
-            "jpy": 10000
-          },
-          {
-            "doseMg": "10",
-            "pens": 1,
-            "jpy": 20000
-          },
-          {
             "doseMg": "2.5",
             "pens": 1,
             "jpy": 5000
           },
           {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 10000
+          },
+          {
             "doseMg": "7.5",
             "pens": 1,
             "jpy": 15000
+          },
+          {
+            "doseMg": "10",
+            "pens": 1,
+            "jpy": 20000
           }
         ],
         "tax": true,
@@ -29909,26 +29909,6 @@
         "source": "https://lab-cl.com/ko/mounjaro/",
         "lines": [
           {
-            "doseMg": "5",
-            "pens": 1,
-            "jpy": 8000
-          },
-          {
-            "doseMg": "5",
-            "pens": 4,
-            "jpy": 26800
-          },
-          {
-            "doseMg": "5",
-            "pens": 8,
-            "jpy": 53600
-          },
-          {
-            "doseMg": "5",
-            "pens": 12,
-            "jpy": 80400
-          },
-          {
             "doseMg": "2.5",
             "pens": 1,
             "jpy": 4000
@@ -29947,6 +29927,26 @@
             "doseMg": "2.5",
             "pens": 12,
             "jpy": 41400
+          },
+          {
+            "doseMg": "5",
+            "pens": 1,
+            "jpy": 8000
+          },
+          {
+            "doseMg": "5",
+            "pens": 4,
+            "jpy": 26800
+          },
+          {
+            "doseMg": "5",
+            "pens": 8,
+            "jpy": 53600
+          },
+          {
+            "doseMg": "5",
+            "pens": 12,
+            "jpy": 80400
           },
           {
             "doseMg": "7.5",
@@ -31112,8 +31112,8 @@
       }
     }
   ],
-  "pricesCheckedOn": "2027-01-23",
-  "dataVersion": 42,
+  "pricesCheckedOn": "2027-01-24",
+  "dataVersion": 43,
   "checkedOn": "2027-01-01",
   "schemaVersion": 2
 }
