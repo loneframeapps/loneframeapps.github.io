@@ -3,6 +3,22 @@
   "updatedAt": "2027-01-01T18:05:00+09:00",
   "announcements": [
     {
+      "id": "2026-12-05-visa-free",
+      "date": "2027-01-01",
+      "at": "2027-01-01T17:59:00+09:00",
+      "type": "rules",
+      "text": {
+        "ko": {
+          "title": "한국 여권 중국 무비자 입국, 2028년 말까지 연장",
+          "body": "중국 정부가 2026년 12월 1일, 한국을 포함한 국가의 무비자 입국 정책을 2028년 12월 31일까지 연장한다고 발표했어요.\n\n체류 가능 기간 등 자세한 조건은 출국 전에 주한 중국대사관 공지를 확인하세요."
+        },
+        "en": {
+          "title": "Visa-free entry to China for Korean passports extended to end of 2028",
+          "body": "On 1 December 2026, China announced that visa-free entry for countries including Korea is extended to 31 December 2028.\n\nCheck the Chinese Embassy in Korea's notice for details such as the length of stay before you fly."
+        }
+      }
+    },
+    {
       "id": "2027-01-01-spring-festival-dates",
       "date": "2027-01-01",
       "at": "2027-01-01T18:00:00+09:00",
