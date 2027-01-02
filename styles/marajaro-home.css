@@ -1,8 +1,4 @@
 /* Homepage additions for 마라자로 번역기. Published together with the new homepage section. */
-#marajaro { scroll-margin-top: 5.5rem; }
-@media (max-width: 959px) {
-  #marajaro { scroll-margin-top: 11rem; }
-}
 #marajaro.section { padding: var(--space-6) 0; }
 #marajaro .status-soon { color: #C1121F; }
 #marajaro .status-soon::before { background: #C1121F; opacity: 0.55; }
@@ -25,7 +21,7 @@
 #jpbound { overflow: hidden; }
 #marajaro { overflow: hidden; }
 @media (max-width: 959px) {
-  #marajaro { scroll-margin-top: 14rem; padding-top: var(--space-5); }
+  #marajaro { padding-top: var(--space-5); }
   #marajaro .jpbound-copy .app-lockup { margin-top: var(--space-3); }
 }
 

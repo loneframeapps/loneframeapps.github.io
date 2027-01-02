@@ -42,6 +42,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 8rem;
 }
 
 body {
@@ -130,17 +131,20 @@ a:hover {
   box-shadow: 0 1px 0 rgba(28, 25, 21, 0.04), 0 8px 20px rgba(28, 25, 21, 0.06);
 }
 
+/* Brand and Play badge on the first row, app tabs on their own row below. */
 .header-bar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  gap: var(--space-2) var(--space-4);
+  column-gap: var(--space-3);
   min-height: 4rem;
   padding: 0.35rem 0;
 }
 
 .brand {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
@@ -159,15 +163,41 @@ a:hover {
 }
 
 .nav {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-width: 0;
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 0.1rem 0.15rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  gap: 0.15rem;
   font-family: var(--sans);
   font-size: 0.92rem;
 }
 
+.nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav.can-scroll-left {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem);
+  mask-image: linear-gradient(to right, transparent, #000 2.5rem);
+}
+
+.nav.can-scroll-right {
+  -webkit-mask-image: linear-gradient(to left, transparent, #000 2.5rem);
+  mask-image: linear-gradient(to left, transparent, #000 2.5rem);
+}
+
+.nav.can-scroll-left.can-scroll-right {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
+}
+
 .nav a {
+  flex: 0 0 auto;
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
@@ -185,6 +215,10 @@ a:hover {
   box-shadow: inset 0 -2px 0 var(--sea-deep);
 }
 
+.nav a:focus-visible {
+  outline-offset: -2px;
+}
+
 .play-badge {
   display: inline-flex;
   align-items: center;
@@ -198,6 +232,9 @@ a:hover {
 }
 
 .play-badge-nav {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: end;
   min-height: 3rem;
   min-width: 3rem;
   padding: 0;
@@ -326,7 +363,7 @@ h1 {
 }
 
 .hero-visual .phone {
-  width: min(20.5rem, 78vw);
+  width: min(20.5rem, 78vw, 100%);
 }
 
 .phone-demo {
@@ -608,9 +645,6 @@ h2 {
 }
 
 .footer-links {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
   font-family: var(--sans);
   font-size: 0.95rem;
 }
@@ -714,13 +748,7 @@ code {
   }
 
   .header-bar {
-    flex-wrap: nowrap;
     min-height: 4.25rem;
-  }
-
-  .nav {
-    margin-left: auto;
-    margin-right: var(--space-2);
   }
 
   .hero {
@@ -761,39 +789,9 @@ code {
   }
 
   .footer-grid {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.7fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1fr);
     gap: var(--space-7);
     align-items: start;
-  }
-}
-
-@media (max-width: 959px) {
-  .header-bar.has-app-nav {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    column-gap: var(--space-3);
-    row-gap: 0;
-    align-items: center;
-    flex-wrap: wrap;
-  }
-
-  .has-app-nav .brand {
-    grid-column: 1;
-    grid-row: 1;
-  }
-
-  .has-app-nav .play-badge-nav {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: end;
-  }
-
-  .has-app-nav .nav {
-    grid-column: 1 / -1;
-    grid-row: 2;
-    justify-content: flex-start;
-    margin-left: 0;
-    margin-right: 0;
   }
 }
 
@@ -803,10 +801,20 @@ code {
   }
 }
 
-@media (min-width: 960px) {
-  .header-bar.has-app-nav {
+/* Wide screens fit everything on one row. */
+@media (min-width: 1200px) {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+
+  .header-bar {
     display: flex;
-    flex-wrap: nowrap;
+    gap: var(--space-4);
+  }
+
+  .nav {
+    margin-left: auto;
+    flex: 0 1 auto;
   }
 }
 
@@ -848,20 +856,6 @@ code {
 }
 
 /* --- JP Bound Clinic Finder section (homepage) --- */
-
-#wavebead,
-#jpbound,
-#contact {
-  scroll-margin-top: 5.5rem;
-}
-
-@media (max-width: 959px) {
-  #wavebead,
-  #jpbound,
-  #contact {
-    scroll-margin-top: 11rem;
-  }
-}
 
 #jpbound.section {
   padding: var(--space-6) 0;
@@ -969,7 +963,6 @@ code {
 /* Brain Breakfast */
 #brainbreakfast {
   border-top: 1px solid var(--line);
-  scroll-margin-top: 5.5rem;
 }
 #brainbreakfast .jpbound-copy .app-lockup {
   align-items: center;
@@ -986,37 +979,6 @@ code {
   max-width: 36rem;
   margin: var(--space-3) 0 0;
   color: var(--muted);
-}
-#brainbreakfast .hero-actions {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: var(--space-2) var(--space-3);
-  max-width: 24rem;
-}
-#brainbreakfast .play-badge,
-#brainbreakfast .bb-privacy {
-  width: 100%;
-  height: 3.5rem;
-  justify-content: center;
-  min-width: 0;
-}
-#brainbreakfast .bb-privacy {
-  grid-column: 1 / -1;
-  height: auto;
-  min-height: 2.75rem;
-}
-#brainbreakfast .bb-play img {
-  width: 100%;
-  max-width: 10.5rem;
-  height: auto;
-  object-fit: contain;
-}
-#brainbreakfast .bb-ios img {
-  width: auto;
-  height: 3rem;
-  max-width: 100%;
-  object-fit: contain;
 }
 #brainbreakfast .bb-visual {
   width: 100%;
@@ -1066,24 +1028,178 @@ code {
   #brainbreakfast .jpbound-inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
-  #brainbreakfast .hero-actions {
-    display: flex;
-    max-width: none;
-    gap: var(--space-3);
-  }
-  #brainbreakfast .play-badge,
-  #brainbreakfast .bb-privacy {
-    width: auto;
-  }
-  #brainbreakfast .bb-play img {
-    width: 10.5rem;
-  }
-  #brainbreakfast .bb-ios img {
-    height: 3.1rem;
+}
+
+/* --- Store badges: both badges render at the same visible height --- */
+
+.store-row {
+  --badge: 10.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.store-row .play-badge {
+  min-height: 3rem;
+}
+
+.store-row .play-badge img {
+  width: var(--badge);
+  height: auto;
+}
+
+/* The Google PNG has built-in padding; 0.26 of its width is the visible button. */
+.store-row .app-store-badge img {
+  width: auto;
+  height: calc(var(--badge) * 0.26);
+}
+
+@media (max-width: 420px) {
+  .store-row {
+    --badge: 9.75rem;
   }
 }
-@media (max-width: 959px) {
-  #brainbreakfast {
-    scroll-margin-top: 14rem;
+
+.card-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: var(--space-3);
+}
+
+@media (min-width: 720px) {
+  .card-links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: var(--space-5);
   }
 }
+
+/* --- App pages --- */
+
+.app-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-block: var(--space-4) var(--space-7);
+}
+
+.lang-switch {
+  align-self: flex-end;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.lang-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 5.5rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.app-hero-icon {
+  width: 7rem;
+  height: 7rem;
+  margin: var(--space-4) 0 var(--space-4);
+  border-radius: 1.6rem;
+  box-shadow: 0 8px 20px rgba(28, 25, 21, 0.12);
+}
+
+.app-alt-name {
+  margin: var(--space-2) 0 0;
+  color: var(--muted);
+}
+
+.app-hero .dek {
+  margin-top: var(--space-4);
+}
+
+.app-hero .store-row,
+.cta-band .store-row {
+  justify-content: center;
+}
+
+.app-hero .status {
+  margin-top: var(--space-3);
+  min-height: 0;
+}
+
+.app-hero .status::before {
+  display: none;
+}
+
+.gallery {
+  list-style: none;
+  margin: var(--space-6) 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5) var(--space-3);
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.9rem;
+  box-shadow: 0 8px 20px rgba(28, 25, 21, 0.1);
+}
+
+.gallery figcaption {
+  margin-top: var(--space-2);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--muted);
+  text-align: center;
+}
+
+@media (min-width: 720px) {
+  .gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-4);
+  }
+}
+
+.daily {
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #f6f8f8;
+}
+
+.daily h3,
+.daily p {
+  margin: 0;
+}
+
+.cta-band .store-row {
+  margin-top: var(--space-5);
+}
+
+/* --- Footer app links in two even columns --- */
+
+.footer-links {
+  justify-items: start;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-3);
+  align-content: start;
+}
+
+.footer-links .footer-wide {
+  grid-column: 1 / -1;
+}
+
