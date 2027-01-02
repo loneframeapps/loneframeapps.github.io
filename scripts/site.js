@@ -10,6 +10,25 @@
     window.addEventListener("scroll", stuck, { passive: true });
   }
 
+  var nav = document.querySelector(".site-header .nav");
+  if (nav) {
+    var fades = function () {
+      var max = nav.scrollWidth - nav.clientWidth;
+      nav.classList.toggle("can-scroll-left", nav.scrollLeft > 2);
+      nav.classList.toggle("can-scroll-right", nav.scrollLeft < max - 2);
+    };
+    var current = nav.querySelector('[aria-current="page"]');
+    if (current) {
+      // Center the active tab without moving the page itself.
+      var offset = current.getBoundingClientRect().left - nav.getBoundingClientRect().left;
+      nav.scrollLeft += offset - (nav.clientWidth - current.offsetWidth) / 2;
+    }
+    fades();
+    nav.addEventListener("scroll", fades, { passive: true });
+    window.addEventListener("resize", fades);
+    if (document.fonts) document.fonts.ready.then(fades);
+  }
+
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   var videos = document.querySelectorAll("video.demo-clip");
